@@ -299,6 +299,13 @@
 - **R-5 · A backlog that grows faster than it is settled.** 219 queue items, 205 open, 121 of them opened since 26 October; about two thirds only record a printed scheme slip the line already keeps with "(sic)".
   → Items that only record a printed slip are written as "recorded" when they are made, not "open"; the open list keeps only what needs a decision or a page → PHY-09 step 5
 
+### S · Batch 12 (20-22 November; Physics pattern sorting; carried 2026-12-01)
+- **B12-1 · The S6 repeat groups joined sub-parts of one question.** `groups` matched stems that share a printed lead-in, so 93 of 125 Physics groups held sub-parts of a single question and the leader's code was copied to all of them (2024-5533-Q22-a/b/c: field, current density, relaxation time). Found after three chapters were committed.
+  → A group keeps at most one row per question, best-matching rows paired first (che_s6.py 2026-12-01: on the Physics vault it gives the same 33 groups, 70 rows, as the Physics fix); a reader reports a group whose members ask different things; such rows are re-decided in a correction unit (`sheet --ids <file> --unit S6-GFIX`) → CHE-10 §6
+- **B12-2 · A registry draft applied half-made.** The reader ran `registry` after a failed generator step that was not joined with &&: PENDING skeletons and a code with no rows reached j/REGISTRY.csv (three numbers stayed unissued gaps).
+  → Join the generator and `registry` with &&, and grep the file for PENDING before applying → CHE-10 §7 step 3
+- **Practice kept from B12:** the review ran in three parts by chapter range, so a usage stop could lose at most one part; rows whose chapter, topic or q_type a reader doubted were queued for a FIX unit, never changed in S6 → CHE-10 §9, §8
+
 ---
 
 ## PART 3 — Risks created by the new yearly workflow (pre-empted)

@@ -69,7 +69,7 @@ ncert_ref stays blank (end phase). family, batch and rule_version are filled by 
 - Seeds never matched stay DRAFT and never enter statistics (CI§2.8).
 
 ## §6 · The unit: one chapter (two for chapter 09), one fresh reader, text only
-**Main session, once before the first unit:** `python3 /mnt/project/che_s6.py groups` (S6-GROUPS.csv, the repeat groups).
+**Main session, once before the first unit:** `python3 /mnt/project/che_s6.py groups` (S6-GROUPS.csv, the repeat groups; from che_s6.py 2026-12-01 a group never holds two rows of one question, CHE-03 S, Physics B12-1). A reader who still finds a group whose members ask different things says so in its return lines; those rows are re-decided in a correction unit: `che_s6.py sheet --chapter <cc> --ids <file> --unit S6-GFIX`.
 **Then per unit, two main-session steps, as in mining:**
 1. Bash: `python3 /mnt/project/che_s6.py sheet --chapter <cc>` (chained after the previous unit's commit, because candidates use the codes committed so far; chapter 09 gives S6-CH09-1 and S6-CH09-2: make the second sheet only after the first is committed).
 2. Agent: a fresh `che-reader` with this brief: *"S6 unit <unit>. Read /mnt/project/CHE-10-PATTERN-SORTING.md §3 to §8 and /home/claude/vault/work/<unit>__SHEET.md. Follow §7. Return at most 12 lines."* Pass no model or effort.
@@ -81,7 +81,7 @@ Order: 02, 01 (the pilot chapters first: their existing codes calibrate the test
 ## §7 · Inside the unit (the reader)
 1. Read the whole sheet once: the chapter's registry, then every row with its candidates, lines and repeats.
 2. **Codebook first, on disk by your sixth step.** Decide the chapter's patterns: which existing codes and seeds are used, which new codes are needed, which families. Write every new or changed REGISTRY row to `work/<unit>__REGISTRY.csv` (the exact REGISTRY header; full rows). For skeletons and traps, `python3 /mnt/project/che_s6.py lines <id> …` on one or two rows of each code. A code found missing later is added to the same file and applied again (re-running is safe).
-3. `python3 /mnt/project/che_s6.py registry --unit <unit>` until it applies (it refuses bad names, numbering, a reused number or a missing field).
+3. `python3 /mnt/project/che_s6.py registry --unit <unit>` until it applies (it refuses bad names, numbering, a reused number or a missing field). Join it to the step that writes the registry file with `&&`, and apply only when `grep -c PENDING work/<unit>__REGISTRY.csv` prints 0 (Physics B12-2: a half-made draft reached REGISTRY).
 4. **Decisions, saved topic by topic.** `work/<unit>__DECISIONS.csv` with header `instance_id,code,cog_level,competency,difficulty,confidence`, one row per id on `work/<unit>__TODO.csv`, in sheet order. After each topic's rows, append them to the file at once: the file grows as you go, and no more than one topic's decisions is ever held only in your head. Visually-impaired alternatives at the end of the sheet are optional: decide one only when an existing code fits cleanly.
 5. `python3 /mnt/project/che_s6.py expand --unit <unit>` (repeats and shuffles follow their leader; earlier decisions that changed become ERRATA rows), then `python3 /mnt/project/che_s6.py check --unit <unit>` and `python3 /home/claude/che_gate.py check <unit> --stage OTHER`, until both print CHECK PASS.
 6. Return, at most 12 lines: rows decided; codes reused, seeds promoted, new codes, changed earlier decisions; every L-confidence row; any row whose chapter or q_type looks wrong (queued, never changed here).
@@ -95,7 +95,7 @@ Order: 02, 01 (the pilot chapters first: their existing codes calibrate the test
 - If the registry itself is damaged half way (a crash during `registry`), `work/<unit>__REGISTRY-BEFORE.csv` holds it as it was: copy it back over `vault/j/REGISTRY.csv` before the unit is redone.
 
 ## §9 · After the last chapter
-1. **Review unit S6-REVIEW** (one reader): `che_s6.py review`; merges with `che_s6.py alias --unit S6-REVIEW --from X --to Y --reason "<why §3.1 passes>"`; splits with new REGISTRY rows and `expand --unit S6-REVIEW --any`; then `check` and the gate commit.
+1. **Review unit S6-REVIEW** (one reader per part of at most five chapters, S6-REVIEW-1, -2, …, so a usage stop loses at most one part; Physics B12): `che_s6.py review`; merges with `che_s6.py alias --unit S6-REVIEW --from X --to Y --reason "<why §3.1 passes>"`; splits with new REGISTRY rows and `expand --unit S6-REVIEW --any`; then `check` and the gate commit.
 2. **Prediction and misses, per year** (CI§5 S6): `che_s6.py misses --write-notes` writes, for each year, the codes predicted from the other years (asked in the main papers of at least two other years), the predicted codes that were absent, and the codes never seen in another year. *This replaces "predict before classifying": with all years sorted together a prediction written first could use only the 2026 pilot codes, so the leave-one-year-out prediction is the honest form (her decision through this file).* Uncalibrated; no probability is shown (CI§12).
 3. **Tick each year's S6 line** when `che_s6.py coverage` shows 0 to go for it: `python3 /home/claude/che_gate.py checkpoint --message "S6 classify <year>" --tick "Y<year> S6 classify"`.
 4. Then S7 for every year (CHE-07 R§12) and the transferred scoring lines of the papers without a scheme (PHY-09 §2 step 4).
