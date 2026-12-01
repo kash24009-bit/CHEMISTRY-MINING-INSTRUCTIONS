@@ -30,7 +30,7 @@ Paths: vault /home/claude/vault, kit /home/claude/pyqkit.py (override with CHE_V
 import argparse, csv, datetime as dt, importlib.util, json, os, re, shutil, sys
 from collections import Counter, defaultdict
 
-EDITION = "2026-11-20"
+EDITION = "2026-12-01"   # 2026-11-20 port + Physics B12 fix (B12-1): groups never join two rows of one question; sheet --ids/--unit
 V = os.environ.get("CHE_VAULT", "/home/claude/vault")
 KIT = os.environ.get("CHE_KIT", "/home/claude/pyqkit.py")
 ENV = os.environ.get("CHE_ENV", "/home/claude/che_env.json")
@@ -161,6 +161,10 @@ def cmd_groups(a):
     for i in range(len(pool)):
         near[find(i)].append(pool[i])
     groups += [v for v in near.values() if len(v) > 1]
+    # Physics B12 fix (B12-1, carried 2026-12-01): sub-parts of one printed question are never repeats of each other
+    # (their stems share the lead-in, so they matched); a group keeps at most one row per question, best-matching
+    # rows paired first.
+    groups = [h for g in groups for h in split_by_question(g)]
     out = []
     for n, g in enumerate(sorted(groups, key=lambda g: (g[0]["chapter"], g[0]["instance_id"])), 1):
         # leader: the newest main-exam row, then the lowest id (the decision is written once, applied to all)
@@ -261,11 +265,45 @@ def short(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip() + "~"
 
 
+def qkey(r):
+    m = re.match(r"(.+?-Q\d\d)", r["instance_id"])
+    return m.group(1) if m else r["instance_id"]
+
+
+def split_by_question(g):
+    if len({qkey(r) for r in g}) == len(g):
+        return [g]
+    tk = [toks(r["stem"]) for r in g]
+    nt = [norm_text(r["stem"]) for r in g]
+    pairs = []
+    for i in range(len(g)):
+        for j in range(i + 1, len(g)):
+            if qkey(g[i]) == qkey(g[j]):
+                continue
+            s = 1.0 if nt[i] == nt[j] else len(tk[i] & tk[j]) / max(1, len(tk[i] | tk[j]))
+            if s >= 0.85:
+                pairs.append((-s, g[i]["instance_id"], g[j]["instance_id"], i, j))
+    pairs.sort()
+    cl = {i: {i} for i in range(len(g))}
+    at = list(range(len(g)))
+    for _, _, _, i, j in pairs:
+        a, b = at[i], at[j]
+        if a == b or {qkey(g[x]) for x in cl[a]} & {qkey(g[x]) for x in cl[b]}:
+            continue
+        cl[a] |= cl.pop(b)
+        for x in cl[a]:
+            at[x] = a
+    return [[g[x] for x in sorted(c)] for c in cl.values() if len(c) > 1]
+
+
 def cmd_sheet(a):
     T = load()
     members, follower = group_map()
     cc = a.chapter.zfill(2)
     rows = [r for r in T["I"] if judged(r) and r["chapter"] == cc and r["instance_id"] not in follower]
+    if a.ids:                       # Physics B12: a correction unit re-decides the rows listed in a file (one id per line)
+        want = {x.strip() for x in open(a.ids, encoding="utf-8") if x.strip()}
+        rows = [r for r in rows if r["instance_id"] in want]
     if a.remaining:                 # resume a chapter: only rows that have no CLASSIFY row yet
         rows = [r for r in rows if r["instance_id"] not in T["cls"]
                 or int(T["cls"][r["instance_id"]].get("batch") or 0) <= PILOT_MAX_BATCH]
@@ -280,8 +318,8 @@ def cmd_sheet(a):
     syl = {s["topic_id"]: s for s in K.table(V, "j/SYLLABUS.csv")}
     written = []
     for n, part in enumerate(parts, 1):
-        unit = f"S6-CH{cc}" + (f"-{n}" if len(parts) > 1 else "") + \
-            (f"-r{dt.datetime.now(dt.timezone.utc):%H%M}" if a.remaining else "")
+        unit = a.unit or (f"S6-CH{cc}" + (f"-{n}" if len(parts) > 1 else "") +
+                          (f"-r{dt.datetime.now(dt.timezone.utc):%H%M}" if a.remaining else ""))
         L = [f"# {unit} · pattern-sorting sheet · chapter {cc} · che_s6.py {EDITION} · batch B{batch():02d}",
              f"Rows to decide here: {len(part)} (part {n} of {len(parts)}); repeats folded into their leader: "
              f"{sum(len(members.get(r['instance_id'], [])) for r in part)}; shuffles copied by script.",
@@ -789,6 +827,8 @@ def main():
     s.add_argument("--chapter", required=True)
     s.add_argument("--max", type=int, default=380)
     s.add_argument("--remaining", action="store_true", help="only rows without a CLASSIFY row (resume a chapter)")
+    s.add_argument("--ids", help="Physics B12: only the rows listed in this file (a correction unit)")
+    s.add_argument("--unit", help="Physics B12: unit name for an --ids sheet")
     s.set_defaults(fn=cmd_sheet)
     s = sp.add_parser("lines")
     s.add_argument("ids", nargs="+")
