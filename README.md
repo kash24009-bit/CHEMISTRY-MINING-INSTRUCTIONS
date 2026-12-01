@@ -22,6 +22,7 @@ Every CBSE Class 12 Chemistry board paper and marking scheme she supplies, mined
 | `pyqkit.py`, `che_code_env.py`, `che_gate.py`, `che_marks.py`, `che_s6.py` | The kit and tools, tested |
 | `outputs/tools/` | Claude Code's own helpers, as Physics ran them: page bands, crop sheets, the paper, sibling and scheme worksheets, the usage measure, the notes filer |
 | `PORT-PROGRESS.md` | What the port did, step by step |
+| `MINING-INSTRUCTOR.md`, `mining_instructor.py` | The Mining Instructor and his tool: after the mining, he sorts every pattern, measures how far the evidence can be trusted and draws the 2027 paper (the same files in all three subjects) |
 
 ## How it starts
 1. She adds, once, to this repository: the official 2026-27 syllabus PDF and the 2026-27 sample paper with its marking scheme; and the year's papers and schemes in their own repositories, as for Physics.

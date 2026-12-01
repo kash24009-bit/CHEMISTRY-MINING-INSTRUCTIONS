@@ -12,7 +12,7 @@ Read this file in full at the start of every session and again after every compa
 
 ## 2 · Authority, highest first
 1. The truth rules in §4 (the project's CI§2, verbatim). They never bend.
-2. This file, including her decisions in §12, and the two files §12 makes part of it: `CHE-09-WORK-PLAN.md` (the order of the remaining work) and `CHE-10-PATTERN-SORTING.md` (S6).
+2. This file, including her decisions in §12, and the two files §12 makes part of it: `CHE-09-WORK-PLAN.md` (the order of the remaining work) and `CHE-10-PATTERN-SORTING.md` (S6). In a session her message opens with `Instructor` (or is `Backtest.` or `Handoff.`), `MINING-INSTRUCTOR.md` takes the place of §6 steps 2 to 4, §7 and §12's work order: run §6 step 1, then follow it.
 3. `CHE-08-YEAR-PLAYBOOK.md` (cited Y§n): how a year is mined; every decision 2026 already settled.
 4. `CHE-07-CLAUDE-CODE-RUNBOOK.md` (cited R§n): the procedures and commands of this route.
 5. `CHE-00-CUSTOM-INSTRUCTIONS.md` (cited CI§n): the project's law. Where it names a claude.ai tool or a chat-only step, §5 says what replaces it; where it orders the year cycle, §12 records her change.
@@ -103,7 +103,8 @@ Use `--stage S3` for a series origin, `--stage S4` for every other paper, `--sta
 | `Gaps.` | The coverage matrix as sentences (CI§9). |
 | `Fix: …` | R§13: ERRATA row with page evidence through the gate, then a one-line confirmation. |
 | `Audit.` | R§13: full sweep; findings as ERRATA through the gate; re-derive. |
-| `Year report <year>.`, `Brief me on chapter N.`, `Mock…`, `Backtest.`, `Score.`, `Rebuild.`, `Handoff.` | As CI§9; files under `outputs/`, committed and pushed. |
+| `Year report <year>.`, `Brief me on chapter N.`, `Mock…`, `Score.`, `Rebuild.` | As CI§9; files under `outputs/`, committed and pushed. |
+| `Instructor.`, `Instructor preview.`, `Instructor: chapter <n>.`, `Instructor: mock.`, `Backtest.`, `Handoff.` | The Mining Instructor (`MINING-INSTRUCTOR.md`, tool `mining_instructor.py`), once every mined year is closed (a preview before); files under `outputs/instructor/`, committed and pushed. |
 | `Stop.` | Finish the current gate step, commit, push, report. |
 | `Batch 0.` | Boot with `--init` (§6), then CI§9's Batch 0: verify the blueprint from the 2026-27 sample paper, verify `CHE-05` against the official syllabus PDF, seed the vault from `CHE-05` and `CHE-06`, mine the sample paper and its scheme through the full pipeline. |
 | `Pack: chemistry ch <n>.` | `CHE-11`: one file per chapter from the vault as it stands, stamped with its coverage, under `outputs/packs/`, committed and pushed. |
