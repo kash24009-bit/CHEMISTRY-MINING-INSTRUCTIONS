@@ -1,5 +1,5 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-04T15:34:54Z · batch B00.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-04T15:34:56Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B00-20261204-1534-276r.json](vault/CHE-VAULT-B00-20261204-1534-276r.json) · 276 rows in all
@@ -15,6 +15,7 @@ Next (my work, in order)
 - B0 S2a constants of the 2026-27 sample paper
 - B0 S3 SQP2627-043 ledger with its BLUEPRINTS row
 - B0 S5 SQP2627-043 scheme
+- B0 YC year check of the sample paper's rows (Y§11, year 2027)
 - 63 received file(s) waiting to be mined.
 
 Optional (yours)
