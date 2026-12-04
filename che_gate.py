@@ -13,7 +13,7 @@ as <unit>__<TABLE>.csv (unit = a paper_id such as 2026-5532, or a label such as 
                 --no-progress] [--unverified "<reason>"] [--no-push]     (S5 must name its line or say --no-progress)
                                           check + verify + merge + status erratum + PROGRESS + validate + pack + push
   checkpoint --message "<what>" [--progress-new "<new line>" | --tick "<text in an open line>" |
-             --plan-year <year> | --defer-year <year>] [--no-push]
+             --plan-year <year> | --defer-year <year> | --defer-analysis <year>] [--no-push]
                                           validate + pack + push (no part files)
   yearcheck <year> [--paper <pid> --all] [--rate 0.10]
                                           end-of-year check: every row by script (coverage, shuffles, scoring
@@ -57,7 +57,7 @@ import tempfile
 from collections import Counter, defaultdict
 
 csv.field_size_limit(10 ** 8)
-GATE_EDITION = "2026-11-20"   # the port: 2026-10-21 with the Batch 9 fixes Physics ran from outputs/tools, and a year planner that never defers S6 to S8
+GATE_EDITION = "2026-12-04"   # her decision 2026-12-04: S6-S8 are planned DEFERRED to the Mining Instructor; --defer-analysis; prune keeps 3 packs from B00 (2026-11-20 was the port)
 ENV_JSON = os.environ.get("CHE_ENV", "/home/claude/che_env.json")
 MERGE_ORDER = ["BLUEPRINTS", "CONSTANTS", "CASES", "INSTANCES", "FIGURES", "FORMULAE", "STEP-AWARDS", "UNREADABLE",
                "CLASSIFY", "ERRATA"]
@@ -1038,10 +1038,14 @@ def plan_year(E, year):
                  f"the figure directions and a sample (CHE-08 Y§11)")
     # gate 2026-11-20 (the port): patterns are never deferred (staff ruling 2026-11-20; CLAUDE.md §12). The year
     # closes here, in this order: S6 (CHE-10, run per year), the papers with no scheme (after S6), derive, year-close.
-    lines.append(f"- [ ] Y{year} S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10)")
+    # gate 2026-12-04 (her decision 2026-12-04, replacing that ruling): a Go session mines papers, schemes and the
+    # year check only. The four close lines are still written, so nothing is left silently (CI§2.13), but DEFERRED to
+    # the Mining Instructor's phase; they run only in a `Patterns <year>.` session (CLAUDE.md §10, §12).
+    close = [f"- [ ] Y{year} S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10)"]
     if nos:
-        lines.append(f"- [ ] Y{year} S5 papers with no scheme ({', '.join(nos)}): TRANSFERRED/INFERRED after S6, labelled")
-    lines += [f"- [ ] Y{year} S7 derive + year workbook", f"- [ ] Y{year} S8 validate + year-close + vault"]
+        close.append(f"- [ ] Y{year} S5 papers with no scheme ({', '.join(nos)}): TRANSFERRED/INFERRED after S6, labelled")
+    close += [f"- [ ] Y{year} S7 derive + year workbook", f"- [ ] Y{year} S8 validate + year-close + vault"]
+    lines += [ln + DEFER_NOTE for ln in close]
     return lines, []
 
 
@@ -1053,6 +1057,25 @@ def insert_lines(E, new):
         at -= 1
     lines[at:at] = new
     open(p, "w", encoding="utf-8").write("\n".join(lines))
+
+
+DEFER_NOTE = " · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)"
+CLOSE_STEP = re.compile(r"^- \[ \] Y(\d{4}) (S6 |S7 |S8 |S5 papers with no scheme)")
+
+
+def defer_analysis(E, year):
+    """Gate 2026-12-04: mark only the open S6, S5-no-scheme, S7 and S8 lines of a year DEFERRED (for a year planned before
+    her decision); its paper, scheme and year-check lines stay open."""
+    p = os.path.join(E["vault"], "PROGRESS.md")
+    lines = open(p, encoding="utf-8").read().split("\n")
+    n = 0
+    for i, ln in enumerate(lines):
+        m = CLOSE_STEP.match(ln)
+        if m and m.group(1) == str(year) and "DEFERRED" not in ln:
+            lines[i] = ln + DEFER_NOTE
+            n += 1
+    open(p, "w", encoding="utf-8").write("\n".join(lines))
+    return n
 
 
 def defer_year(E, year, reason):
@@ -1091,7 +1114,7 @@ def prune(E):
         m = re.match(r"CHE-VAULT-B(\d+)-(\d{8}-\d{4})-(\d+)r\.json$", os.path.basename(f))
         return (int(m.group(1)), m.group(2), int(m.group(3))) if m else (-1, "", 0)
     packs = sorted(glob.glob(os.path.join(E["packs_dir"], "CHE-VAULT-B*.json")), key=key)
-    gone = [f for f in packs[:-3] if key(f)[0] >= 2]     # chat-era vault files (B00, B01) are never deleted
+    gone = [f for f in packs[:-3] if key(f)[0] >= 0]     # gate 2026-12-04: this subject has no chat era (B00 is a Claude Code batch), so every pack but the newest three goes; the port kept the Physics B00/B01 exception, and 23 B00 packs piled up on 2026-12-04
     for f in gone:
         os.remove(f)
     return len(gone)
@@ -1744,6 +1767,8 @@ def cmd_checkpoint(a):
             refuse(errs)
         insert_lines(E, new)
         prog = f"planned Y{a.plan_year}: {len(new)} lines written from FILES"
+    if getattr(a, "defer_analysis", ""):
+        prog += ("; " if prog else "") + f"{defer_analysis(E, a.defer_analysis)} S6-S8 line(s) of Y{a.defer_analysis} marked DEFERRED to the Mining Instructor"
     if a.defer_year:
         prog += ("; " if prog else "") + f"{defer_year(E, a.defer_year, a.message)} open line(s) of Y{a.defer_year} marked DEFERRED"
     if a.open_line:
@@ -1840,6 +1865,8 @@ def main():
     s.add_argument("--plan-year", dest="plan_year", default="", help="write the PROGRESS lines of a year whose S1 is done")
     s.add_argument("--defer-year", dest="defer_year", default="", help="mark a year's open lines DEFERRED (reason = --message)")
     s.add_argument("--open-line", dest="open_line", default="", help="add an open (unticked) PROGRESS line")
+    s.add_argument("--defer-analysis", dest="defer_analysis", default="",
+                   help="mark only a year's open S6, S5-no-scheme, S7 and S8 lines DEFERRED to the Mining Instructor (gate 2026-12-04)")
     s.add_argument("--no-push", dest="no_push", action="store_true")
     s.set_defaults(fn=cmd_checkpoint)
     s = sp.add_parser("push")
