@@ -49,3 +49,13 @@ Every line below was written by che_gate.py from the data, never typed.
 - status erratum ER-B00-009: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B00-20261204-1549-392r.json
+
+## 2026-12-04T15:59:18Z | SQP2627-043 | S5 | GATE PASS
+- part files: FORMULAE 6, STEP-AWARDS 141, ERRATA 1
+- merged 6 row(s) into l1/FORMULAE.csv · now 20
+- merged 141 row(s) into l1/STEP-AWARDS.csv · now 141
+- merged 1 row(s) into l1/ERRATA.csv · now 10
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B00-20261204-1559-540r.json
