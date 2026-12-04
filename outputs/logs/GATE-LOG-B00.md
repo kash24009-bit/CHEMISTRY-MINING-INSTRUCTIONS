@@ -1,0 +1,9 @@
+# Gate log - batch B00
+Every line below was written by che_gate.py from the data, never typed.
+
+## 2026-12-04T15:34:25Z | S1-SQP2627 | OTHER | GATE PASS
+- part files: ERRATA 8
+- merged 8 row(s) into l1/ERRATA.csv · now 8
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B00-20261204-1534-276r.json
