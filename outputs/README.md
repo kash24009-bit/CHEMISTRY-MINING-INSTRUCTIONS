@@ -1,25 +1,25 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T12:49:07Z · batch B01.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T13:00:42Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B01-20261206-1249-2491r.json](vault/CHE-VAULT-B01-20261206-1249-2491r.json) · 2491 rows in all
+- Newest vault: [CHE-VAULT-B01-20261206-1300-2584r.json](vault/CHE-VAULT-B01-20261206-1300-2584r.json) · 2584 rows in all
 - Checks: 16/16 pass
 
-Status - batch 1 · 1477 question rows saved · years closed: none yet
+Status - batch 1 · 1554 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2026 S4 visually-impaired papers (compared with every series): 2026-56B, 2026C-56B7
+- Y2026 S4 visually-impaired papers (compared with every series): 2026-56B done (B01: 77 rows = 0 shuffle + 77 new; 0 figures, 12 formulae; check-paper PASS 33/33, 70/70; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2026C-56B7
 - Y2026 S5 scheme 56/1/1 (Chemistry\English\043_56_1_1_English.pdf)
 - Y2026 S5 scheme 56/1/2 (Chemistry\English\043_56_1_2_English.pdf)
 - Y2026 S5 scheme 56/1/3 (Chemistry\English\043_56_1_3_English.pdf)
 - Y2026 S5 scheme 56/2/1 (Chemistry\English\043_56_2_1_English.pdf)
 - Y2026 S5 scheme 56/2/2 (Chemistry\English\043_56_2_2_English.pdf)
 - Y2026 S5 scheme 56/2/3 (Chemistry\English\043_56_2_3_English.pdf)
-- 43 received file(s) waiting to be mined.
+- 42 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -42,6 +42,7 @@ Optional (yours)
 | 2026-5651 | 56/5/1 | MAIN | 79 | 79 | 0 | 5 | 11 | 0 |
 | 2026-5652 | 56/5/2 | MAIN | 79 | 17 | 62 | 5 | 11 | 0 |
 | 2026-5653 | 56/5/3 | MAIN | 80 | 18 | 62 | 5 | 11 | 0 |
+| 2026-56B | 56/B | MAIN | 77 | 77 | 0 | 0 | 12 | 0 |
 | 2026C-5671 | 56/7/1 | COMPT | 75 | 75 | 0 | 6 | 10 | 0 |
 | 2026C-5672 | 56/7/2 | COMPT | 75 | 17 | 58 | 7 | 10 | 0 |
 | 2026C-5673 | 56/7/3 | COMPT | 76 | 18 | 58 | 8 | 11 | 0 |
