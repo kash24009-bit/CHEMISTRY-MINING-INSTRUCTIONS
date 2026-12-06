@@ -1,5 +1,5 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T02:49:16Z · batch B00.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T02:49:24Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B00-20261206-0249-540r.json](vault/CHE-VAULT-B00-20261206-0249-540r.json) · 540 rows in all
@@ -11,7 +11,7 @@ Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
-- Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
+- Waiting for the next year's files.
 - 61 received file(s) waiting to be mined.
 
 Optional (yours)
