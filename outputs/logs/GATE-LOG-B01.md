@@ -1,0 +1,9 @@
+# Gate log - batch B01
+Every line below was written by che_gate.py from the data, never typed.
+
+## 2026-12-06T05:22:54Z | S1-2026 | OTHER | GATE PASS
+- part files: ERRATA 101
+- merged 101 row(s) into l1/ERRATA.csv · now 111
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B01-20261206-0522-641r.json
