@@ -1,5 +1,5 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T13:12:19Z · batch B01.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T13:12:22Z · batch B01.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B01-20261206-1312-2677r.json](vault/CHE-VAULT-B01-20261206-1312-2677r.json) · 2677 rows in all
@@ -11,7 +11,6 @@ Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2026 S5 scheme 56/1/1 (Chemistry\English\043_56_1_1_English.pdf)
 - Y2026 S5 scheme 56/1/2 (Chemistry\English\043_56_1_2_English.pdf)
 - Y2026 S5 scheme 56/1/3 (Chemistry\English\043_56_1_3_English.pdf)
@@ -19,6 +18,7 @@ Next (my work, in order)
 - Y2026 S5 scheme 56/2/2 (Chemistry\English\043_56_2_2_English.pdf)
 - Y2026 S5 scheme 56/2/3 (Chemistry\English\043_56_2_3_English.pdf)
 - Y2026 S5 scheme 56/3/1 (Chemistry\English\043_56_3_1_English.pdf)
+- Y2026 S5 scheme 56/3/2 (Chemistry\English\043_56_3_2_English.pdf)
 - 41 received file(s) waiting to be mined.
 
 Optional (yours)
