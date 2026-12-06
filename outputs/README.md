@@ -1,25 +1,25 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T06:04:15Z · batch B01.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T06:15:27Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B01-20261206-0604-1001r.json](vault/CHE-VAULT-B01-20261206-0604-1001r.json) · 1001 rows in all
+- Newest vault: [CHE-VAULT-B01-20261206-0615-1102r.json](vault/CHE-VAULT-B01-20261206-0615-1102r.json) · 1102 rows in all
 - Checks: 16/16 pass
 
-Status - batch 1 · 312 question rows saved · years closed: none yet
+Status - batch 1 · 394 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2026 S3 2026-5641 ledger (origin of series 56/4)
 - Y2026 S3 2026-5651 ledger (origin of series 56/5)
 - Y2026 S3 2026C-5671 ledger (origin of series 56/7, compartment)
 - Y2026 S4 siblings 56/1: 2026-5612, 2026-5613
 - Y2026 S4 siblings 56/2: 2026-5622, 2026-5623
 - Y2026 S4 siblings 56/3: 2026-5632, 2026-5633
 - Y2026 S4 siblings 56/4: 2026-5642, 2026-5643
-- 58 received file(s) waiting to be mined.
+- Y2026 S4 siblings 56/5: 2026-5652, 2026-5653
+- 57 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -30,6 +30,7 @@ Optional (yours)
 | 2026-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 11 | 0 |
 | 2026-5621 | 56/2/1 | MAIN | 77 | 77 | 0 | 5 | 13 | 0 |
 | 2026-5631 | 56/3/1 | MAIN | 76 | 76 | 0 | 4 | 13 | 0 |
+| 2026-5641 | 56/4/1 | MAIN | 82 | 82 | 0 | 3 | 12 | 0 |
 | SQP2627-043 |  | SQP | 85 | 85 | 0 | 11 | 20 | 141 |
 
 ## Reports
