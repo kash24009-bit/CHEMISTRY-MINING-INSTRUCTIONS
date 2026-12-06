@@ -1,0 +1,30 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2627-043-Q03-extra,missing-part,,"MISSING: Q3 MCQ on p2 top (charge for one mole of M from M2O3; options 1F, 6F, 3F, 2F) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q04-extra,missing-part,,MISSING: Q4 MCQ on p2 (compound X with chloroform and alcoholic KOH) (not in skeleton),the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q05-extra,missing-part,,"MISSING: VI alternative of Q5 ""(For Visually Challenged Learners)"" on p2 bottom, Henry's law MCQ: A) volume of the gas | B) mole fraction of the gas in the solution | C) atmospheric pressure | D) vapour pressure of the solution; no mark of its own (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q06-extra,missing-part,,"MISSING: Q6 MCQ on p2 bottom (hydrolysis of acetyl chloride, rate law in two cases) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q07-extra,missing-part,,MISSING: Q7 MCQ on p3 (amino acid HOOC-CH2-CH2-CH(NH2)COOH) (not in skeleton),the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q08-extra,missing-part,,"MISSING: Q8 MCQ on p3 (Grignard route to 3-methyl pentan-3-ol; choices (i)-(iv), (iii) and (iv) drawn) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q09-extra,missing-part,,"MISSING: Q9 MCQ on p3 bottom (strong oxidising agent in +3 state; Atomic no. Cr=24, Mn=25, Ti=22, Fe=26) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q10-extra,missing-part,,MISSING: Q10 MCQ on p3 bottom ((-)-2-bromohexane with NaOH) (not in skeleton),the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q11-extra,missing-part,,"MISSING: Q11 MCQ on p3 bottom (half-life 16 minutes, time for 75%) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q17-extra,missing-part,,"MISSING: Q17(B) parts (I) [1] and (II) [1] (total = printed 1 + 1) (Fe^2+ + Cr2O7^2- + H^+ ->) on p5 top; Q17(A) is on p4, not read (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q18-extra,missing-part,,MISSING: Q18 [2] on p5 (rate of reaction constant during the course of reaction) (not in skeleton),the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q19-extra,missing-part,,"MISSING: Q19 (I) [1] with Figure 2 (DNA strand) on p5; VI alternatives (I) ""Name the nitrogenous bases in DNA"" [1] and (II) casein [1] on p5 (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q20-extra,missing-part,,MISSING: Q20 [2] on p5 (chlorobenzene to phenol at 623K and 300 atm; (i) nitro or (ii) methoxy) (not in skeleton),the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q21-extra,missing-part,,MISSING: Q21 [printed 2x1] parts (I) and (II) on p5 bottom (not in skeleton),the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q22-extra,missing-part,,"MISSING: Q22 (II) [2] with sub-labels a), b) on p5 bottom (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q23-extra,missing-part,,"MISSING: main Q23 [3] on p6: table of log k and 1/T (5 rows), Figure 3 (log k vs 1/T), R = 8.314 J K^-1 mol^-1 (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q24-extra,missing-part,,"MISSING: Q24 [printed 3x1] (I) on p6 (2CH3CHO -?-> CH3CH(OH)CH2CHO) and (III) on p7 (>C=O -[NH2NH2, -H2O]-> ? -[KOH/ethylene glycol, Heat]-> >CH2 + N2) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q25-extra,missing-part,,"MISSING: Q25 (I) [1+1] with a), b) on p7 (10 ml acetone, 10 ml carbon disulphide, 20 mL) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q26-extra,missing-part,,"MISSING: Q26 (I) [2] with a), b) and (II) [1] on p7 (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q27-extra,missing-part,,"MISSING: Q27(A) (I) [1] (drawn structure, IUPAC name) and (II) [2] on p7; Q27(B) (I) [1] on p7 and (II) [2] on p8 top (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q28-extra,missing-part,,"MISSING: Q28 (I) [2] on p8 (100 g solute A in 1000 g water, 50 percent) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q29-extra,missing-part,,"MISSING: Q29 case passage, Figure 4 (pKa bar chart, 11 bars) and (I) [1], (II) [1] MCQs on p8 (option D of (II) on p9 top); (IIIB) [2] on p9; VI block on p9: passage, (I) [1], (II) [1], (IIIA) [2], (IIIB) [2] (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q30-extra,missing-part,,"MISSING: Q30 case passage, (I) [1], (II) [1] MCQs and (IIIA) [2] on p10 (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q31-extra,missing-part,,"MISSING: Q31(A) (I) [3x1] with a., b., c. and (II) [2] on p10 bottom (continues on p11, not read) (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q33-extra,missing-part,,"MISSING: Q33(A) (I) [1+2] with table and a), b), (II) [1], (III) [1] and Q33(B) I. [3] on p12 (not in skeleton)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-043-Q05,numbers,1,,only in the checker's reading: -; only in the vault: ['1'],vault right
+SQP2627-043-Q23-VI,numbers,-4250 1 2.303 8.314,-4250 2.303 8.314,only in the checker's reading: -; only in the vault: ['1'],vault right
+SQP2627-043-Q24-II,marks_part,1,,marks differ,vault right
+SQP2627-043-Q24-II,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right

@@ -1,0 +1,12 @@
+instance_id,q_no,side,part,section,q_type,has_figure,case_id,vi_alt,file_id,source_page,why
+SQP2627-043-Q05,5,,,A,MCQ,y,,,FL-fb94ce8e81,2,direction
+SQP2627-043-Q12,12,,,A,MCQ,n,,,FL-fb94ce8e81,3,sample
+SQP2627-043-Q19-II,19,,II,B,PRD,n,,,FL-fb94ce8e81,5,sample
+SQP2627-043-Q22-I,22,,I,C,CON,n,,,FL-fb94ce8e81,5,sample
+SQP2627-043-Q23-VI,23,,,C,NUM,n,,y,FL-fb94ce8e81,6,text-layer
+SQP2627-043-Q24-II,24,,II,C,NRX,y,,,FL-fb94ce8e81,7,direction
+SQP2627-043-Q25-II,25,,II,C,NUM,n,,,FL-fb94ce8e81,7,sample
+SQP2627-043-Q28-II,28,,II,C,CON,n,,,FL-fb94ce8e81,8,sample
+SQP2627-043-Q29A-III,29,A,III,D,CON,y,CS-SQP2627-043-Q29,,FL-fb94ce8e81,9,sample
+SQP2627-043-Q30B-III,30,B,III,D,EXP,n,CS-SQP2627-043-Q30,,FL-fb94ce8e81,10,sample
+SQP2627-043-Q33B-II,33,B,II,E,RXN,n,,,FL-fb94ce8e81,12,sample

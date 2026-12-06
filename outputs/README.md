@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-04T15:59:18Z · batch B00.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T02:49:16Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B00-20261204-1559-540r.json](vault/CHE-VAULT-B00-20261204-1559-540r.json) · 540 rows in all
+- Newest vault: [CHE-VAULT-B00-20261206-0249-540r.json](vault/CHE-VAULT-B00-20261206-0249-540r.json) · 540 rows in all
 - Checks: 16/16 pass
 
 Status - batch 0 · 85 question rows saved · years closed: none yet
@@ -12,7 +12,6 @@ Done
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
-- B0 YC year check of the sample paper's rows (Y§11, year 2027)
 - 61 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -26,6 +25,7 @@ Optional (yours)
 ## Reports
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
+- [CHE-YEARCHECK-2027.md](reports/CHE-YEARCHECK-2027.md)
 
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
