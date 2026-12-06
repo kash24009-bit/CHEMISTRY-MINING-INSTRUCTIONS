@@ -1,18 +1,17 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T18:27:26Z · batch B01.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-06T18:38:55Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B01-20261206-1827-3301r.json](vault/CHE-VAULT-B01-20261206-1827-3301r.json) · 3301 rows in all
+- Newest vault: [CHE-VAULT-B01-20261206-1838-3327r.json](vault/CHE-VAULT-B01-20261206-1838-3327r.json) · 3327 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1635 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 10 file(s) fully mined
+- 2026: 11 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 56/4/2 (Chemistry\English\043_56_4_2_English.pdf)
 - Y2026 S5 scheme 56/4/3 (Chemistry\English\043_56_4_3_English.pdf)
 - Y2026 S5 scheme 56/5/1 (Chemistry\English\043_56_5_1_English.pdf)
 - Y2026 S5 scheme 56/5/2 (Chemistry\English\043_56_5_2_English.pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 S5 scheme 56/7/1 (CHEMISTRY\043_56_7_1__Chemistry-_MS.pdf)
 - Y2026 S5 scheme 56/7/2 (CHEMISTRY\043_56_7_2__Chemistry-_MS.pdf)
 - Y2026 S5 scheme 56/7/3 (CHEMISTRY\043_56_7_3__Chemistry-_MS.pdf)
-- 31 received file(s) waiting to be mined.
+- Y2026 S5 scheme 56/B (Chemistry\English\Visually Impaired_043_56B_English.pdf)
+- 30 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -38,7 +38,7 @@ Optional (yours)
 | 2026-5632 | 56/3/2 | MAIN | 76 | 21 | 55 | 4 | 13 | 21 |
 | 2026-5633 | 56/3/3 | MAIN | 76 | 21 | 55 | 4 | 14 | 21 |
 | 2026-5641 | 56/4/1 | MAIN | 82 | 82 | 0 | 3 | 18 | 112 |
-| 2026-5642 | 56/4/2 | MAIN | 83 | 21 | 62 | 4 | 12 | 0 |
+| 2026-5642 | 56/4/2 | MAIN | 83 | 21 | 62 | 4 | 12 | 25 |
 | 2026-5643 | 56/4/3 | MAIN | 82 | 19 | 63 | 3 | 12 | 0 |
 | 2026-5651 | 56/5/1 | MAIN | 79 | 79 | 0 | 5 | 11 | 0 |
 | 2026-5652 | 56/5/2 | MAIN | 79 | 17 | 62 | 5 | 11 | 0 |
