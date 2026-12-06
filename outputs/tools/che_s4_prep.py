@@ -566,6 +566,14 @@ def write_repeats(a):
                 d2 = d2.replace(o_, n_)
             if d2 != g['description']:
                 warn.append(f'{g["figure_id"]}: figure ids in the copied description rewritten to this paper\'s; confirm'); g['description'] = d2
+    # B01 (Q-006): the same for the copied rows' own text (a stem can end "[..., F-<origin>-01]")
+    for o in new:
+        for k in ('stem', 'givens', 'unknown', 'options'):
+            v2 = o.get(k, '')
+            for o_, n_ in FIDMAP.items():
+                v2 = v2.replace(o_, n_)
+            if v2 != o.get(k, ''):
+                warn.append(f'{o["instance_id"]}: figure ids in the copied {k} rewritten to this paper\'s; confirm'); o[k] = v2
     # ARSET: only the paper's first A-R row
     allrows = ins + new
     ars = sorted([r for r in allrows if r['q_type'] == 'AR'], key=lambda r: (int(r['q_no']), r['instance_id']))

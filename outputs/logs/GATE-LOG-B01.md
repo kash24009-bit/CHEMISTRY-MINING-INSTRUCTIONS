@@ -257,3 +257,10 @@ Every line below was written by che_gate.py from the data, never typed.
 - status erratum ER-B01-118: NEW -> IN-PROGRESS
 - PROGRESS: line updated (2026C-5673 still to do)
 - pack: CHE-VAULT-B01-20261206-0910-2371r.json
+
+## 2026-12-06T09:12:04Z | FIX-1 | OTHER | GATE PASS
+- part files: ERRATA 21
+- merged 21 row(s) into l1/ERRATA.csv · now 149
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B01-20261206-0912-2392r.json
