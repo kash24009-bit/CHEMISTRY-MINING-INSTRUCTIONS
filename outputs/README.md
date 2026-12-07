@@ -1,25 +1,24 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-07T04:33:12Z · batch B01.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-07T04:45:01Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B01-20261207-0433-3673r.json](vault/CHE-VAULT-B01-20261207-0433-3673r.json) · 3673 rows in all
+- Newest vault: [CHE-VAULT-B01-20261207-0445-3705r.json](vault/CHE-VAULT-B01-20261207-0445-3705r.json) · 3705 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1635 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 17 file(s) fully mined
+- 2026: 18 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 56/7/3 (CHEMISTRY\043_56_7_3__Chemistry-_MS.pdf)
 - Y2026 S5 scheme 56/B (Chemistry\English\Visually Impaired_043_56B_English.pdf)
 - Y2026 S5 scheme 56/B/7 (CHEMISTRY\043_56B_Chemistry_V.I.-revised.pdf)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (CHE-08 Y§11)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 24 received file(s) waiting to be mined.
+- 23 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -45,7 +44,7 @@ Optional (yours)
 | 2026-56B | 56/B | MAIN | 77 | 77 | 0 | 0 | 12 | 0 |
 | 2026C-5671 | 56/7/1 | COMPT | 75 | 75 | 0 | 6 | 15 | 110 |
 | 2026C-5672 | 56/7/2 | COMPT | 75 | 17 | 58 | 7 | 11 | 28 |
-| 2026C-5673 | 56/7/3 | COMPT | 76 | 18 | 58 | 8 | 11 | 0 |
+| 2026C-5673 | 56/7/3 | COMPT | 76 | 18 | 58 | 8 | 13 | 29 |
 | 2026C-56B7 | 56/B/7 | COMPT | 81 | 81 | 0 | 0 | 8 | 0 |
 | SQP2627-043 |  | SQP | 85 | 85 | 0 | 11 | 20 | 141 |
 

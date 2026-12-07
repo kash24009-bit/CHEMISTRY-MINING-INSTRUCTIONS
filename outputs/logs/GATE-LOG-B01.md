@@ -473,3 +473,13 @@ Every line below was written by che_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B01-20261207-0433-3673r.json
+
+## 2026-12-07T04:45:00Z | 2026C-5673 | S5 | GATE PASS
+- part files: FORMULAE 2, STEP-AWARDS 29, ERRATA 1
+- merged 2 row(s) into l1/FORMULAE.csv · now 298
+- merged 29 row(s) into l1/STEP-AWARDS.csv · now 1105
+- merged 1 row(s) into l1/ERRATA.csv · now 170
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B01-20261207-0445-3705r.json
