@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T10:56:12Z · batch B02.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T11:02:41Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B02-20261211-1056-5231r.json](vault/CHE-VAULT-B02-20261211-1056-5231r.json) · 5231 rows in all
+- Newest vault: [CHE-VAULT-B02-20261211-1102-5353r.json](vault/CHE-VAULT-B02-20261211-1102-5353r.json) · 5353 rows in all
 - Checks: 16/16 pass
 
 Status - batch 2 · 2156 question rows saved · years closed: none yet
@@ -10,7 +10,7 @@ Status - batch 2 · 2156 question rows saved · years closed: none yet
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
-- 2025: 3 file(s) fully mined
+- 2025: 4 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -21,7 +21,7 @@ Next (my work, in order)
 - Y2025 S3 2025-5661 ledger (origin of series 56/6)
 - Y2025 S3 2025-5671 ledger (origin of series 56/7)
 - Y2025 S3 2025C-56S1 ledger (origin of series 56/S, compartment)
-- 80 received file(s) waiting to be mined.
+- 79 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -32,7 +32,7 @@ Optional (yours)
 | 2025-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 15 | 105 |
 | 2025-5612 | 56/1/2 | MAIN | 73 | 21 | 52 | 3 | 16 | 33 |
 | 2025-5613 | 56/1/3 | MAIN | 71 | 17 | 54 | 3 | 16 | 33 |
-| 2025-5621 | 56/2/1 | MAIN | 74 | 74 | 0 | 8 | 17 | 0 |
+| 2025-5621 | 56/2/1 | MAIN | 74 | 74 | 0 | 8 | 23 | 115 |
 | 2025-5622 | 56/2/2 | MAIN | 73 | 15 | 58 | 8 | 18 | 0 |
 | 2025-5623 | 56/2/3 | MAIN | 78 | 20 | 58 | 7 | 14 | 0 |
 | 2025-5641 | 56/4/1 | MAIN | 78 | 78 | 0 | 8 | 13 | 0 |
