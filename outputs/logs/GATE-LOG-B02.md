@@ -199,3 +199,13 @@ Every line below was written by che_gate.py from the data, never typed.
 - status erratum ER-B02-235: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B02-20261211-1042-5048r.json
+
+## 2026-12-11T10:48:32Z | 2025-5611 | S5 | GATE PASS
+- part files: FORMULAE 4, STEP-AWARDS 105, ERRATA 1
+- merged 4 row(s) into l1/FORMULAE.csv · now 412
+- merged 105 row(s) into l1/STEP-AWARDS.csv · now 1423
+- merged 1 row(s) into l1/ERRATA.csv · now 408
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B02-20261211-1048-5158r.json
