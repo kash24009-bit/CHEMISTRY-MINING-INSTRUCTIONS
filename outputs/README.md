@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T12:56:33Z · batch B02.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T13:05:21Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B02-20261211-1256-7160r.json](vault/CHE-VAULT-B02-20261211-1256-7160r.json) · 7160 rows in all
+- Newest vault: [CHE-VAULT-B02-20261211-1305-7279r.json](vault/CHE-VAULT-B02-20261211-1305-7279r.json) · 7279 rows in all
 - Checks: 16/16 pass
 
 Status - batch 2 · 3388 question rows saved · years closed: none yet
@@ -10,18 +10,18 @@ Status - batch 2 · 3388 question rows saved · years closed: none yet
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
-- 2025: 9 file(s) fully mined
+- 2025: 10 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S5 scheme 56/5/1 (XII_043_Chemistry_MS_56_5_1.pdf)
 - Y2025 S5 scheme 56/5/2 (XII_043_Chemistry_MS_56_5_2.pdf)
 - Y2025 S5 scheme 56/5/3 (XII_043_Chemistry_MS_56_5_3.pdf)
 - Y2025 S5 scheme 56/6/1 (XII_043_Chemistry_MS_56-6-1.pdf)
-- 58 received file(s) waiting to be mined.
+- Y2025 S5 scheme 56/6/2 (XII_043_Chemistry_MS_56-6-2.pdf)
+- 57 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -38,7 +38,7 @@ Optional (yours)
 | 2025-5641 | 56/4/1 | MAIN | 78 | 78 | 0 | 8 | 17 | 110 |
 | 2025-5642 | 56/4/2 | MAIN | 78 | 15 | 63 | 8 | 15 | 26 |
 | 2025-5643 | 56/4/3 | MAIN | 78 | 14 | 64 | 8 | 15 | 26 |
-| 2025-5651 | 56/5/1 | MAIN | 78 | 78 | 0 | 2 | 11 | 0 |
+| 2025-5651 | 56/5/1 | MAIN | 78 | 78 | 0 | 2 | 16 | 113 |
 | 2025-5652 | 56/5/2 | MAIN | 74 | 14 | 60 | 3 | 10 | 0 |
 | 2025-5653 | 56/5/3 | MAIN | 78 | 18 | 60 | 2 | 11 | 0 |
 | 2025-5661 | 56/6/1 | MAIN | 79 | 79 | 0 | 10 | 14 | 0 |
