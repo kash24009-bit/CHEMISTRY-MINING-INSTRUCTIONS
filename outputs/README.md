@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T11:57:40Z · batch B02.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T12:02:06Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B02-20261211-1157-6200r.json](vault/CHE-VAULT-B02-20261211-1157-6200r.json) · 6200 rows in all
+- Newest vault: [CHE-VAULT-B02-20261211-1202-6304r.json](vault/CHE-VAULT-B02-20261211-1202-6304r.json) · 6304 rows in all
 - Checks: 16/16 pass
 
-Status - batch 2 · 2772 question rows saved · years closed: none yet
+Status - batch 2 · 2851 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -17,11 +17,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S4 siblings 56/6: 2025-5662, 2025-5663
+- Y2025 S4 siblings 56/6: 2025-5662 done (B02: 79 rows = 57 shuffle + 22 new; 8 figures, 13 formulae; check-paper PASS 33/33, 70/70; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2025-5663
 - Y2025 S4 siblings 56/7: 2025-5672, 2025-5673
 - Y2025 S4 siblings 56/S: 2025C-56S2, 2025C-56S3
 - Y2025 S4 visually-impaired papers (compared with every series): 2025-56B, 2025C-56BS
-- 69 received file(s) waiting to be mined.
+- 68 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -42,6 +42,7 @@ Optional (yours)
 | 2025-5652 | 56/5/2 | MAIN | 74 | 14 | 60 | 3 | 10 | 0 |
 | 2025-5653 | 56/5/3 | MAIN | 78 | 18 | 60 | 2 | 11 | 0 |
 | 2025-5661 | 56/6/1 | MAIN | 79 | 79 | 0 | 10 | 14 | 0 |
+| 2025-5662 | 56/6/2 | MAIN | 79 | 22 | 57 | 8 | 13 | 0 |
 | 2025-5671 | 56/7/1 | MAIN | 78 | 78 | 0 | 5 | 16 | 0 |
 | 2025C-56S1 | 56/S/1 | COMPT | 73 | 73 | 0 | 1 | 11 | 0 |
 | 2026-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 16 | 105 |
