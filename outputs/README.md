@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T13:53:01Z · batch B02.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T13:58:19Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B02-20261211-1353-7862r.json](vault/CHE-VAULT-B02-20261211-1353-7862r.json) · 7862 rows in all
+- Newest vault: [CHE-VAULT-B02-20261211-1358-7973r.json](vault/CHE-VAULT-B02-20261211-1358-7973r.json) · 7973 rows in all
 - Checks: 16/16 pass
 
 Status - batch 2 · 3388 question rows saved · years closed: none yet
@@ -10,18 +10,18 @@ Status - batch 2 · 3388 question rows saved · years closed: none yet
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
-- 2025: 20 file(s) fully mined
+- 2025: 21 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S5 scheme 56/S/1 (12_043_MS_eng_56_S_1 2025.pdf)
 - Y2025 S5 scheme 56/S/2 (12_043_MS_eng_56_S_2 2025.pdf)
 - Y2025 S5 scheme 56/S/3 (12_043_MS_eng_56_S_3 2025.pdf)
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (CHE-08 Y§11)
-- 47 received file(s) waiting to be mined.
+- Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 46 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -49,7 +49,7 @@ Optional (yours)
 | 2025-5673 | 56/7/3 | MAIN | 76 | 19 | 57 | 6 | 16 | 22 |
 | 2025-56B | 56/B | MAIN | 78 | 78 | 0 | 0 | 20 | 105 |
 | 2025C-56BS | 56/B/S | COMPT | 81 | 81 | 0 | 0 | 17 | 96 |
-| 2025C-56S1 | 56/S/1 | COMPT | 73 | 73 | 0 | 1 | 11 | 0 |
+| 2025C-56S1 | 56/S/1 | COMPT | 73 | 73 | 0 | 1 | 15 | 106 |
 | 2025C-56S2 | 56/S/2 | COMPT | 73 | 18 | 55 | 1 | 11 | 0 |
 | 2025C-56S3 | 56/S/3 | COMPT | 73 | 19 | 54 | 1 | 11 | 0 |
 | 2026-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 16 | 105 |
