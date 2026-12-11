@@ -42,3 +42,7 @@ Every line below was written by che_gate.py from the data, never typed.
 - status erratum ER-B02-199: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B02-20261211-0951-4346r.json
+
+## 2026-12-11T09:54:22Z | checkpoint | kit 2026-12-11: resolve_doc opens a file by its sha256, not its name only (Q-041)
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B02-20261211-0954-4346r.json
