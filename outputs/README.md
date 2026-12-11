@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T10:23:43Z · batch B02.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T10:23:47Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B02-20261211-1023-4614r.json](vault/CHE-VAULT-B02-20261211-1023-4614r.json) · 4614 rows in all
+- Newest vault: [CHE-VAULT-B02-20261211-1023-4708r.json](vault/CHE-VAULT-B02-20261211-1023-4708r.json) · 4708 rows in all
 - Checks: 16/16 pass
 
-Status - batch 2 · 1861 question rows saved · years closed: none yet
+Status - batch 2 · 1934 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -20,7 +20,7 @@ Next (my work, in order)
 - Y2025 S3 2025-5661 ledger (origin of series 56/6)
 - Y2025 S3 2025-5671 ledger (origin of series 56/7)
 - Y2025 S3 2025C-56S1 ledger (origin of series 56/S, compartment)
-- 87 received file(s) waiting to be mined.
+- 86 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -29,6 +29,7 @@ Optional (yours)
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
 | 2025-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 11 | 0 |
+| 2025-5612 | 56/1/2 | MAIN | 73 | 21 | 52 | 3 | 14 | 0 |
 | 2025-5621 | 56/2/1 | MAIN | 74 | 74 | 0 | 8 | 17 | 0 |
 | 2025-5641 | 56/4/1 | MAIN | 78 | 78 | 0 | 8 | 13 | 0 |
 | 2026-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 16 | 105 |
