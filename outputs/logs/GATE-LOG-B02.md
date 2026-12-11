@@ -399,3 +399,17 @@ Every line below was written by che_gate.py from the data, never typed.
 - status erratum ER-B02-251: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B02-20261211-1206-6409r.json
+
+## 2026-12-11T12:10:50Z | 2025-5672 | S4 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 2, INSTANCES 77, FIGURES 5, FORMULAE 17
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 39
+- merged 2 row(s) into l1/CASES.csv · now 78
+- merged 77 row(s) into l1/INSTANCES.csv · now 3007
+- merged 5 row(s) into l1/FIGURES.csv · now 192
+- merged 17 row(s) into l1/FORMULAE.csv · now 570
+- check-paper: PASS · 2025-5672 · 33/33 questions · total 70/70
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B02-252: NEW -> IN-PROGRESS
+- PROGRESS: line updated (2025-5673 still to do)
+- pack: CHE-VAULT-B02-20261211-1210-6512r.json
