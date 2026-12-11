@@ -1,5 +1,5 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T14:05:04Z · batch B02.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-11T14:05:16Z · batch B02.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B02-20261211-1405-8027r.json](vault/CHE-VAULT-B02-20261211-1405-8027r.json) · 8027 rows in all
@@ -16,7 +16,6 @@ Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (CHE-08 Y§11)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)

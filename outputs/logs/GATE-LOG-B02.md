@@ -645,3 +645,8 @@ Every line below was written by che_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B02-20261211-1405-8027r.json
+
+## 2026-12-11T14:05:16Z | checkpoint | Y2025 S2b: every 2025 paper has a BLUEPRINTS row (23/23); all 2025 papers and schemes saved; year check left for the next session (her word 2026-12-11)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B02-20261211-1405-8027r.json
