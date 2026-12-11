@@ -46,3 +46,10 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-11T09:54:22Z | checkpoint | kit 2026-12-11: resolve_doc opens a file by its sha256, not its name only (Q-041)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B02-20261211-0954-4346r.json
+
+## 2026-12-11T10:00:15Z | S1R-2025 | OTHER | GATE PASS
+- part files: ERRATA 30
+- merged 30 row(s) into l1/ERRATA.csv · now 401
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B02-20261211-1000-4376r.json
