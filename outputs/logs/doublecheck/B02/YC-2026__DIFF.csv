@@ -1,0 +1,114 @@
+instance_id,field,part_value,check_value,detail,resolved
+2026-5633-Q03,numbers,2 2026 3 5633,,"only in the checker's reading: -; only in the vault: ['2', '2026', '3', '5633']",vault right
+2026-5633-Q03,options,"A) HO-C6H4-COOCH3 (OH ortho to COOCH3, drawn as a benzene ring) | B) HO-C6H4-OCOCH3 (OH ortho to OCOCH3, drawn as a benzene ring) | C) HOOC-C6H4-COCH3 (COOH ortho to COCH3, drawn as a benzene ring) | D) HOOC-C6H4-OCOCH3 (COOH ortho to OCOCH3, drawn as a benzene ring)",A) benzene ring with COOCH3 and OH ortho (methyl salicylate) | B) benzene ring with OCOCH3 and OH ortho | C) benzene ring with COCH3 and COOH ortho | D) benzene ring with OCOCH3 and COOH ortho (aspirin),"options differ at A, B, C, D",vault right
+2026-5633-Q28-b,numbers,2026 4 5633,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5633']",vault right
+2026-5633-Q31B-v,numbers,2 2026 5633,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5633']",vault right
+2026C-5673-Q09,numbers,2026 5673 9,,"only in the checker's reading: -; only in the vault: ['2026', '5673', '9']",vault right
+2026C-5673-Q21-a,numbers,2026 5673 6,,"only in the checker's reading: -; only in the vault: ['2026', '5673', '6']",vault right
+2026C-5673-Q21-b,numbers,2 2026 5673 7,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5673', '7']",vault right
+2026C-5673-Q22A-ii,numbers,2026 5673 8,,"only in the checker's reading: -; only in the vault: ['2026', '5673', '8']",vault right
+2026C-5673-Q31B-i-II,numbers,10 2026 3 5673,3,"only in the checker's reading: -; only in the vault: ['10', '2026', '5673']",vault right
+2026C-5673-Q31B-i-III,numbers,11 2026 5673,,"only in the checker's reading: -; only in the vault: ['11', '2026', '5673']",vault right
+2026C-5673-Q32A-ii-I,numbers,12 2026 5673,,"only in the checker's reading: -; only in the vault: ['12', '2026', '5673']",vault right
+2026C-5673-Q32A-ii-II,numbers,12 2026 5673,,"only in the checker's reading: -; only in the vault: ['12', '2026', '5673']",vault right
+2026C-56B7-Q09,numbers,5,,only in the checker's reading: -; only in the vault: ['5'],vault right
+2026-56B-Q17-d1,marks_part,,2,marks differ,vault right
+2026-56B-Q23-d2,marks_part,,3,marks differ,vault right
+2026-56B-Q25B-i-I,numbers,26 28 4,26 28,only in the checker's reading: -; only in the vault: ['4'],vault right
+2026-56B-Q29-c,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2026-56B-Q30-a,numbers,,15 20 80 85,"only in the checker's reading: ['15', '20', '80', '85']; only in the vault: -",vault right
+2026-5613-Q04,numbers,1 2026 5613,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5613']",vault right
+2026-5613-Q04,options,A) t_1/2 against [R]_0: straight line rising from the origin | B) t_1/2 against [R]_0: horizontal line | C) Rate against Concentration: horizontal line | D) Rate against Concentration: curve falling steeply and levelling off,A) graph of t1/2 vs [R]0: straight line rising from the origin | B) graph of t1/2 vs [R]0: horizontal straight line | C) graph of Rate vs Concentration: horizontal straight line | D) graph of Rate vs Concentration: curve falling steeply then levelling off,"options differ at A, B, C, D",vault right
+2026-5613-Q04,figure_values,2,0 2,only in the checker's reading: ['0']; only in the vault: -,vault right
+2026-5621-Q20-b,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2026-5621-Q26-a,numbers,1 2026 5621,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5621']",vault right
+2026-5621-Q30-a-ii,numbers,2 2026 4 5621,,"only in the checker's reading: -; only in the vault: ['2', '2026', '4', '5621']",vault right
+2026-5621-Q30A-c-i,numbers,2 2026 3 5621,,"only in the checker's reading: -; only in the vault: ['2', '2026', '3', '5621']",vault right
+2026-5621-Q30A-c-ii,numbers,2026 4 5621,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5621']",vault right
+2026-5621-Q31A-b-ii,numbers,2026 5 5621,,"only in the checker's reading: -; only in the vault: ['2026', '5', '5621']",vault right
+2026-5621-Q31B-a-iii,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",vault right
+2026-5641-Q21-a,numbers,1 2 2026 368 4 5641,368,"only in the checker's reading: -; only in the vault: ['1', '2', '2026', '4', '5641']",vault right
+2026-5641-Q22-a,numbers,2 2026 5641,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5641']",vault right
+2026-5641-Q22-b,numbers,2 2026 273 278 3 4 5641,273 278,"only in the checker's reading: -; only in the vault: ['2', '2026', '3', '4', '5641']",vault right
+2026-5632-Q03,numbers,2026 3 5632,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5632']",vault right
+2026-5632-Q03,options,"A) C6H5-Cl (drawn as a benzene ring) | B) 2,4-(CH3)2C6H3-Cl (CH3 ortho and CH3 para to Cl, drawn as a benzene ring) | C) 4-CH3O-C6H4-Cl (para, drawn as a benzene ring) | D) 2,4-(O2N)2C6H3-Cl (NO2 ortho and NO2 para to Cl, drawn as a benzene ring)","A) chlorobenzene (C6H5Cl) | B) 1-chloro-2,4-dimethylbenzene: Cl, CH3 ortho to Cl, H3C para to Cl | C) 4-chloroanisole: Cl and CH3O para | D) 1-chloro-2,4-dinitrobenzene: Cl, NO2 ortho to Cl, O2N para to Cl","options differ at A, B, C, D",vault right
+2026-5632-Q08,numbers,2026 4 5632,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5632']",vault right
+2026-5632-Q08,options,"A) C6H5-CH2-NH2 (drawn as a benzene ring) | B) H3C-C6H4-NH2 (para, drawn as a benzene ring) | C) O2N-C6H4-NH2 (para, drawn as a benzene ring) | D) C6H5-NH2 (drawn as a benzene ring)",A) C6H5-CH2-NH2 (benzylamine) | B) H3C-C6H4-NH2 (para) | C) O2N-C6H4-NH2 (para) | D) C6H5-NH2 (aniline),"options differ at A, B, C, D",vault right
+2026-5632-Q33B-v,numbers,2 2026 5632,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5632']",vault right
+2026-5612-Q02,numbers,1 2026 5612,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5612']",vault right
+2026-5612-Q02,options,A) t_1/2 against [R]_0: straight line rising from the origin | B) t_1/2 against [R]_0: horizontal line | C) Rate against Concentration: horizontal line | D) Rate against Concentration: curve falling steeply and levelling off,A) graph of t1/2 vs [R]0: straight line rising from the origin | B) graph of t1/2 vs [R]0: horizontal straight line | C) graph of Rate vs Concentration: horizontal straight line | D) graph of Rate vs Concentration: curve falling steeply then levelling off,"options differ at A, B, C, D",vault right
+2026-5612-Q02,figure_values,2,0 2,only in the checker's reading: ['0']; only in the vault: -,vault right
+2026-5612-Q06,numbers,2026 3 5612,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5612']",vault right
+2026-5612-Q06,options,A) CH3MgBr | B) C6H11-CH2MgBr (drawn as a cyclohexane ring) | C) C6H11-MgBr (drawn as a cyclohexane ring) | D) C6H11-CH2CH2MgBr (drawn as a cyclohexane ring),A) CH3MgBr | B) cyclohexyl-CH2MgBr | C) cyclohexyl-MgBr | D) cyclohexyl-CH2CH2MgBr,"options differ at B, C, D",vault right
+2026-5652-Q08,numbers,1386 2,1386,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5652-Q17-a,numbers,1 2026 5652,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5652']",vault right
+2026-5652-Q19B-d1,marks_part,,2,marks differ,vault right
+2026-5652-Q19B-d2,marks_part,,2,marks differ,vault right
+2026-5652-Q30-a-i,numbers,2 2026 5652,413,"only in the checker's reading: ['413']; only in the vault: ['2', '2026', '5652']",vault right
+2026-5652-Q30-a-ii,numbers,2026 3 5652,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5652']",vault right
+2026-5652-Q31B-ii-I,numbers,2 2026 4 5652,2,"only in the checker's reading: -; only in the vault: ['2026', '4', '5652']",vault right
+2026-5652-Q31B-ii-II,numbers,2 2026 4 5 5652,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5', '5652']",vault right
+2026-5611-Q01,numbers,1 2026 5611,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5611']",vault right
+2026-5611-Q01,options,A) t_1/2 against [R]_0: straight line rising from the origin | B) t_1/2 against [R]_0: horizontal line | C) Rate against Concentration: horizontal line | D) Rate against Concentration: curve falling steeply and levelling off,A) graph of t1/2 vs [R]0: straight line rising from the origin | B) graph of t1/2 vs [R]0: horizontal straight line | C) graph of Rate vs Concentration: horizontal straight line | D) graph of Rate vs Concentration: curve falling steeply then levelling off,"options differ at A, B, C, D",vault right
+2026-5611-Q01,figure_values,2,0 2,only in the checker's reading: ['0']; only in the vault: -,vault right
+2026-5611-Q19A-i,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5622-Q26-a,numbers,1 2026 3 5 5622,,"only in the checker's reading: -; only in the vault: ['1', '2026', '3', '5', '5622']",vault right
+2026-5622-Q29-a-ii,numbers,1 2026 4 5622,,"only in the checker's reading: -; only in the vault: ['1', '2026', '4', '5622']",vault right
+2026-5622-Q29A-c-i,numbers,2 2026 5622,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5622']",vault right
+2026-5622-Q29A-c-ii,numbers,2026 3 5622,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5622']",vault right
+2026-5622-Q32A-b-ii,numbers,2026 4 5622,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5622']",vault right
+2026C-5671-Q07,numbers,1 2026 5671,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5671']",vault right
+2026C-5671-Q26-b,numbers,2 2026 5671,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5671']",vault right
+2026C-5671-Q29-a-ii,numbers,,12 3,"only in the checker's reading: ['12', '3']; only in the vault: -",vault right
+2026C-5671-Q31A-ii-I,numbers,2026 3 5671,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5671']",vault right
+2026C-5671-Q31A-ii-II,numbers,2026 3 5671,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5671']",vault right
+2026C-5671-Q33B-i-II,numbers,2026 3 5 5671,3,"only in the checker's reading: -; only in the vault: ['2026', '5', '5671']",vault right
+2026C-5671-Q33B-i-III,numbers,2026 5671 6,,"only in the checker's reading: -; only in the vault: ['2026', '5671', '6']",vault right
+2026-5631-Q01,numbers,1 2026 5631,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5631']",vault right
+2026-5631-Q01,options,"A) C6H5-CH2-Cl (drawn as a benzene ring) | B) 4-Cl-C6H4-CH3 (para, drawn as a benzene ring) | C) CH3-Cl | D) C6H11-Cl (Cl on a saturated six-membered ring, drawn)",A) benzyl chloride: Kekule ring with CH2-Cl | B) 4-chlorotoluene: Kekule ring with CH3 and Cl on opposite (para) carbons | C) CH3-Cl | D) chlorocyclohexane: plain hexagon with Cl,"options differ at A, B, D",vault right
+2026-5631-Q06,numbers,2 2026 5631,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5631']",vault right
+2026-5631-Q06,options,"A) O2N-C6H4-NH2 (para, drawn as a benzene ring) | B) C6H5-CH2NH2 (drawn as a benzene ring) | C) H3C-C6H4-NH2 (para, drawn as a benzene ring) | D) C6H5-NH2 (drawn as a benzene ring)",A) 4-nitroaniline: O2N and NH2 para | B) benzylamine: C6H5-CH2NH2 | C) 4-methylaniline: H3C and NH2 para | D) aniline: C6H5-NH2,"options differ at A, B, C, D",vault right
+2026-5631-Q32B-iii,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2026-5631-Q32B-v,numbers,2026 3 5631,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5631']",vault right
+2026-5653-Q11,numbers,1386 2,1386,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5653-Q19-a,numbers,2026 5 5653,,"only in the checker's reading: -; only in the vault: ['2026', '5', '5653']",vault right
+2026-5653-Q20B-d1,marks_part,,2,marks differ,vault right
+2026-5653-Q20B-d2,marks_part,,2,marks differ,vault right
+2026-5653-Q27-b,numbers,1,,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5653-Q29-a-i,numbers,1 2026 5653,413,"only in the checker's reading: ['413']; only in the vault: ['1', '2026', '5653']",vault right
+2026-5653-Q29-a-ii,numbers,2 2026 5653,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5653']",vault right
+2026-5653-Q32B-ii-I,numbers,2 2026 3 5653,2,"only in the checker's reading: -; only in the vault: ['2026', '3', '5653']",vault right
+2026-5653-Q32B-ii-II,numbers,2 2026 4 5653,,"only in the checker's reading: -; only in the vault: ['2', '2026', '4', '5653']",vault right
+2026-5643-Q16,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2026-5643-Q21-b,numbers,1 2 2026 4 5643,,"only in the checker's reading: -; only in the vault: ['1', '2026', '4', '5643']",vault right
+2026-5643-Q22-a,numbers,0 2 2026 4 5 5643,0 5,"only in the checker's reading: -; only in the vault: ['2', '2026', '4', '5643']",vault right
+2026-5643-Q22-b,numbers,2026 3 5643,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5643']",vault right
+2026-5651-Q07,numbers,1386 2,1386,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5651-Q10,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5651-Q17B-d1,marks_part,,2,marks differ,vault right
+2026-5651-Q17B-d2,marks_part,,2,marks differ,vault right
+2026-5651-Q19-a,numbers,1 2026 5651,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5651']",vault right
+2026-5651-Q29-a-i,numbers,2 2026 5651,413,"only in the checker's reading: ['413']; only in the vault: ['2', '2026', '5651']",vault right
+2026-5651-Q29-a-ii,numbers,2026 3 5651,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5651']",vault right
+2026-5651-Q33B-ii-I,numbers,2 2026 4 5651,2,"only in the checker's reading: -; only in the vault: ['2026', '4', '5651']",vault right
+2026-5651-Q33B-ii-II,numbers,2 2026 4 5 5651,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5', '5651']",vault right
+2026-5642-Q03,numbers,1 2026 5642,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5642']",vault right
+2026-5642-Q21-a,numbers,2 2026 5642,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5642']",vault right
+2026-5642-Q21-b,numbers,2 2026 3 4 5642,,"only in the checker's reading: -; only in the vault: ['2', '2026', '3', '4', '5642']",vault right
+2026-5642-Q23-a,numbers,0 2026 4 5 5642,0 5,"only in the checker's reading: -; only in the vault: ['2026', '4', '5642']",vault right
+2026-5623-Q21-a,numbers,2026 5 5623,,"only in the checker's reading: -; only in the vault: ['2026', '5', '5623']",vault right
+2026-5623-Q28A-a-i,marks_part,1,,marks differ,vault right
+2026-5623-Q30-a-ii,numbers,1 2026 4 5623,,"only in the checker's reading: -; only in the vault: ['1', '2026', '4', '5623']",vault right
+2026-5623-Q30A-c-i,numbers,2 2026 5623,,"only in the checker's reading: -; only in the vault: ['2', '2026', '5623']",vault right
+2026-5623-Q30A-c-ii,numbers,2026 3 5623,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5623']",vault right
+2026-5623-Q33A-b-ii,numbers,2026 4 5623,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5623']",vault right
+2026C-5672-Q05,numbers,1 2026 5672,,"only in the checker's reading: -; only in the vault: ['1', '2026', '5672']",vault right
+2026C-5672-Q22A-iii,numbers,2026 5672 6,,"only in the checker's reading: -; only in the vault: ['2026', '5672', '6']",vault right
+2026C-5672-Q26-b,numbers,2026 5672 7,,"only in the checker's reading: -; only in the vault: ['2026', '5672', '7']",vault right
+2026C-5672-Q32B-i-II,numbers,2 2026 3 5672,3,"only in the checker's reading: -; only in the vault: ['2', '2026', '5672']",vault right
+2026C-5672-Q32B-i-III,numbers,2026 3 5672,,"only in the checker's reading: -; only in the vault: ['2026', '3', '5672']",vault right
+2026C-5672-Q33A-ii-I,numbers,2026 4 5672,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5672']",vault right
+2026C-5672-Q33A-ii-II,numbers,2026 4 5672,,"only in the checker's reading: -; only in the vault: ['2026', '4', '5672']",vault right
+2026-56B-Q17-d2,step_marks,0.5 | 0.5,0.5,scoring-line marks differ,vault right
+2026-56B-Q30B-b-ii,step_marks,0.5 | 0.5,0.5,scoring-line marks differ,vault right
+2026C-56B7-Q31A-ii-d1,step_marks,1,0.5,scoring-line marks differ,vault right
