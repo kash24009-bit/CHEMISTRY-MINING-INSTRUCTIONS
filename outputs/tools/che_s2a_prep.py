@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Ported 2026-11-20 from the Physics (042) project: T/phy_s2a_prep.py of its vault branch (2026-11-16). Examples and calibration notes cite Physics papers (history).
 # Calibrated on Physics papers and schemes: on this subject's first paper or scheme, compare what it locates with the page images, and extend it per CHE-07 R§11.3 if it falls short.
-"""Worksheet for one S2a unit (a year's printed constants, CHE-08 Y§3). Edition 2026-10-26 (B08).
+"""Worksheet for one S2a unit (a year's printed constants, CHE-08 Y§3). Edition 2026-10-26 (B08); --all-pages added 2026-12-06 (B01, Chemistry).
 Locating only: lists every question paper of the year with its file, its English instructions
 pages and the text-layer lines that look like constants (papers without a text layer: none), the
 template rows and the standard values for the script check. No value may be copied from it.
@@ -17,14 +17,20 @@ V = '/home/claude/vault'
 STD = {'c': '2.998e8 m/s', 'h': '6.626e-34 J s', 'e': '1.602e-19 C', 'mu0': '4*pi*1e-7 T m/A', 'eps0': '8.854e-12 C^2 N^-1 m^-2',
        '1/(4*pi*eps0)': '8.988e9 N m^2 C^-2', 'm_e': '9.109e-31 kg', 'm_n': '1.675e-27 kg', 'm_p': '1.673e-27 kg',
        'N_A': '6.022e23 per mol', 'k_B': '1.381e-23 J/K', 'R_nucleus': '~1e-15 m'}
+STD_CHE = {'R': '8.314 J K^-1 mol^-1 = 0.0821 L atm K^-1 mol^-1 = 0.0831 L bar K^-1 mol^-1', 'F': '96485 C mol^-1 (96500 commonly printed)',
+           'N_A': '6.022e23 mol^-1', 'ln 10': '2.303', '2.303RT/F at 298 K': '0.0591 V', 'log 2': '0.3010', 'log 3': '0.4771',
+           'log 4': '0.6021', 'log 5': '0.6990', 'log 6': '0.7782', 'log 7': '0.8451', 'log 8': '0.9031', 'log 9': '0.9542'}
+CHE_PAT = r'(R\s*=\s*(8\s*[.·]\s*3|0\s*[.·]\s*08)|F\s*=\s*9[56]|N\s*_?A\s*=|Avogadro|\blog\s*\(?\s*\d|\bln\s*\d|antilog|2\s*[.·]\s*303|0\s*[.·]\s*059|\bh\s*=\s*6\s*[.·]\s*6|\bc\s*=\s*3\s*[.·×x])'
 ap = argparse.ArgumentParser(); ap.add_argument('--year', required=True); ap.add_argument('--template', required=True)
-ap.add_argument('--out', required=True); a = ap.parse_args()
+ap.add_argument('--out', required=True)
+ap.add_argument('--all-pages', action='store_true', help='Chemistry: also scan every English page for printed constants and log values (CONVENTIONS "CONSTANTS in Chemistry (B00)")')
+a = ap.parse_args()
 F = [f for f in K.table(V, 'l1/FILES.csv') if f['year'] == a.year and f['kind'] in ('QP', 'SQP')]
 L = [f'# S2a worksheet {a.year} · {len(F)} question papers · locating only: every value from a 300 dpi crop', '',
      f'CONSTANTS header: `{open(f"{V}/l1/CONSTANTS.csv").readline().strip()}`', '',
      f'## Template rows ({a.template})'] + [f'- `{",".join(r.values())}`' for r in K.table(V, 'l1/CONSTANTS.csv') if r['paper_id'] == a.template]
 L += ['', '## Standard values for the script check (a difference is a misread, re-read at 400 dpi, or a printed value kept with a note)']
-L += [f'- {k} = {v}' for k, v in STD.items()]
+L += [f'- {k} = {v}' for k, v in (STD_CHE if a.all_pages else STD).items()]
 L += ['', '## Papers (English instruction pages among pp 1-5; constant-like lines from the text layer, to locate only)']
 for f in sorted(F, key=lambda x: x['paper_id']):
     pdf = S4.resolve_pdf(f['file_id'])
@@ -40,5 +46,18 @@ for f in sorted(F, key=lambda x: x['paper_id']):
                 hits.append(f'p{p}: ' + re.sub(r'\s{2,}', ' ', ln.strip())[:110])
     L.append(f"- **{f['paper_id']}** {f['file_id']} {f['name']} ({f['pages']} pp): pages 1-5 {first}")
     L += [f'  - {h}' for h in hits[:16]] or ['  - no text layer: read the instructions pages from the images']
+    if a.all_pages:
+        body = []
+        for p, k in sorted(kinds.items()):
+            if p <= 5 or k == 'hi':
+                continue
+            t = subprocess.run(['pdftotext', '-layout', '-f', str(p), '-l', str(p), pdf, '-'], capture_output=True, text=True).stdout
+            if len(re.findall('[\u0900-\u097F]', t)) > 20:
+                continue  # a Hindi page (Unicode Devanagari): never listed (her decision 2026-12-06, English only)
+            for ln in t.splitlines():
+                if re.search(CHE_PAT, ln) and re.search(r'[A-Za-z]{3}', ln):
+                    body.append(f'p{p} ({k}): ' + re.sub(r'\s{2,}', ' ', ln.strip())[:130])
+        L.append(f'  - body pages 6-{f["pages"]} (English or unsettled pages; Unicode-Hindi pages skipped; an unsettled page is decided on its image, and a Hindi page is never read): {len(body)} constant-like line(s)')
+        L += [f'    - {h}' for h in body]
 open(a.out, 'w').write('\n'.join(L) + '\n')
 print(a.out, len(F), 'papers')

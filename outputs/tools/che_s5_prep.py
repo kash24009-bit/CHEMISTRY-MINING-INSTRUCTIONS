@@ -27,13 +27,14 @@ def answers(fid, first, last):
     out, cur, want = {}, None, 1
     # B09: sample-paper schemes head answers "ANS 1" with no answer-page header (Physics-MS_Term2.pdf, 2021-22)
     # B10: the 2023 55/4 scheme heads answers 'Q1.', 'Q12.' (Marking scheme 55-4-1,2,3 merged.pdf: located 11 of 35 before)
-    start = re.compile(r'^\s{0,10}(?:ANS\.?\s*|Q\.?\s*)?(\d{1,2})\s*(?:\.(?!\d)|$|\s{2,}|\()', re.I)   # '17.', '17' alone, '17   text', '17 (a)', 'ANS 17', 'Q17.'
+    start = re.compile(r'^\s{0,10}(?:ANS\.?\s*|Q\.?\s*)?(\d{1,2})(?-i:[AB])?\s*(?:\.(?!\d)|$|\s{2,}|\()', re.I)   # '17.', '17' alone, '17   text', '17 (a)', 'ANS 17', 'Q17.'; CHE B00: '17A', '17B' (OR sides in the Chemistry 2026-27 sample scheme)
     ans_head = re.compile(r'^\s{0,10}ANS\.?\s*\d{1,2}\b', re.I)
     begun = False                     # answers start after the first answer-page header (or the first "ANS n" line)
     for p in range(first, last + 1):
         for line in page_text(fid, p).splitlines():
             if not begun:
                 begun = bool(re.search(r'(?-i:VALUE\s*POINT)|MARKING\s+SCHEME\s*:', line, re.I))   # B10: header capitals only; examiner rule 4's prose 'value points' started the count early
+                begun = begun or bool(re.match(r'^\s*SECTION\s*[-–]?\s*A\s*$', line, re.I))   # CHE B00: the Chemistry 2026-27 sample scheme (Chemistry-MS.pdf) has no VALUE POINT header; its answers follow a bare "Section-A" line (located 0 of 33 before)
                 if not ans_head.match(line):
                     continue
                 begun = True

@@ -2,7 +2,7 @@
 # Ported 2026-11-20 from the Physics (042) project: T/phy_s4_prep.py of its vault branch (2026-11-16). Examples and calibration notes cite Physics papers (history).
 # Calibrated on Physics papers and schemes: on this subject's first paper or scheme, compare what it locates with the page images, and extend it per CHE-07 R§11.3 if it falls short.
 """Sibling worksheet for one S4 paper unit (her decision 2026-10-21; CHE-07 R§5, card D15).
-The S4 extension of che_s3_prep.py. Edition 2026-10-26 (B08). It locates and compares only:
+The S4 extension of che_s3_prep.py. Edition 2026-10-26 (B08); footer codes skipped 2026-12-06 (B01, Chemistry). It locates and compares only:
 no value it prints may be copied into a row except through --write-repeats, after the reader
 has confirmed the repeat on its band.
 
@@ -128,7 +128,8 @@ def page_lines(pdf, p):
         out.append((' '.join(t for _, t in ln), [t for _, t in ln], ln[0][0] / pw))
     return out
 
-FOOT = re.compile(r'P\.?\s*T\.?\s*O|Page\s+\d+\s+of\s+\d+|\b\d{2}\s*/\s*[\w()&]+\s*/\s*\d\b|^\s*\d{1,2}-\d{2}/')
+FOOT = re.compile(r'P\.?\s*T\.?\s*O|Page\s+\d+\s+of\s+\d+|\b\d{2}\s*/\s*[\w()&]+\s*/\s*\d\b|^\s*\d{1,2}-\d{2}/'
+                  r'|\*\s*[0-9A-Z]{6,12}\s*\*|\^\s*\d{2}\s*(\(\w\))?(/\s*\w+)*\s*\^')   # B01: Chemistry footer codes *5682F11*, ^56/3/2^, ^56(B)^
 HEAD = re.compile(r'^\s*SECTION\s*[-–—]?\s*[A-E]\s*$', re.I)
 BLOCK = re.compile(r'^(Directions?|Note\s*:|For Questions|Questions?\s+(number|no\.?|numbers)?\s*\d+\s*(to|and)\s*\d+|Question\s+numbers?)', re.I)
 QSTART = re.compile(r'^(\d{1,2})\.$')
@@ -565,6 +566,14 @@ def write_repeats(a):
                 d2 = d2.replace(o_, n_)
             if d2 != g['description']:
                 warn.append(f'{g["figure_id"]}: figure ids in the copied description rewritten to this paper\'s; confirm'); g['description'] = d2
+    # B01 (Q-006): the same for the copied rows' own text (a stem can end "[..., F-<origin>-01]")
+    for o in new:
+        for k in ('stem', 'givens', 'unknown', 'options'):
+            v2 = o.get(k, '')
+            for o_, n_ in FIDMAP.items():
+                v2 = v2.replace(o_, n_)
+            if v2 != o.get(k, ''):
+                warn.append(f'{o["instance_id"]}: figure ids in the copied {k} rewritten to this paper\'s; confirm'); o[k] = v2
     # ARSET: only the paper's first A-R row
     allrows = ins + new
     ars = sorted([r for r in allrows if r['q_type'] == 'AR'], key=lambda r: (int(r['q_no']), r['instance_id']))
