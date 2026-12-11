@@ -1,0 +1,89 @@
+instance_id,step_marks,key,numbers,note
+2026-5621-Q28A-a,1,,,1 beside '(a) The Carbohydrates which reduce Fehling's solution or Tollens' reagent are referred to as reducing sugars.' (p5)
+2026-5611-Q16,1,(C),,(p3)
+2026-5611-Q32A-i-II,1,,,scheme prints this choice as '32(a).'; 1 beside '(II) Due to low ΔhydH° and high ΔaH° of Cu.' (p7)
+2026-5611-Q08,1,(D),,(p3)
+2026-5611-Q26-a,1,,,1 beside '(a) Due to extensive association of carboxylic acid molecules through intermolecular hydrogen bond./ Dimer formation takes place' (p5)
+2026-5611-Q31A-ii-I,1,,,"scheme prints this choice as '31(a).'; one 1 for (ii)(I), printed beside the first route: C6H5COCH3 -[NaOI, H+]-> C6H5COOH; '/' alternative pasted below: C6H5COCH3 -[KMnO4-KOH, Heat]-> C6H5COOK -[H3O+]-> C6H5COOH (p6)"
+2026-5611-Q27-a,1,,,"1 beside the reaction: phenol -[(i) CHCl3 + aq NaOH, (ii) H+]-> o-hydroxybenzaldehyde (CHO ortho to OH, as drawn) (p5)"
+2026-5611-Q10,1,(C),,(p3)
+2026-5612-Q16,1,(A),,key printed as bare letter 'A' (no brackets) (p3)
+2026-5612-Q17,0.5 | 1 | 0.5,,,½ beside '• Positive Deviation'; 1 beside '• Due to stronger interaction of ethanol-ethanol than ethanol-acetone'; ½ beside '• Boiling point will decrease' (p3)
+2026-5613-Q15,1,(A),,key printed as bare letter 'A' (no brackets) (p3)
+2026-5613-Q03,1,(C),,key printed as bare letter 'C' (no brackets) (p3)
+2026-5621-Q19-a,1,,,1 beside 'Because Cr has unpaired 4s electron ... / Because loss of one electron gives stable 3d5 configuration in Cr whereas Zn has high ionisation enthalpy ...' (p4)
+2026-5621-Q11,1,(B),,(p3)
+2026-5621-Q26-a,1,,,1 beside a drawn structure only: cyclohexene ring with Br on the ring carbon next to the C=C (3-bromocyclohexene as drawn; no name printed) (p5)
+2026-5621-Q25-a,1 | 1,,,"first 1 beside '... therefore no unpaired electrons hence it is diamagnetic' ([Co(NH3)6]3+, NH3 strong field ligand); second 1 printed between 'In [CoF6]3-, F- being a weak field ligand cannot cause pairing. It has unpaired' and 'electrons and is paramagnetic.' (p4)"
+2026-5621-Q22,0.5 | 0.5 | 0.5 | 0.5 | 1,,M_B = 60 g mol^-1,½ beside 'ΔTb = Kb X WB/MB X 1000/WA'; ½ beside 'ΔTb = Tb - T0b = 353.93-353.23 = 0.70 K'; ½ beside '0.70 = 2.52 X 1.5/MB X 1000/90'; ½ beside 'MB = 2.52 X 1.5 X 1000 / (0.70 X 90)'; 1 beside 'MB = 60 g mol-1' with '(Deduct ½ mark if no or incorrect unit is given)'; line 'MB = 3780/63' carries no mark (p4)
+2026-5621-Q31B-a-ii,1,,,1 beside '(ii) Propanal reduces Tollens' reagent to silver whereas propanone does not.' (p8; 31(B) heading on p7)
+2026-5621-Q33B-a-iii,1,,,"1 beside '(iii) H2, Ni/Pd/Pt / LiAlH4 / NaBH4' (p9)"
+2026-5621-Q23,0.5 | 0.5 | 1 | 1,,E°cell = 0.14 V; E_cell = 0.1105 V,cell 'Sn(s)|Sn2+(0.001M)||H+(0.01M)|H2(g)(1 bar)|Pt(s)' unmarked; ½ beside 'E°cell = 0 - (- 0.14 V) = 0.14 V'; ½ beside 'Ecell = E°cell - 0.059/2 log [Sn2+]/[H+]2'; 1 beside '= 0.14 V - 0.059/2 log (0.001)/(0.01)2'; lines '= 0.14 V - 0.059/2 log 10' and '=0.14 V - 0.0295 V' unmarked; 1 beside '= 0.1105 V' (p4)
+2026-5622-Q26-c,1,,,1 beside '(c) Because of formation of planar carbocation / sp2 hybridised carbon so nucleophile can attack equally from both sides.' (p5)
+2026-5622-Q25-a,1 | 1,,,"first 1 beside 'In [Fe(H2O)6]2+, H2O is a weak field ligand and 3d electrons do not pair up. Hence it is paramagnetic.'; second 1 beside 'In [Fe(CO)5] CO is a strong field ligand, pairing takes place. Hence it is diamagnetic.' (p4)"
+2026-5623-Q18-a,1,,,1 beside '(a) The collisions among the reacting species which results in the formation of products.' (p3)
+2026-5623-Q26-c,1,,,"1 beside '(c) It is because with the decrease in size and mass of halogen atom, the magnitude of van der Waal forces decreases.' (p5)"
+2026-5631-Q23-d1,1,,,1 printed at the foot of the two-line statement 'Limiting molar conductivity is equal to the sum of individual contributions of cation and anion.' (no part label printed; last row on p4)
+2026-5631-Q29B-b-ii,1,,,printed after 'OR' within 29(b): 1 beside '(b) (ii)DNA is double stranded whereas RNA is single stranded. (or any other)' (p6)
+2026-5631-Q07,1,(B),,(p3)
+2026-5631-Q32B-iii,1,,,32 (b) (after OR): 1 beside '(iii) (CH3)3C-CO-CH3 < CH3COCH3 < CH3CHO' (structure drawn with C=O) (p8)
+2026-5631-Q30-a-i,1,,,one combined cell '1+1' printed beside the single line '(a) (i) CrO3/PCC (ii) Acidified KMnO4 (or any other suitable reagent)'; the first 1 taken for (i) (p7)
+2026-5631-Q30-a-ii,1,,,one combined cell '1+1' printed beside the single line '(a) (i) CrO3/PCC (ii) Acidified KMnO4 (or any other suitable reagent)'; the second 1 taken for (ii) (p7)
+2026-5631-Q21-b,1,,,1 beside '(b) Glucose on reaction with acetic anhydride gives stable glucose pentaacetate which confirms the presence of five -OH groups (or chemical equation).' (p4)
+2026-5631-Q30B-c-ii,0.5 | 0.5,,,"30 (c), after OR: cell '½ + ½' beside '(ii) (CH3)3C - I + C2H5OH' (p7)"
+2026-5632-Q21-b,1,,,"1 beside '(b) On reaction with (CH3CO)2O, glucose forms stable pentaacetate. or chemical equation' (p4)"
+2026-5632-Q13,1,(A),,(p3)
+2026-5633-Q25-a,1,,,"1 beside the scheme: aniline (NH2) -[H2SO4]-> anilinium hydrogensulphate (+NH3 HSO4-) -[453-473 K]-> p-aminobenzenesulphonic acid (NH2 para to SO3H, as drawn); pasted image with faint watermark, all labels legible (p5)"
+2026-5633-Q06,1,(D),,(p3)
+2026-5641-Q33A-iii,1,,96500 C,"scheme prints this choice as '33 (a)'; last mark '1' of the (a) column printed between the (ii) overall-reaction line and '(iii) 96500 C' (the column runs above its lines on p8; (i) closes with 1 beside E°cell = 0.0295 x 15 = 0.4425 V, (ii) takes ½, ½, 1), so this 1 is (iii)'s (p8)"
+2026-5641-Q25B-ii,0.5 | 0.5,,,scheme prints this choice as '25 (b)' after OR; ½ beside '(ii) NH3 being a strong field ligand pair up the unpaired electrons in Co3+ leaving two d-orbitals empty for d2sp3 hybridization forming inner orbital complex.'; ½ beside 'Whereas it cannot pair up in Ni2+ as only one 'd' orbital is left empty after pairing which is not possible and hence outer d-orbital is used. / Diagrammatic representation' (p5)
+2026-5641-Q10,1,(D),,(p3)
+2026-5641-Q12,1,(B),,(p3)
+2026-5641-Q30-b,1,,,1 printed just below '(b) Those which reduce Tollen's reagent/Fehling solution.' and above the ½ of '(c)(i) D- stands for Configuration' (p6)
+2026-5641-Q31B-v,0.5 | 0.5,,,"scheme prints this choice as '31 (b)' after OR; cell '½ +½' beside '(v) Fe2+ , Ti3+' (p7)"
+2026-5641-Q16,1,(A),,(p3)
+2026-5641-Q25B-i-II,0.5,,,one cell '½ + ½' printed beside the single line '(b)(i) ( I )Nil / zero (II) 2'; the second ½ taken for (II) '2' (p5)
+2026-5642-Q21-b,1,,,1 beside a drawn structure only: benzene ring with HO and CH2CH2Br para to each other (no name printed) (p4)
+2026-5642-Q19-d1,1,,,"Q19 prints three unlabelled lines: 'Sucrose' 1, 'Glucose and fructose' ½, 'No' ½; d1 taken as the first line 'Sucrose' with its 1 (part labels not printed; whether d1 covers only 'Sucrose' is the skeleton's split) (p3)"
+2026-5643-Q21-a,1,,,1 beside a drawn structure only: CH3-C(CH3)=CH2 (no name printed) (p4)
+2026-5643-Q07,1,(A),,(p3)
+2026-5651-Q33A-ii-II,1,,,33 (a)(ii): 1 beside '(II) Equal amounts of dextro and laevo enantiomers in a mixture.' (p9)
+2026-5651-Q30A-b-i,1,,1 Faraday,"30 (b): 1 beside '(b) (i)1 Faraday', followed by OR and (b)(ii) (p7)"
+2026-5651-Q33A-i-III,1,,,33 (a)(i): 1 beside '(III) It is slowly oxidised in presence of light to give poisonous gas phosgene/ 2CHCl3 + O2 -[light]-> 2COCl2 + 2HCl' (p9)
+2026-5651-Q29-c,1,,,"the second of two stacked 1s, printed between the end of (b)(ii) and '(c) Because of repulsion between two alkyl groups.'; the first 1 goes to (b)(ii) (p7)"
+2026-5651-Q26-b,0.5 | 0.5,,,½ beside '(b) +3'; ½ beside 'sp3d2' (p5)
+2026-5651-Q17B-d1,1,,,"17 (b) after OR: 1 beside 'At a given temperature, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas.' (the answer goes on: ½ beside p = KH xCO2, ½ beside xCO2 = 760/(1.25 X 10^6) = 6.08 x 10^-4) (p4)"
+2026-5651-Q06,1,(B),,(p3)
+2026-5651-Q20-a,0.5 | 0.5,,,cell '½+½' beside '(a) Glucose and fructose' (p4)
+2026-5652-Q25-b,0.5 | 0.5,,,cell '½+½' beside '(b) When several donor atoms are present in single ligand.' over 'Example : EDTA (or any other correct example)' (p5)
+2026-5652-Q26-a,1,,,1 beside '(a) [Cr(H2O)4Cl2] Cl. 2H2O' (p5)
+2026-5653-Q24,1 | 1 | 1,,"Ea = 55,143.36 J mol^-1 or 55.14 kJ mol^-1","1 beside 'log K2/K1 = Ea/2.303R [T2 - T1]/[T1 T2]'; 1 printed between 'K2 = 4 K1' and 'log 4 = Ea/(2.303 x 8.314) [320- 300]/[300 x320 ]'; lines '0.60 = Ea/19.147 x 20/(300 x 320)' and 'Ea = 0.60 x 19.147 x 300 x 320 / 20' unmarked; 1 printed between that line and '= 55,143.36 J mol-1 or 55.14 kJ mol-1' with '(Deduct ½ mark for incorrect or no unit)' (p5)"
+2026-5653-Q21-b,1,,,1 beside '(b) Glucose gets oxidised to six carbon atom carboxylic acid by mild oxidising agent like bromine water to form gluconic acid / CHO(CHOH)4CH2OH -[Br2 Water]-> COOH(CHOH)4CH2OH' (p4)
+2026-56B-Q17-d2,0.5,,,"p3: the second of 'any two' ideal-solution points (listed 1. Solute-solvent interaction same; 2. Δmix H = 0; 3. Δmix V = 0); combined cell '½+½' printed beside line 3, split per point; the first line (partial vapour pressure proportional to mole fraction) carries 1"
+2026-56B-Q25A-iii,1,,,p5 (iii) 'The relative positions of the unidentate ligands attached to the central metal atom are the same with respect to each other.' mark 1 beside it
+2026-56B-Q27-a,1,,,p5 (a) 'Carbylamine reaction' / primary amine + chloroform + alcoholic KOH gives foul smelling isocyanide; equation Ar/R-NH2 + CHCl3 + 3KOH(alc) -Δ-> Ar/R-NC + 3KCl + 3H2O; mark 1 beside the (a) line
+2026-56B-Q30B-b-ii,0.5,,,"p7 (b) OR alternative: 'Saccharide which on hydrolysis give large number of monosaccharides.' ½, then 'Ex. Starch/cellulose/Glycogen. (Any one)' ½; taken as b-ii = the example line (½); the marks sit slightly below their lines"
+2026-56B-Q31B-i-II,1,,,p7 31 (b)(i)(II) 'Propan – 2 - ol is formed.' mark 1
+2026-56B-Q29-a-i-I,0.5,,,p6 (a)(i)(I) 'Salicylaldehyde (or 2 - hydroxy benzaldehyde)' mark ½
+2026-56B-Q29B-b-ii,1,,,p6 (b) OR alternative (ii) 'Because of resonance effect in Phenol which is not there in alcohol.' mark 1
+2026-56B-Q26-d2,1,,,"p5 SN1 vs SN2 table, '(Any two)' '(or any other two)'; combined cell '1+1' split per difference; d2 = second difference (1); the next line '2, 4, 6 – Trinitrochlorobenzene' carries its own 1"
+2026C-5671-Q25-b,1,,,p5 (b) 'Glycogen is a polysaccharide stored in animal body whereas starch is a polysaccharide stored in plants.' mark 1
+2026C-5671-Q21-b,1,,,p4 (b) 'Butane < 1 - Chlorobutane < 1 - Bromobutane < 1 - Iodobutane' mark 1
+2026C-5671-Q25-a,0.5 | 0.5,,,"p5 (a) 'm-RNA, r-RNA, t-RNA (Any two)'; one cell '½ + ½' beside the line, split per type named"
+2026C-5671-Q28-a,1,,,"p6 (a) 'The hydrolysis of sucrose brings about a change in the sign of rotation, from dextro (+) to laevo (–) and the product is named as invert sugar.' mark 1"
+2026C-5671-Q23-a,1,,,"p5 (a) '2, 4, 6 – Trinitrophenol > 4-Nitrophenol > Phenol' mark 1"
+2026C-5671-Q33A-ii-II,1,,,"p8 33(a)(ii)(II) 'Iodomethane to Ethanamine': CH3I -KCN-> CH3CN -Na(Hg)/alcohol-> CH3CH2NH2; mark 1 printed at the foot of the cell, below the last line"
+2026C-5671-Q17B-i,0.5 | 0.5,,,"p4 printed as 17.(b)(i) 'Sc, because after loosing 3 electrons it attains noble gas configuration.'; one cell '½+½' beside the line, split as Sc ½ and reason ½"
+2026C-5671-Q17B-ii,1,,,"p4 printed as 17.(b)(ii) 'Due to the absence of unpaired electrons in Cu+ (3d10), no d-d transition is possible, whereas ... Cu2+ (3d9), d-d transition take place, hence it is coloured.' mark 1"
+2026C-5672-Q21-b,1,,,p4 (b) '1-Chlorobutane > 1-Chloropropane > Isopropylchloride' mark 1
+2026C-5672-Q22A-i,1,,,p4 printed as 22.a (i) 'Ethanal on heating with NaOH and I2 gives yellow precipitate of iodoform. Benzaldehyde does not give this test.' one mark 1 beside the first line
+2026C-5673-Q28-a,0.5 | 0.5,,,p6 (a) ½ beside the definition 'The native protein that lost its biological activity when subjected to physical or chemical change / the secondary and tertiary structures are destroyed while primary structure remains intact.'; ½ beside 'Curdling of milk (any other correct example)'
+2026C-5673-Q28-c,1,,,p6 (c) 'Scurvy' mark 1
+2026C-56B7-Q27-b,1,,,"p5 (b) 'When acid halide is hydrogenated in the presence of Pd-BaSo4, it gives aldehydes.' (printed 'BaSo4') mark 1"
+2026C-56B7-Q28-b,1,,,p5 (b) 'Methyl amine is formed' mark 1; '(or chemical equation in each case)'
+2026C-56B7-Q15,1,(A),,p3 key printed bare as 'A'; mark 1
+2026C-56B7-Q01,1,(A),,p3 key printed bare as 'A'; mark 1
+2026C-56B7-Q23-b,1,,,"p4 (b) 'In the primary batteries, the reaction occurs only once ... while secondary battery after use can be recharged and can be used again.' mark 1"
+2026C-56B7-Q24-c,1,,,"p4 (iii) 'Due to increase in number of effective collisions. / Increasing the temperature of a reactant increases the fraction of molecules, which collide with energies greater than Ea.'; marks column drifts: the 1 beside the first line of (iii) is taken as (ii)'s ('It lowers down the Ea.'), the 1 at the foot of the cell as (iii)'s, by the part totals (i) ½+½, (ii) 1, (iii) 1"
+2026C-56B7-Q33A-i-I,1,,,p7 33.(a)(i)(I) 'Conductivity is the conductance observed for unit volume of substance placed between platinum electrodes of unit Area of cross section and separated by unit length.' mark 1
+2026C-56B7-Q31A-ii-d1,0.5,,,"p6 31.(a)(ii) Consequences: first bullet '4d and 5d series elements have almost similar radii'; combined cell '½+½' beside it, split per consequence (second: 'Difficulty in their separation'); the definition line 'The steady decrease in atomic radii with increase in atomic number.' carries 1"
