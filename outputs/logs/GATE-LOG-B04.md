@@ -84,3 +84,10 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-12T07:04:40Z | checkpoint | B04 S6-CH08 verified: blind 21 of 22, one ruling, S6-FIX-CH08
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B04-20261212-0704-11219r.json
+
+## 2026-12-12T07:09:42Z | S6-CH09-1 | OTHER | GATE PASS
+- part files: CLASSIFY 162
+- merged 162 row(s) into j/CLASSIFY.csv · now 2914
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B04-20261212-0709-11415r.json
