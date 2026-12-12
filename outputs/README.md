@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:20:52Z · batch B04.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:30:23Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B04-20261212-0720-11935r.json](vault/CHE-VAULT-B04-20261212-0720-11935r.json) · 11935 rows in all
+- Newest vault: [CHE-VAULT-B04-20261212-0730-12006r.json](vault/CHE-VAULT-B04-20261212-0730-12006r.json) · 12006 rows in all
 - Checks: 16/16 pass
 
 Status - batch 4 · 3388 question rows saved · years closed: none yet

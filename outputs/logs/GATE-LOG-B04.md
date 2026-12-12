@@ -117,3 +117,11 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-12T07:20:51Z | checkpoint | B04 S6-CH10 verified (check_s6.py proof); S6 coverage 0 to go
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B04-20261212-0720-11935r.json
+
+## 2026-12-12T07:30:23Z | S6-REVIEW-1 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 55
+- merged 0 row(s) into j/CLASSIFY.csv · now 3380
+- merged 55 row(s) into l1/ERRATA.csv · now 504
+- validate after merge: 16/16 checks pass (already failing before: V14)
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B04-20261212-0730-12006r.json
