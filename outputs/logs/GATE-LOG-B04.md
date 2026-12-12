@@ -147,3 +147,8 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-12T07:41:22Z | checkpoint | kit 2026-12-12: export-xlsx writes data text beginning with = as text (Q-092)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B04-20261212-0741-12141r.json
+
+## 2026-12-12T07:41:57Z | checkpoint | S7 derive and workbook 2026 (kit 2026-12-12; recalc 0 errors)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B04-20261212-0741-12141r.json
