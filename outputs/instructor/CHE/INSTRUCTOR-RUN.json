@@ -1,0 +1,31 @@
+{
+ "edition": "2026-12-01",
+ "inputs": {
+  "j/CLASSIFY.csv": "b84ec80b8c789262aad817cc0fd659a6013d8a5b84d466f0aa2441644a133aec",
+  "j/REGISTRY.csv": "61e39a1c4b3792e8dbb306de292fdd574b6d1bd6f48e81686171b93464a67fc1",
+  "j/SYLLABUS.csv": "2288302daf871a05fabcb8cb5987eb88488817d61c5a80db29a83513832323be",
+  "l1/BLUEPRINTS.csv": "47fd710fa86947e4fc1119c4d9981fd7d5a96010b6e2df24ea3d2c91bff1ea75",
+  "l1/INSTANCES.csv": "f49d97b7026fc5b21c757829e62043090d5e81c74907988ec905cb5d680eca64",
+  "l1/STEP-AWARDS.csv": "956a32c921eaf7678e3735594d6b908fa8fa1695c60b2c6a8bb4cff3083752b3"
+ },
+ "outputs": {
+  "INSTRUCTOR-2027-MAP.md": "e32fe0c327115646624cd82270f376353a050848370d7009366b88352dbc6215",
+  "INSTRUCTOR-CALIBRATION.md": "3fb696286a217f1550bb8e332230ac6fc035a44d4c36aa0e5eecd1b058555a90",
+  "INSTRUCTOR-FAMILIES.csv": "f9587bfee62b611dcc5fdef8520c5a717b7521bf6b22530bd3c424050a6016d1",
+  "INSTRUCTOR-REPORT.md": "e7658796f3dec17ae3c305fdb5476fe41ac82f8826bfb49dddd11385cdcccbeb",
+  "INSTRUCTOR-TIERS.csv": "e8cfe93705e6c146ef8dc0cfb1f1f724b6bce3f92a1e434b17fe12dd7a392379",
+  "chapters/CH01.md": "47c60526a8aac510873ac134ac765ffd6697a5a2e2bdf28691bb9cccfb31ba78",
+  "chapters/CH02.md": "ac1bab5567e76f35f87e73fdae74f89fd25e918eb28e20387c97eaa2785b6106",
+  "chapters/CH03.md": "39578f548d5fee7b4c0e0c7bd3bcc49ecb92b2c040242302f2ba5e3bedae8b40",
+  "chapters/CH04.md": "63b0354e07e24b97ea382052023da920a1ef2d64c63247affe635a8b770a9b16",
+  "chapters/CH05.md": "aed78c3e1c0bf80e3d0ce8b3ef69f890cd952650c67cdf8fcaff6fe51aa85ebb",
+  "chapters/CH06.md": "672fdff670c12cb0b5e68869929bb8302b7a58ed94404a2973b415ce1c0a903f",
+  "chapters/CH07.md": "448d67a50e3da67898faa7a1aaaa86194ad2a1ccfdc1b06849fa2e74a945d89c",
+  "chapters/CH08.md": "c47bef2d6384236aa2631434c63885b1f08ac7267064f75ea51ec94ee6ed4e5a",
+  "chapters/CH09.md": "39dff41170dcd548a121ab656caeccc2eb719dc65061972f40bbacd2e26c34cb",
+  "chapters/CH10.md": "57ff12229409bd17dd8352a133b47d470f1e8d571ef8c92ef06f2acf8f164058"
+ },
+ "preview": true,
+ "subject": "CH",
+ "target": 2027
+}

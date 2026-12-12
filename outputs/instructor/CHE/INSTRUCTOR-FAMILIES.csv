@@ -1,0 +1,117 @@
+family,chapter,years,n_years,eligible_years,chance,patterns,keep,in_last_year,in_2027_sample_paper
+FAM-01-01 Concentration terms,01,2026,1,2,,3,3,1,1
+FAM-01-02 Henry's law,01,2025 2026,2,2,,8,8,1,1
+FAM-01-03 Raoult's law,01,2025 2026,2,2,,3,3,1,0
+FAM-01-04 Ideal and non-ideal solutions,01,2025 2026,2,2,,9,9,1,1
+FAM-01-05 Colligative properties,01,2025 2026,2,2,,16,16,1,0
+FAM-01-06 Molar mass from colligative properties,01,2025 2026,2,2,,4,4,1,1
+FAM-01-07 Abnormal molar mass,01,2025 2026,2,2,,9,9,1,0
+FAM-01-08 Vapour pressure and boiling point,01,2025 2026,2,2,,3,3,1,0
+FAM-02-01 Galvanic cells,02,2025 2026,2,2,,7,7,1,0
+FAM-02-02 Electrode potentials,02,2025 2026,2,2,,4,4,1,0
+FAM-02-03 Nernst equation,02,2025 2026,2,2,,4,4,1,1
+FAM-02-04 Gibbs energy and EMF,02,2025 2026,2,2,,7,7,1,0
+FAM-02-05 Conductivity,02,2025 2026,2,2,,12,12,1,1
+FAM-02-06 Variation of conductivity,02,2025 2026,2,2,,8,8,1,1
+FAM-02-07 Kohlrausch's law,02,2025 2026,2,2,,6,6,1,0
+FAM-02-08 Electrolysis,02,2025 2026,2,2,,12,12,1,1
+FAM-02-09 Batteries and fuel cells,02,2025 2026,2,2,,17,17,1,1
+FAM-02-10 Corrosion,02,2025 2026,2,2,,3,3,1,1
+FAM-03-01 Rate of reaction,03,2025 2026,2,2,,3,3,1,0
+FAM-03-02 Order and molecularity,03,2025 2026,2,2,,8,8,1,0
+FAM-03-03 Rate law,03,2025 2026,2,2,,12,12,1,0
+FAM-03-04 First order kinetics,03,2025 2026,2,2,,10,10,1,1
+FAM-03-05 Order from graphs,03,2025 2026,2,2,,2,2,1,0
+FAM-03-06 Pseudo first order,03,2025 2026,2,2,,5,5,1,1
+FAM-03-07 Arrhenius equation,03,2025 2026,2,2,,11,11,1,1
+FAM-03-08 Collision theory,03,2025 2026,2,2,,3,3,1,0
+FAM-03-09 Reaction mechanism,03,2025 2026,2,2,,4,4,1,0
+FAM-03-10 Zero order kinetics,03,2025 2026,2,2,,2,2,1,1
+FAM-03-11 Effect of a catalyst,03,2025 2026,2,2,,2,2,1,0
+FAM-04-01 Electronic configuration,04,2025 2026,2,2,,6,6,1,0
+FAM-04-02 Trends in properties,04,2025 2026,2,2,,9,9,1,1
+FAM-04-03 Oxidation states,04,2025 2026,2,2,,16,16,1,1
+FAM-04-04 Magnetic properties,04,2025 2026,2,2,,3,3,1,1
+FAM-04-05 Colour and catalysis,04,2025 2026,2,2,,8,8,1,1
+FAM-04-06 Important compounds,04,2025 2026,2,2,,15,15,1,1
+FAM-04-07 Lanthanoids and actinoids,04,2025 2026,2,2,,16,16,1,0
+FAM-05-01 Nomenclature,05,2025 2026,2,2,,2,2,1,1
+FAM-05-02 Key terms,05,2025 2026,2,2,,3,3,1,0
+FAM-05-03 Werner's theory,05,2025 2026,2,2,,5,5,1,1
+FAM-05-04 Isomerism,05,2025 2026,2,2,,9,9,1,1
+FAM-05-05 Valence bond theory,05,2025 2026,2,2,,7,7,1,1
+FAM-05-06 Crystal field theory,05,2025 2026,2,2,,11,11,1,1
+FAM-05-07 Metal carbonyls,05,2025,1,2,,1,1,0,0
+FAM-05-08 Applications,05,2026,1,2,,2,2,1,0
+FAM-05-09 Chelate effect,05,2025 2026,2,2,,3,3,1,0
+FAM-05-10 Oxidation state and coordination number,05,2025 2026,2,2,,2,2,1,0
+FAM-05-11 Ions given by a complex,05,2025 2026,2,2,,5,5,1,1
+FAM-06-01 Naming halogen compounds,06,2025 2026,2,2,,2,2,1,1
+FAM-06-02 Halides from alcohols,06,2025 2026,2,2,,4,4,1,0
+FAM-06-03 Boiling points of haloalkanes,06,2025 2026,2,2,,4,4,1,0
+FAM-06-04 SN1 and SN2 mechanisms and their stereochemistry,06,2025 2026,2,2,,5,5,1,1
+FAM-06-05 Substitution products of haloalkanes,06,2025 2026,2,2,,3,3,1,0
+FAM-06-06 Chirality and stereochemistry terms,06,2025 2026,2,2,,2,2,1,0
+FAM-06-07 Low reactivity of haloarenes towards nucleophiles,06,2025 2026,2,2,,3,3,1,0
+FAM-06-08 Halogen exchange reactions,06,2025 2026,2,2,,2,2,1,0
+FAM-06-09 Polyhalogen compounds,06,2025 2026,2,2,,3,3,1,0
+FAM-06-10 Conversions through halogen compounds,06,2025,1,2,,1,1,0,0
+FAM-06-11 Classifying halides,06,2025 2026,2,2,,2,2,1,0
+FAM-06-12 Adding hydrogen halides to alkenes,06,2025 2026,2,2,,2,2,1,0
+FAM-06-13 Allylic and benzylic halogenation,06,2025 2026,2,2,,1,1,1,0
+FAM-06-14 Coupling of halides with sodium,06,2025 2026,2,2,,2,2,1,0
+FAM-06-15 Melting point and solubility of halogen compounds,06,2025 2026,2,2,,2,2,1,0
+FAM-06-17 Reactivity of haloalkanes towards SN1 and SN2,06,2025 2026,2,2,,5,5,1,1
+FAM-06-18 Elimination from haloalkanes,06,2025 2026,2,2,,2,2,1,0
+FAM-06-19 Ambident nucleophiles,06,2025 2026,2,2,,4,4,1,1
+FAM-06-20 Grignard reagents,06,2025 2026,2,2,,2,2,1,0
+FAM-06-21 Reaction sequences and structure deduction,06,2025,1,2,,3,3,0,0
+FAM-06-22 Nitro groups and nucleophilic substitution of haloarenes,06,2025 2026,2,2,,4,4,1,1
+FAM-06-23 Electrophilic substitution of haloarenes,06,2025 2026,2,2,,2,2,1,0
+FAM-07-01 Nomenclature,07,2025,1,2,,1,1,0,0
+FAM-07-02 Preparation,07,2025 2026,2,2,,4,4,1,0
+FAM-07-03 Physical properties,07,2025 2026,2,2,,6,6,1,1
+FAM-07-04 Acidity,07,2025 2026,2,2,,8,8,1,1
+FAM-07-06 Reactions of phenols,07,2025 2026,2,2,,7,7,1,0
+FAM-07-07 Ethers,07,2025 2026,2,2,,2,2,1,0
+FAM-07-08 Conversions,07,2025 2026,2,2,,2,2,1,0
+FAM-07-09 Alcohols from Grignard reagents,07,2025 2026,2,2,,2,2,1,1
+FAM-07-10 Steam volatility of nitrophenols,07,2025,1,2,,2,2,0,0
+FAM-07-11 Alcohols and phenols as acids bases and nucleophiles,07,2025 2026,2,2,,5,5,1,0
+FAM-07-12 Distinguishing primary secondary and tertiary alcohols,07,2025 2026,2,2,,2,2,1,0
+FAM-07-13 Oxidation of alcohols,07,2025 2026,2,2,,4,4,1,0
+FAM-07-14 Acid catalysed hydration and dehydration,07,2025 2026,2,2,,6,6,1,0
+FAM-07-15 Kolbe and Reimer Tiemann reactions,07,2025,1,2,,1,1,0,0
+FAM-07-16 Acetylation and aspirin,07,2026,1,2,,3,3,1,0
+FAM-07-17 Williamson synthesis,07,2025 2026,2,2,,3,3,1,0
+FAM-07-18 Cleavage of ethers by hydrogen halides,07,2025 2026,2,2,,4,4,1,0
+FAM-07-19 Electrophilic substitution of anisole,07,2025 2026,2,2,,1,1,1,0
+FAM-08-01 Nomenclature,08,2025,1,2,,1,1,0,0
+FAM-08-02 Preparation,08,2025 2026,2,2,,9,9,1,0
+FAM-08-03 Named reactions,08,2025 2026,2,2,,8,8,1,1
+FAM-08-04 Nucleophilic addition,08,2025 2026,2,2,,12,12,1,1
+FAM-08-05 Tests,08,2025 2026,2,2,,9,9,1,1
+FAM-08-06 Acidity of carboxylic acids,08,2025 2026,2,2,,3,3,1,0
+FAM-08-07 Reactions of carboxylic acids,08,2025 2026,2,2,,9,9,1,1
+FAM-08-08 Conversions,08,2026,1,2,,2,2,1,0
+FAM-08-09 Physical properties,08,2025 2026,2,2,,3,3,1,0
+FAM-08-10 Identification of compounds,08,2025 2026,2,2,,7,7,1,1
+FAM-08-11 Reduction of carbonyl compounds,08,2025 2026,2,2,,4,4,1,0
+FAM-08-12 Alpha hydrogen reactions,08,2025 2026,2,2,,4,4,1,0
+FAM-08-13 Preparation of carboxylic acids,08,2025 2026,2,2,,5,5,1,0
+FAM-09-01 Nomenclature and classification,09,2025 2026,2,2,,2,2,1,0
+FAM-09-02 Preparation,09,2025 2026,2,2,,9,9,1,1
+FAM-09-03 Named reactions,09,2025 2026,2,2,,2,2,1,0
+FAM-09-04 Basicity,09,2025 2026,2,2,,9,9,1,0
+FAM-09-05 Tests,09,2025 2026,2,2,,8,8,1,0
+FAM-09-06 Reactions of amines,09,2025 2026,2,2,,10,10,1,1
+FAM-09-07 Diazonium salts,09,2025 2026,2,2,,7,7,1,0
+FAM-09-08 Conversions,09,2025 2026,2,2,,11,11,1,1
+FAM-09-09 Physical properties,09,2025 2026,2,2,,6,6,1,0
+FAM-09-10 Identification of compounds,09,2025 2026,2,2,,8,8,1,1
+FAM-10-01 Carbohydrates,10,2025 2026,2,2,,14,14,1,1
+FAM-10-02 Proteins,10,2025 2026,2,2,,8,8,1,1
+FAM-10-04 Vitamins,10,2025 2026,2,2,,3,3,1,0
+FAM-10-05 Nucleic acids,10,2025 2026,2,2,,6,6,1,1
+FAM-10-06 Hormones,10,2025,1,2,,1,1,0,0
+FAM-10-07 Linkages in biomolecules,10,2025 2026,2,2,,1,1,1,0
