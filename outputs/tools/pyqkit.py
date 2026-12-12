@@ -12,7 +12,7 @@ import argparse, csv, datetime as dt, glob, hashlib, io, json, math, os, random,
 import subprocess, sys, tempfile, zipfile
 from collections import Counter, defaultdict
 
-KIT_EDITION = "2026-12-11"
+KIT_EDITION = "2026-12-12"
 SCHEMA_EDITION = "2026-09-29"
 csv.field_size_limit(10**8)
 
@@ -1452,6 +1452,11 @@ def cmd_export_xlsx(a):
         ws.append(cols)
         for r in rows:
             ws.append([r.get(c, "") for c in cols])
+        # kit 2026-12-12: data text that begins with "=" (scheme lines such as "= 3.17 - ...") is text, never a formula
+        for row in ws.iter_rows(min_row=2):
+            for cell in row:
+                if isinstance(cell.value, str) and cell.value.startswith("="):
+                    cell.data_type = "s"
         for row in ws.iter_rows():
             for cell in row:
                 cell.font = Font(name="Arial", size=10, bold=(cell.row == 1))

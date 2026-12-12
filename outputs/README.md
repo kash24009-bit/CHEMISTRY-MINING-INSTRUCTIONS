@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:40:13Z · batch B04.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:41:22Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B04-20261212-0740-12141r.json](vault/CHE-VAULT-B04-20261212-0740-12141r.json) · 12141 rows in all
+- Newest vault: [CHE-VAULT-B04-20261212-0741-12141r.json](vault/CHE-VAULT-B04-20261212-0741-12141r.json) · 12141 rows in all
 - Checks: 16/16 pass
 
 Status - batch 4 · 3388 question rows saved · years closed: none yet
@@ -73,6 +73,8 @@ Optional (yours)
 ## Reports
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
+- [CHE-YEAR-2025.xlsx](reports/CHE-YEAR-2025.xlsx)
+- [CHE-YEAR-2026.xlsx](reports/CHE-YEAR-2026.xlsx)
 - [CHE-YEARCHECK-2025.md](reports/CHE-YEARCHECK-2025.md)
 - [CHE-YEARCHECK-2026.md](reports/CHE-YEARCHECK-2026.md)
 - [CHE-YEARCHECK-2027.md](reports/CHE-YEARCHECK-2027.md)
