@@ -133,3 +133,8 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass (already failing before: V14)
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B04-20261212-0740-12141r.json
+
+## 2026-12-12T07:40:10Z | checkpoint | S6 classify 2026 (review units S6-REVIEW-1 and -2 committed; misses written to notes)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B04-20261212-0740-12141r.json
