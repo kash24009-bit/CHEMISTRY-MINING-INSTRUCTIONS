@@ -1,5 +1,5 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:40:10Z · batch B04.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:40:13Z · batch B04.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B04-20261212-0740-12141r.json](vault/CHE-VAULT-B04-20261212-0740-12141r.json) · 12141 rows in all
@@ -15,7 +15,6 @@ Done
 Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 44 received file(s) waiting to be mined.
