@@ -1,3 +1,4 @@
 # Flags for the S6 review units (CHE-10 §9 step 1), from the chapter readers' returns
 - S6-CH07: the steam-distillation method question (2 marks) shares a code with the 1-mark steam-volatility reasons; the reason-only and names-only Williamson rows join the 2-mark judge-and-choose code CH-07-011; phenol to anisole coded CH-07-063 (Williamson) rather than the conversion code; ether at 413 K (CH-07-035) and ethene at 443 K (CH-07-006) kept as separate mechanism codes. Test each against §3.1 and §3.2 rule 4.
 - S6-CH07: repeat group 2026-5631-Q14 holds 2026-5632-Q14, a different statement (phenol more acidic than 4-methylphenol, key C, against less acidic); both fit CH-07-041, so the inherited code is right.
+- S6-CH08: repeat group G0041 holds 2025-5642-Q28 (C4H8O) under leader 2025-5641-Q27 (aromatic C8H8O); same demand, different compound; shared code CH-08-058 fits. Confirm at review.
