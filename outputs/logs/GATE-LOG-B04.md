@@ -125,3 +125,11 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass (already failing before: V14)
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B04-20261212-0730-12006r.json
+
+## 2026-12-12T07:40:01Z | S6-REVIEW-2 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 109
+- merged 0 row(s) into j/CLASSIFY.csv · now 3380
+- merged 109 row(s) into l1/ERRATA.csv · now 613
+- validate after merge: 16/16 checks pass (already failing before: V14)
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B04-20261212-0740-12141r.json
