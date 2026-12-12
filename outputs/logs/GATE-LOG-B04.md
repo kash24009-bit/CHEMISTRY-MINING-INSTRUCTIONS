@@ -39,3 +39,7 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B04-20261212-0631-10021r.json
+
+## 2026-12-12T06:36:50Z | checkpoint | B04 S6 verification (her plan step B): check_s6.py; S6-CH01 to S6-CH05 checks PASS, blind samples 93 rows
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B04-20261212-0636-10021r.json
