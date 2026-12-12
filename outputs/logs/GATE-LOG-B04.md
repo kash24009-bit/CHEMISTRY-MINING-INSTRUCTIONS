@@ -171,3 +171,7 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-12T07:44:20Z | checkpoint | S7 observations corrected (main papers from INSTANCES, B4-4)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B04-20261212-0744-12141r.json
+
+## 2026-12-12T07:46:49Z | checkpoint | Teacher edition (PREVIEW): 10 chapter files and overview from che_teacher.py; INSTRUCTOR-RUN.json unchanged
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B04-20261212-0746-12141r.json
