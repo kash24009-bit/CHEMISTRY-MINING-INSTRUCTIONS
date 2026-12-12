@@ -32,3 +32,10 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B04-20261212-0625-9579r.json
+
+## 2026-12-12T06:31:36Z | S6-CH05 | OTHER | GATE PASS
+- part files: CLASSIFY 400
+- merged 400 row(s) into j/CLASSIFY.csv · now 1720
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B04-20261212-0631-10021r.json
