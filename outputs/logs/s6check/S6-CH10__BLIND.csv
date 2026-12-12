@@ -1,0 +1,22 @@
+instance_id,blind_code,confidence,reason
+2025-5621-Q28-c,CH-10-001,H,definition of a carbohydrate class (oligosaccharide)
+2025-5651-Q28-a,CH-10-028,H,names the peptide linkage
+2025-5663-Q12,CH-10-016,H,MCQ on how the alpha and beta anomers differ
+2025-56B-Q21-d1,CH-10-007,H,effect of denaturation on protein structure
+2025C-56BS-Q25-b,CH-10-011,H,nucleotide is base+sugar+phosphate vs nucleoside base+sugar
+2025C-56S1-Q17-a,CH-10-018,H,one structural difference starch vs cellulose
+2025C-56S2-Q21-a,CH-10-031,M,secondary structures told apart by intra vs intermolecular H-bonds
+2026-5611-Q25-b,CH-10-013,H,equation of glucose with a named reagent (Br2 water)
+2026-5613-Q26-c,CH-10-002,H,reaction proving the aldehyde group of open-chain glucose
+2026-5621-Q12,CH-10-015,H,MCQ reaction not explained by open chain structure
+2026-5623-Q28A-b,CH-10-030,H,structural difference fibrous vs globular proteins
+2026-5631-Q29-a-d1,CH-10-028,M,building units named 1/2 each; nucleic-acid half also fits CH-10-037
+2026-5631-Q29A-b-i,CH-10-037,H,hydrolysis products of a DNA nucleotide
+2026-5641-Q30-b,CH-10-001,H,definition of reducing sugar by Tollens/Fehling
+2026-5651-Q13,CH-10-022,H,A-R on D and (+) in D-glucose
+2026-5651-Q20-b,CH-10-027,H,definition of essential amino acids
+2026-5652-Q20-b,CH-10-027,H,definition of non-essential amino acids
+2026-5653-Q21-b,CH-10-002,H,Br2 water oxidation proves aldehydic group
+2026-56B-Q21B-i,CH-10-028,H,definition of peptide linkage through CONH
+2026C-5671-Q28-b,CH-10-013,H,equation of glucose with nitric acid
+SQP2627-043-Q30-I,CH-10-023,H,MCQ class shown by positive Benedict's test
