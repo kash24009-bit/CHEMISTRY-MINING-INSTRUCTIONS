@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T04:54:02Z · batch B05.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T05:01:34Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B05-20261214-0454-12439r.json](vault/CHE-VAULT-B05-20261214-0454-12439r.json) · 12439 rows in all
+- Newest vault: [CHE-VAULT-B05-20261214-0501-12541r.json](vault/CHE-VAULT-B05-20261214-0501-12541r.json) · 12541 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3388 question rows saved · years closed: none yet
+Status - batch 5 · 3466 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S3 2024-5611 ledger (origin of series 56/1)
 - Y2024 S3 2024-5621 ledger (origin of series 56/2)
 - Y2024 S3 2024-5631 ledger (origin of series 56/3)
 - Y2024 S3 2024-5641 ledger (origin of series 56/4)
 - Y2024 S3 2024-5651 ledger (origin of series 56/5)
-- 104 received file(s) waiting to be mined.
+- Y2024 S3 2024C-56S1 ledger (origin of series 56/S, compartment)
+- 103 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -29,6 +29,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2024-5611 | 56/1/1 | MAIN | 78 | 78 | 0 | 6 | 14 | 0 |
 | 2025-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 15 | 105 |
 | 2025-5612 | 56/1/2 | MAIN | 73 | 21 | 52 | 3 | 16 | 33 |
 | 2025-5613 | 56/1/3 | MAIN | 71 | 17 | 54 | 3 | 16 | 33 |
