@@ -448,3 +448,13 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-14T08:10:54Z | checkpoint | Q-097 closed at S5: 56/4/1 scheme names the ion Pt(IV)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B05-20261214-0810-15080r.json
+
+## 2026-12-14T08:15:08Z | 2024-5642 | S5 | GATE PASS
+- part files: FORMULAE 1, STEP-AWARDS 25, ERRATA 1
+- merged 1 row(s) into l1/FORMULAE.csv · now 1021
+- merged 25 row(s) into l1/STEP-AWARDS.csv · now 3229
+- merged 1 row(s) into l1/ERRATA.csv · now 830
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B05-20261214-0815-15107r.json
