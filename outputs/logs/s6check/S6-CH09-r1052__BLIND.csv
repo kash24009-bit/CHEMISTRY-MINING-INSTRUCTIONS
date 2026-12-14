@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-5611-Q32-g,CH-09-023,M,acid with NH3 and heat to the amide then Br2/NaOH Hoffmann to aniline; same chain and unknowns as 023 though asked as structures (STR) not a conversion
+2024-5623-Q13,CH-09-080,H,A-R aniline weaker base than an alkyl (cyclo)amine through resonance of the lone pair
+2024-5643-Q08,CH-09-073,H,MCQ pick the primary amine from four by groups on nitrogen
+2024-5652-Q06,CH-09-092,H,MCQ name of the diazonium replacement with HBr/Cu (Gattermann)
+2024C-56BS-Q01,CH-09-048,H,MCQ strongest base in water among methylamines and aniline
+2024C-56BS-Q28-a,CH-09-005,H,one reason line: lone pair of aniline delocalised by resonance so less available than in methylamine (higher pKb)
+2024C-56BS-Q28-c,CH-09-036,H,one reason line: aniline forms a salt with the Lewis acid AlCl3
+2024C-56S3-Q16,CH-09-034,M,A-R on acetylation lowering electron density on N (acetanilide vs aniline basicity); fits 034's acetylation effect; 080/081 compare other bases
