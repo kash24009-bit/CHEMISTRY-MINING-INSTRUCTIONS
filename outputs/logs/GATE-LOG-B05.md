@@ -482,3 +482,7 @@ Every line below was written by che_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B05-20261214-0824-15237r.json
+
+## 2026-12-14T08:25:01Z | checkpoint | Q-098 and Q-100 closed at S5: schemes confirm the paper misprints and award 1 if attempted
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B05-20261214-0825-15237r.json
