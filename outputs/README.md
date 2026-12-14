@@ -1,5 +1,5 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T04:46:14Z · batch B05.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T04:46:22Z · batch B05.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B05-20261214-0446-12385r.json](vault/CHE-VAULT-B05-20261214-0446-12385r.json) · 12385 rows in all
@@ -15,6 +15,12 @@ Done
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2024 S2a constants saved for every paper that prints them (instructions pages)
+- Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
+- Y2024 S3 2024-5611 ledger (origin of series 56/1)
+- Y2024 S3 2024-5621 ledger (origin of series 56/2)
+- Y2024 S3 2024-5631 ledger (origin of series 56/3)
+- Y2024 S3 2024-5641 ledger (origin of series 56/4)
 - 104 received file(s) waiting to be mined.
 
 Optional (yours)
