@@ -1,0 +1,11 @@
+instance_id,blind_code,confidence,reason
+2024-5631-Q32B-i-2,CH-08-004,H,reason aldehyde more reactive than ketone to HCN: steric and electronic effect of alkyl groups; one reason line
+2024-5641-Q20A,CH-08-088,H,two mechanism lines: Nu attack to tetrahedral alkoxide (slow) then protonation (fast); matches skeleton
+2024-5651-Q33A-ii-2,CH-08-057,M,sub-part asks a reaction of the aromatic aldehyde identified in the case (phthalic acid passage); skeleton line each reaction asked (1); scheme notes Fehling not given and marks any attempt
+2024-5651-Q33B-ii-1,CH-08-005,H,one order line: reactivity of aldehydes and ketone towards nucleophilic addition
+2024-5651-Q33B-ii-2,CH-08-031,H,one order line: boiling points of alkane ether aldehyde alcohol of similar mass by intermolecular forces
+2024-56B-Q30-b,CH-08-039,H,one reason line: resonance stabilised conjugate base / electron withdrawing carbonyl
+2024C-56BS-Q33A-ii,CH-08-006,H,aldol equation of ethanal with dil NaOH to beta hydroxy aldehyde; statement accepted; same lines split coarser (1 mark)
+2024C-56BS-Q33A-iv,CH-08-007,H,Cannizzaro equation: HCHO with conc KOH to methanol and potassium formate
+2024C-56BS-Q33A-v,CH-08-011,H,HVZ equation: acid with X2 and red P then H2O to alpha halo acid
+2024C-56S1-Q06,CH-08-087,H,MCQ: carbonyl compound without alpha hydrogen (benzaldehyde) does not undergo aldol

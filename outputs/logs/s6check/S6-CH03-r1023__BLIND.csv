@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-5613-Q19-b,CH-03-008,M,"slope of the straight [R]-t plot in terms of k (-k); same chain as the GRF skeleton's slope line, order line not asked"
+2024-5631-Q18-a,CH-03-003,M,"rate = k[X]^p, ratio of two conditions 27 = 3^p gives order 3; the order-by-ratio chain of 003 in one mark, no rate constant"
+2024-5643-Q17-b,CH-03-064,H,"definition: collision that results in formation of products"
+2024-56B-Q24-a,CH-03-031,H,"rate law written from given orders: Rate = k[A][B]^2"
+2024-56B-Q29-a,CH-03-070,H,"overall order as sum of powers in given rate law, 1 + 1/2 = 3/2; no elementary judgement asked"
+2024-56B-Q29B-c,CH-03-023,H,"zero order: rate independent of concentration (1) plus example NH3 on hot Pt (1)"
+2024C-56BS-Q31B-i,CH-03-009,H,"definition of pseudo first order (1) plus example ester or sucrose hydrolysis (1)"
+2024C-56S3-Q27-c,NONE,L,"molecularity 2 (0.5) and order 1 (0.5) of ester hydrolysis with water in excess; 047 gives the order only, molecularity is an extra marked sub-result (3.2 rule 4); 019 needs a mechanism"

@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-5612-Q16,CH-01-066,H,A-R on boiling point elevation when a solute (NaCl) is added to water; colligative nature
+2024-5613-Q15,CH-01-032,M,A-R on ideal solution: mixing quantity (here enthalpy not volume) and equal A-B vs A-A/B-B forces
+2024-5621-Q09,CH-01-071,H,MCQ: solute mole fraction equals given relative lowering of vapour pressure
+2024-5623-Q08,CH-01-028,M,MCQ on acetone-chloroform pair: negative deviation so volume on mixing < 60 mL
+2024-5631-Q17A-d2,CH-01-068,H,demand part 2: relation K_f = R M T_f^2/(1000 Delta_fus H)
+2024-5641-Q32A-i,CH-01-060,H,definition of reverse osmosis
+2024-5651-Q32B-i,CH-01-010,M,Delta T_b from two boiling points then Delta T_b = K_b w_B 1000/(M_B W_A) solved for the solute; here mass of solute not molar mass
+2024C-56BS-Q16,CH-01-065,H,A-R linking negative deviation of chloroform-acetone to stronger A-B interactions

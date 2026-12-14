@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-5611-Q20B-ii,CH-06-041,H,why alcohol with aqueous KOH but alkene with alcoholic KOH; line: alcoholic KOH stronger base gives elimination
+2024-5611-Q25-b,CH-06-055,H,pick more reactive of chlorobenzene and trinitrochlorobenzene (0.5) and reason: NO2 electron withdrawing (0.5)
+2024-5622-Q04,CH-06-017,H,MCQ: classify halide by carbon bearing halogen (benzylic); key only
+2024-5623-Q04,CH-06-076,H,MCQ: haloalkane plus KCN giving stated nitrile (butanenitrile from propyl chloride); key only
+2024-5631-Q20-a,CH-06-074,H,same ethyl group I vs Br faster by SN2: iodide (0.5) and leaving group reason (0.5)
+2024-5652-Q28-b,CH-06-010,H,reason haloarenes resist nucleophilic substitution: partial double bond by resonance / sp2 carbon (1)
+2024C-56S2-Q24-b,CH-06-031,H,reason alkyl halides insoluble in water: less energy released than to break water H-bonds (1)
+2024C-56S3-Q21-b,CH-06-018,H,major monohalo product of cyclohexene with Br2 heat/UV: allylic bromination gives 3-bromocyclohexene (1)

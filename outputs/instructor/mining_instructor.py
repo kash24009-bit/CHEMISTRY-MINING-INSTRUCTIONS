@@ -11,10 +11,12 @@ Commands
 
 Paths: --vault /home/claude/vault, --out /mnt/user-data/outputs/instructor/<SUBJECT> (the project's outputs/).
 Edition 2026-12-01 (first edition; tested on the Physics vault B12, 6,978 rows).
+Edition 2026-12-14 (Chemistry B05): reads INSTANCES and CLASSIFY through their ERRATA rows, in id order, as the kit
+does; the first edition read the raw files and silently dropped rows whose code an ERRATA row had moved off a SPLIT code.
 """
 import argparse, collections, csv, datetime as dt, hashlib, io, itertools, json, os, random, re, statistics, sys
 
-EDITION = "2026-12-01"
+EDITION = "2026-12-14"
 BOARD = ("MAIN", "T1", "T2")             # board papers: what a prediction is about
 SEEN = BOARD + ("COMPT",)                # every paper that counts as "asked before"
 SUBJECTS = {"PH": "Physics (042)", "CH": "Chemistry (043)", "MA": "Mathematics (041)"}
@@ -42,7 +44,7 @@ def sha_file(p):
 
 
 INPUTS = ("l1/INSTANCES.csv", "j/CLASSIFY.csv", "j/REGISTRY.csv", "j/SYLLABUS.csv", "l1/STEP-AWARDS.csv",
-          "l1/BLUEPRINTS.csv")              # STATE.json is left out: every gate checkpoint rewrites its time stamp
+          "l1/BLUEPRINTS.csv", "l1/ERRATA.csv")              # STATE.json is left out: every gate checkpoint rewrites its time stamp
 
 
 def yint(s):
@@ -59,8 +61,22 @@ def fnum(s):
         return None
 
 
+def with_errata(v, rel, rows):
+    """edition 2026-12-14: apply the ERRATA rows of one table (row id = instance_id), in errata-id order, as the kit does."""
+    def eid(e):
+        m = re.match(r"ER-B(\d+)-(\d+)", e.get("errata_id", ""))
+        return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+    by = {r["instance_id"]: r for r in rows}
+    for e in sorted((e for e in table(v, "l1/ERRATA.csv") if e.get("file") == rel), key=eid):
+        r = by.get(e.get("row_id"))
+        if r is not None and e.get("field") in r:
+            r[e["field"]] = e.get("new", "")
+    return rows
+
+
 def load(v):
     I, C, R = table(v, "l1/INSTANCES.csv"), table(v, "j/CLASSIFY.csv"), table(v, "j/REGISTRY.csv")
+    I, C = with_errata(v, "l1/INSTANCES.csv", I), with_errata(v, "j/CLASSIFY.csv", C)
     if not I or not R:
         sys.exit(f"FAIL: no vault tables under {v} (run the setup first)")
     reg = {r["code"]: r for r in R}

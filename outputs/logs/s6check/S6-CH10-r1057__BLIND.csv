@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+2024-5621-Q14,CH-10-063,H,A-R on uracil in DNA and self replication; key only; exactly this code's A-R
+2024-5631-Q30B-c-i,CH-10-057,H,structural feature of reducing sugar: free CHO/C=O not in glycosidic linkage (1); matches skeleton
+2024-5633-Q17-a,CH-10-013,H,equation of glucose with named reagent HI giving n-hexane (1); reagent reaction not proof-of-feature ask
+2024-5633-Q17-b,CH-10-013,H,equation of glucose with acetic anhydride giving pentaacetate (1); same single reaction line
+2024-5641-Q21-a,CH-10-013,H,equation of glucose with bromine water giving gluconic acid (1); same single reaction line
+2024-5641-Q26-c,CH-10-007,H,define denaturation: native protein loses biological activity on physical change (1); same definition line
+2024-5643-Q26-b,CH-10-031,M,describe primary structure: amino acid sequence linked by peptide bonds (1); code covers describing protein structure levels with their bonds but skeleton examples are secondary
+2024-5651-Q18,CH-10-044,H,sort sugars into mono and disaccharides; same lines split into 0.5 per sugar
+2024-56B-Q31-c,CH-10-009,H,reason water soluble vitamins must be taken regularly: excreted in urine (1); skeleton's reason line
