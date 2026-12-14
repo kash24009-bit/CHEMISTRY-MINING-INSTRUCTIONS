@@ -264,3 +264,10 @@ Every line below was written by che_gate.py from the data, never typed.
 - status erratum ER-B05-199: NEW -> IN-PROGRESS
 - PROGRESS: line updated (2024-5653 still to do)
 - pack: CHE-VAULT-B05-20261214-0636-13980r.json
+
+## 2026-12-14T06:44:02Z | S2A-2024-5653 | OTHER | GATE PASS
+- part files: CONSTANTS 6
+- merged 6 row(s) into l1/CONSTANTS.csv · now 284
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B05-20261214-0644-13986r.json
