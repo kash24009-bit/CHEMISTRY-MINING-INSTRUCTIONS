@@ -740,3 +740,8 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: open line added
 - pack: CHE-VAULT-B05-20261214-1115-17382r.json
+
+## 2026-12-14T11:16:23Z | checkpoint | Instructor I-1 done (preview, 2024-2026): check PASS 11/11 after one notes fix (two lines had merged numbers from two tool lines)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B05-20261214-1116-17382r.json

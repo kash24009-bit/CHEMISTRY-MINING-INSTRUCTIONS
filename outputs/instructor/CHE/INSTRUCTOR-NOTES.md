@@ -1,4 +1,4 @@
-# Instructor notes · Chemistry (043) · Session I-1 · PREVIEW (board years 2025 and 2026; no year closed)
+# Instructor notes · Chemistry (043) · Session I-1 · PREVIEW (board years 2024, 2025 and 2026; no year closed)
 
 ## (a) Faults in the mined data, sent back to the miner (from QQUEUE; none changes a pattern code)
 - Fix: 2025-5621-Q29B-b-ii is q_type CMP, but 2026C-56B7-Q17A-d2 asks the same thing as CON (Q-079).
@@ -12,18 +12,27 @@
 - Fix: draw-the-major-product rows such as 2026-5641-Q21-a are STR in some papers and RXN in others; settle one convention (Q-089).
 - Fix: 2025-5621-Q31B-d: the figure text says cyclohexane, the scheme line says a benzene ring; settle on the page image (Q-090).
 - Fix: 2025-5651-Q28-a, 2025-5652-Q28-a, 2025-5653-Q28-a are DEF but ask to name a vitamin or a linkage (Q-091).
+- Fix: 2024-5623-Q32A-i and 2024-5631-Q31A-i have a blank marks_part, while their shuffle copies 2024-5632-Q32A-i and 2024-5633-Q33A-i keep the in-order part mark; decide one rule for the printed split (Q-142).
+- Fix: 2024C-56BS-Q30A-c-i-1 (define a redox reaction) is filed in chapter 02 but may be Class 11 content; check its chapter and syllabus status (Q-143).
+- Fix: 2024-5641-Q30A-c is q_type NUM, but its scheme lines are a result and a reason; perhaps CON (Q-144).
+- Fix: 2024C-56S2-Q28-a asks for geometrical isomers of a Mn(II) halide complex that is normally tetrahedral, and its scheme pays square planar isomers; decide whether the question stands as asked (Q-108, Q-139).
 
 ## (b) Five things she must not miss in Chemistry
-- The core repeats: 256 patterns were asked in both board years; they are the spine of the subject.
-- The long tail: 343 patterns were asked only once, so the paper sweeps the syllabus and no short list covers it.
-- Word for word: CH-02-079 (define a fuel cell and give its advantages) was printed again, 3 copies, across both years; the word-for-word table is the must-practise list.
-- CH-02-025 (the Nernst equation joined to the Gibbs energy relation) is the hard long-answer form: learn it from a worked board answer first.
-- Every chance figure is uncalibrated with only two board years, so the learning order cannot rank by chance yet: it falls back to chapter order, and the counts of years and papers are the real signal.
+- The old papers carry the subject: predicting 2026 from the years before it, 80% of its marks were patterns already asked, and 99% came from skill families already asked (2024+2025).
+- The core: 170 patterns were asked in every year; they are the spine, led by CH-02-003 (Nernst EMF), CH-03-010 (Arrhenius) and CH-01-011 (van 't Hoff factor).
+- The long tail: 391 patterns were asked only once, so the paper sweeps the syllabus and no short list covers it.
+- Word for word: CH-10-011 (define a nucleotide) was printed again, 3 copies, in 2024 and 2025; the word-for-word table is the must-practise list.
+- CH-01-011 (the van 't Hoff factor for dissociation or association) is Every year, 82% chance, 3 marks and Hard: learn it from a worked board answer first.
 
 ## (c) The watch list and the yearly tweaks for 2027
-- The watch list holds the 2027 sample paper's forms never seen on a board paper (for example CH-08-070, the identification flowchart, and CH-02-011, the fuel-cell description); each stays on the watch list, never in Core on that alone.
-- The blueprint of the 2027 sample paper is the same as 2025 and 2026: 33 questions, 70 marks, sections A to E.
-- 2025 internal choice: Q17, Q26, Q29, Q30 and Q31 to Q33.
-- 2026 internal choice: Q19, Q23, Q29, Q30 and Q31 to Q33.
-- 2027 sample paper internal choice: Q17, Q27, Q29, Q30 and Q31 to Q33. Only the section B and C choice moves from year to year.
-- The type mix barely moves: explain-type questions are the largest share each year, then MCQs (2026: CON 27%, MCQ 20%).
+- Chance figures are now backtested on 2026: ranking patterns beat every baseline; ranking skill families did NOT beat every baseline, so trust is claimed for patterns only.
+- Ranking pays only so far: studying the top 40% of patterns, ranked before 2026, covered 55% of 2026's marks; the top 60%, 66%.
+- The third year earns its place: the oldest of those years added 11% of the marks on its own (with 1 newer years: 69%).
+- The watch list holds the 2027 sample paper's forms never seen on a board paper, such as CH-08-070 (the identification flowchart) and CH-02-011 (the fuel-cell description), each at 23%; they stay on the watch list, never in Core on that alone.
+- The blueprint has not moved: 2027 SQP, 33 questions, 70 marks, sections A to E, the same as every board year.
+- 2024 internal choice: B:20;C:27;D:29,30;E:31,32,33.
+- 2025 internal choice: B:17;C:26;D:29,30;E:31,32,33.
+- 2026 internal choice: B:19;C:23;D:29,30;E:31,32,33.
+- 2027 sample paper internal choice: B:17;C:27;D:29,30;E:31,32,33. Only the section B and C choice moves from year to year.
+- The type mix shifted towards explaining: in 2024 MCQs led (CON 22%, MCQ 23%).
+- By 2026 explain-type questions led (CON 27%, MCQ 20%).
