@@ -486,3 +486,12 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-14T08:25:01Z | checkpoint | Q-098 and Q-100 closed at S5: schemes confirm the paper misprints and award 1 if attempted
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B05-20261214-0825-15237r.json
+
+## 2026-12-14T08:28:39Z | 2024-5652 | S5 | GATE PASS
+- part files: STEP-AWARDS 20, ERRATA 1
+- merged 20 row(s) into l1/STEP-AWARDS.csv · now 3371
+- merged 1 row(s) into l1/ERRATA.csv · now 833
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B05-20261214-0828-15258r.json
