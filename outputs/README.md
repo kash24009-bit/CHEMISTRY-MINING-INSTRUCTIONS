@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T05:40:24Z · batch B05.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T05:45:54Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B05-20261214-0540-13049r.json](vault/CHE-VAULT-B05-20261214-0540-13049r.json) · 13049 rows in all
+- Newest vault: [CHE-VAULT-B05-20261214-0545-13150r.json](vault/CHE-VAULT-B05-20261214-0545-13150r.json) · 13150 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3841 question rows saved · years closed: none yet
+Status - batch 5 · 3918 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S4 siblings 56/1: 2024-5612, 2024-5613
+- Y2024 S4 siblings 56/1: 2024-5612 done (B05: 77 rows = 58 shuffle + 19 new; 5 figures, 15 formulae; check-paper PASS 33/33, 70/70; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2024-5613
 - Y2024 S4 siblings 56/2: 2024-5622, 2024-5623
 - Y2024 S4 siblings 56/3: 2024-5632, 2024-5633
 - Y2024 S4 siblings 56/4: 2024-5642, 2024-5643
 - Y2024 S4 siblings 56/5: 2024-5652, 2024-5653
-- 98 received file(s) waiting to be mined.
+- 97 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -30,6 +30,7 @@ Optional (yours)
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
 | 2024-5611 | 56/1/1 | MAIN | 78 | 78 | 0 | 6 | 14 | 0 |
+| 2024-5612 | 56/1/2 | MAIN | 77 | 19 | 58 | 5 | 15 | 0 |
 | 2024-5621 | 56/2/1 | MAIN | 75 | 75 | 0 | 8 | 15 | 0 |
 | 2024-5631 | 56/3/1 | MAIN | 78 | 78 | 0 | 6 | 18 | 0 |
 | 2024-5641 | 56/4/1 | MAIN | 73 | 73 | 0 | 3 | 16 | 0 |
