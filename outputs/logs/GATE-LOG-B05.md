@@ -749,3 +749,7 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-14T11:19:08Z | checkpoint | Instructor edition 2026-12-14 (Q-145: reads INSTANCES and CLASSIFY through ERRATA; 151 dropped rows restored); I-1 analysed again (preview, 2024-2026)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B05-20261214-1119-17382r.json
+
+## 2026-12-14T11:21:37Z | checkpoint | Map and teacher edition for 2024-2026 rebuilt (807 patterns, every count matches the instructor); che_final_check.py extended to 2024: every line PASS; CHE-S6-VERIFICATION.md with the 2024 units and totals
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B05-20261214-1121-17382r.json

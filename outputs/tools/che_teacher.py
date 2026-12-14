@@ -13,6 +13,7 @@ V = os.environ.get("CHE_VAULT", "/home/claude/vault")
 E = os.environ.get("CHE_INSTR", "/home/user/chemistry-mining-instructions/outputs/instructor/CHE")
 OUT = os.path.join(E, "teacher")
 BOARD_YEARS = ("2024", "2025", "2026")
+CHAP_CAP = 25 * 1024   # the chapter files' size cap in bytes, as in che_final_check.py
 NW = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}
 
 TYPES = {"RXN": "reaction or product", "CNV": "conversion in steps", "NRX": "named reaction", "MEC": "mechanism",
@@ -145,10 +146,31 @@ def main():
                 f"{st['some']} in two, {st['one']} in one, {st['sqp_only']} only in the 2027 sample paper. "
                 "How to read a line: the overview.",
                 ""]
-        text = "\n".join(head + chap_lines[ch]) + "\n"
-        p = os.path.join(OUT, f"CH{ch}.md")
-        open(p, "w", encoding="utf-8").write(text)
-        sizes[f"CH{ch}.md"] = len(text.encode("utf-8"))
+        # 2026-12-14: three years give more patterns than one 25 KB file holds; a chapter over the cap continues in
+        # CH<nn>-2.md (then -3), split between lines in the learning order, so no line is shortened or dropped
+        parts, cur = [], []
+        for ln in chap_lines[ch]:
+            trial = "\n".join(head + ["(part 9 of 9; continued from CH00-9.md; continues in CH00-9.md)", ""] + cur + [ln]) + "\n"
+            if cur and len(trial.encode("utf-8")) >= CHAP_CAP:
+                parts.append(cur)
+                cur = []
+            cur.append(ln)
+        parts.append(cur)
+        for k, part in enumerate(parts, 1):
+            fn = f"CH{ch}.md" if k == 1 else f"CH{ch}-{k}.md"
+            note = []
+            if len(parts) > 1:
+                prevf = f"CH{ch}.md" if k == 2 else f"CH{ch}-{k - 1}.md"
+                prev = "" if k == 1 else f"; continued from {prevf}"
+                nxt = f"; continues in CH{ch}-{k + 1}.md" if k < len(parts) else ""
+                note = [f"(part {k} of {len(parts)}{prev}{nxt})", ""]
+            text = "\n".join(head + note + part) + "\n"
+            open(os.path.join(OUT, fn), "w", encoding="utf-8").write(text)
+            sizes[fn] = len(text.encode("utf-8"))
+        for old in os.listdir(OUT):
+            m = re.fullmatch(r"CH" + ch + r"-(\d+)\.md", old)
+            if m and int(m.group(1)) > len(parts):
+                os.remove(os.path.join(OUT, old))
     # overview
     cases = rows(os.path.join(V, "l1/CASES.csv"))
     pid = {}
@@ -179,6 +201,7 @@ def main():
          "No chance percentage is shown anywhere in this edition: each pattern shows counts instead (years asked, board "
          "papers asked in), which a teacher can check on the papers. The learning order is the instructor's ranking across "
          "the whole subject, so each chapter's numbers are not consecutive; the overview says where each chapter starts. "
+         "A chapter longer than one file continues in a second file (CH02.md, then CH02-2.md). "
          "No year is closed, so every file is stamped PREVIEW.", "",
          "## A · How to read a pattern line",
          f"Each line: the number in the learning order; the pattern in plain words, then what it asks you to do; its "

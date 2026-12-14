@@ -1,7 +1,7 @@
 # Chemistry (043) · 2027 map · Teacher edition · overview · PREVIEW
 
 ## How far to trust it (read this once)
-Three board years are mined (2024, 2025 and 2026), so the instructor could test his ranking on one year: the chances are backtested on 2026. Patterns, trust: the instructor beat every baseline in every backtest year. Families, trust NOT claimed: at least one baseline matched or beat the instructor in a backtest year. No chance percentage is shown anywhere in this edition: each pattern shows counts instead (years asked, board papers asked in), which a teacher can check on the papers. The learning order is the instructor's ranking across the whole subject, so each chapter's numbers are not consecutive; the overview says where each chapter starts. No year is closed, so every file is stamped PREVIEW.
+Three board years are mined (2024, 2025 and 2026), so the instructor could test his ranking on one year: the chances are backtested on 2026. Patterns, trust: the instructor beat every baseline in every backtest year. Families, trust NOT claimed: at least one baseline matched or beat the instructor in a backtest year. No chance percentage is shown anywhere in this edition: each pattern shows counts instead (years asked, board papers asked in), which a teacher can check on the papers. The learning order is the instructor's ranking across the whole subject, so each chapter's numbers are not consecutive; the overview says where each chapter starts. A chapter longer than one file continues in a second file (CH02.md, then CH02-2.md). No year is closed, so every file is stamped PREVIEW.
 
 ## A · How to read a pattern line
 Each line: the number in the learning order; the pattern in plain words, then what it asks you to do; its question type; in how many of the 3 board years and of the 63 board papers (main and compartment) it was asked, and 'sample paper' when the 2027 sample paper has it; the marks it came as (or 'in a 5-mark question' when no part mark is printed); its difficulty; then PROOF: up to three real questions from different papers, newest first, as year · paper · question. Its code comes last, in brackets, for the instructor only.
@@ -9,17 +9,17 @@ Each line: the number in the learning order; the pattern in plain words, then wh
 ## B · The chapters
 | Chapter | Patterns | All three years | Two years | One year | Sample paper only | Hard | Starts at |
 |---|---|---|---|---|---|---|---|
-| 01 Solutions | 72 | 15 | 18 | 38 | 1 | 4 | 3 |
-| 02 Electrochemistry | 92 | 17 | 27 | 41 | 7 | 2 | 1 |
-| 03 Chemical Kinetics | 74 | 15 | 23 | 34 | 2 | 3 | 2 |
-| 04 d- and f-Block Elements | 88 | 26 | 18 | 43 | 1 | 2 | 32 |
-| 05 Coordination Compounds | 70 | 17 | 14 | 38 | 1 | 0 | 24 |
-| 06 Haloalkanes and Haloarenes | 71 | 16 | 23 | 32 | 0 | 2 | 40 |
-| 07 Alcohols, Phenols and Ethers | 76 | 14 | 19 | 41 | 2 | 2 | 25 |
-| 08 Aldehydes, Ketones and Carboxylic Acids | 93 | 23 | 25 | 41 | 4 | 6 | 20 |
-| 09 Amines | 93 | 15 | 25 | 49 | 4 | 2 | 29 |
-| 10 Biomolecules | 54 | 25 | 11 | 17 | 1 | 1 | 17 |
-| All | 783 | 183 | 203 | 374 | 23 | 24 | |
+| 01 Solutions | 74 | 15 | 19 | 39 | 1 | 4 | 3 |
+| 02 Electrochemistry | 95 | 17 | 27 | 44 | 7 | 2 | 1 |
+| 03 Chemical Kinetics | 75 | 15 | 23 | 35 | 2 | 3 | 2 |
+| 04 d- and f-Block Elements | 89 | 26 | 18 | 44 | 1 | 2 | 30 |
+| 05 Coordination Compounds | 75 | 17 | 14 | 43 | 1 | 0 | 25 |
+| 06 Haloalkanes and Haloarenes | 74 | 16 | 24 | 34 | 0 | 2 | 38 |
+| 07 Alcohols, Phenols and Ethers | 78 | 14 | 19 | 43 | 2 | 2 | 26 |
+| 08 Aldehydes, Ketones and Carboxylic Acids | 93 | 23 | 25 | 41 | 4 | 6 | 45 |
+| 09 Amines | 93 | 15 | 25 | 49 | 4 | 2 | 28 |
+| 10 Biomolecules | 61 | 25 | 13 | 22 | 1 | 1 | 17 |
+| All | 807 | 183 | 207 | 394 | 23 | 24 | |
 
 ## C · The 2027 paper
 From the 2026-27 sample paper: 33 questions, 70 marks, sections A:1-16:1;B:17-21:2;C:22-28:3;D:29-30:4;E:31-33:5. The same blueprint was used in 2024, 2025 and 2026; the full map is INSTRUCTOR-2027-MAP.md.

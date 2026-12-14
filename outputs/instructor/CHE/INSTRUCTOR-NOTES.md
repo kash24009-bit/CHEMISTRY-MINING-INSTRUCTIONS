@@ -18,16 +18,16 @@
 - Fix: 2024C-56S2-Q28-a asks for geometrical isomers of a Mn(II) halide complex that is normally tetrahedral, and its scheme pays square planar isomers; decide whether the question stands as asked (Q-108, Q-139).
 
 ## (b) Five things she must not miss in Chemistry
-- The old papers carry the subject: predicting 2026 from the years before it, 80% of its marks were patterns already asked, and 99% came from skill families already asked (2024+2025).
-- The core: 170 patterns were asked in every year; they are the spine, led by CH-02-003 (Nernst EMF), CH-03-010 (Arrhenius) and CH-01-011 (van 't Hoff factor).
-- The long tail: 391 patterns were asked only once, so the paper sweeps the syllabus and no short list covers it.
+- The old papers carry the subject: predicting 2026 from the years before it, 78% of its marks were patterns already asked, and 99% came from skill families already asked (2024+2025).
+- The core: 183 patterns were asked in every year; they are the spine, led by CH-02-003 (Nernst EMF), CH-03-010 (Arrhenius) and CH-01-011 (van 't Hoff factor).
+- The long tail: 394 patterns were asked only once, so the paper sweeps the syllabus and no short list covers it.
 - Word for word: CH-10-011 (define a nucleotide) was printed again, 3 copies, in 2024 and 2025; the word-for-word table is the must-practise list.
-- CH-01-011 (the van 't Hoff factor for dissociation or association) is Every year, 82% chance, 3 marks and Hard: learn it from a worked board answer first.
+- CH-01-011 (the van 't Hoff factor for dissociation or association) is Every year, 84% chance, 3 marks and Hard: learn it from a worked board answer first.
 
 ## (c) The watch list and the yearly tweaks for 2027
 - Chance figures are now backtested on 2026: ranking patterns beat every baseline; ranking skill families did NOT beat every baseline, so trust is claimed for patterns only.
-- Ranking pays only so far: studying the top 40% of patterns, ranked before 2026, covered 55% of 2026's marks; the top 60%, 66%.
-- The third year earns its place: the oldest of those years added 11% of the marks on its own (with 1 newer years: 69%).
+- Ranking pays only so far: studying the top 40% of patterns, ranked before 2026, covered 53% of 2026's marks; the top 60%, 64%.
+- The third year earns its place: the oldest of those years added 11% of the marks on its own (with 1 newer years: 67%).
 - The watch list holds the 2027 sample paper's forms never seen on a board paper, such as CH-08-070 (the identification flowchart) and CH-02-011 (the fuel-cell description), each at 23%; they stay on the watch list, never in Core on that alone.
 - The blueprint has not moved: 2027 SQP, 33 questions, 70 marks, sections A to E, the same as every board year.
 - 2024 internal choice: B:20;C:27;D:29,30;E:31,32,33.
@@ -35,4 +35,4 @@
 - 2026 internal choice: B:19;C:23;D:29,30;E:31,32,33.
 - 2027 sample paper internal choice: B:17;C:27;D:29,30;E:31,32,33. Only the section B and C choice moves from year to year.
 - The type mix shifted towards explaining: in 2024 MCQs led (CON 22%, MCQ 23%).
-- By 2026 explain-type questions led (CON 27%, MCQ 20%).
+- By 2026 explain-type questions led (CON 26%, MCQ 19%).
