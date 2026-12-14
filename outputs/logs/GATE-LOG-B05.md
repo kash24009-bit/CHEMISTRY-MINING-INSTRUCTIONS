@@ -735,3 +735,8 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B05-20261214-1113-17382r.json
+
+## 2026-12-14T11:15:17Z | checkpoint | Instructor I-1 analysed (preview, 2024-2026)
+- validate: 16/16 checks pass
+- PROGRESS: open line added
+- pack: CHE-VAULT-B05-20261214-1115-17382r.json
