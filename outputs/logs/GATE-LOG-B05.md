@@ -396,3 +396,13 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-14T07:40:47Z | checkpoint | Q-116 closed: raised in error (FL-95500e90ae is the 2025 scheme, ER-B02-099/100/240)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B05-20261214-0740-14766r.json
+
+## 2026-12-14T07:47:28Z | 2024-5623 | S5 | GATE PASS
+- part files: FORMULAE 3, STEP-AWARDS 28, ERRATA 2
+- merged 3 row(s) into l1/FORMULAE.csv · now 1006
+- merged 28 row(s) into l1/STEP-AWARDS.csv · now 2942
+- merged 2 row(s) into l1/ERRATA.csv · now 824
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B05-20261214-0747-14799r.json
