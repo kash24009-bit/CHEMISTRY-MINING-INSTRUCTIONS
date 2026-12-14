@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T08:18:45Z · batch B05.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T08:24:50Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B05-20261214-0818-15133r.json](vault/CHE-VAULT-B05-20261214-0818-15133r.json) · 15133 rows in all
+- Newest vault: [CHE-VAULT-B05-20261214-0824-15237r.json](vault/CHE-VAULT-B05-20261214-0824-15237r.json) · 15237 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 4906 question rows saved · years closed: none yet
@@ -11,18 +11,18 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
-- 2024: 12 file(s) fully mined
+- 2024: 13 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S5 scheme 56/5/1 (56_5_1.pdf)
 - Y2024 S5 scheme 56/5/2 (56_5_2.pdf)
 - Y2024 S5 scheme 56/5/3 (56_5_3.pdf)
 - Y2024 S5 scheme 56/B (56 (B).pdf)
 - Y2024 S5 scheme 56/B/S (56_Blind_S_043_Chemistry (1).pdf)
-- 72 received file(s) waiting to be mined.
+- Y2024 S5 scheme 56/S/1 (56_S_1 English.pdf)
+- 71 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -42,7 +42,7 @@ Optional (yours)
 | 2024-5641 | 56/4/1 | MAIN | 73 | 73 | 0 | 3 | 23 | 105 |
 | 2024-5642 | 56/4/2 | MAIN | 73 | 20 | 53 | 3 | 16 | 25 |
 | 2024-5643 | 56/4/3 | MAIN | 73 | 20 | 53 | 2 | 17 | 24 |
-| 2024-5651 | 56/5/1 | MAIN | 73 | 73 | 0 | 5 | 15 | 0 |
+| 2024-5651 | 56/5/1 | MAIN | 73 | 73 | 0 | 5 | 20 | 98 |
 | 2024-5652 | 56/5/2 | MAIN | 73 | 17 | 56 | 5 | 15 | 0 |
 | 2024-5653 | 56/5/3 | MAIN | 73 | 18 | 55 | 5 | 16 | 0 |
 | 2024-56B | 56/B | MAIN | 81 | 81 | 0 | 1 | 13 | 0 |
