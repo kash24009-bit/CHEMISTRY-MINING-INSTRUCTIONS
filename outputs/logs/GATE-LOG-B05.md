@@ -208,3 +208,17 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B05-20261214-0624-13685r.json
+
+## 2026-12-14T06:24:54Z | 2024-5642 | S4 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 2, INSTANCES 73, FIGURES 3, FORMULAE 15
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 57
+- merged 2 row(s) into l1/CASES.csv · now 114
+- merged 73 row(s) into l1/INSTANCES.csv · now 4375
+- merged 3 row(s) into l1/FIGURES.csv · now 280
+- merged 15 row(s) into l1/FORMULAE.csv · now 886
+- check-paper: PASS · 2024-5642 · 33/33 questions · total 70/70
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B05-197: NEW -> IN-PROGRESS
+- PROGRESS: line updated (2024-5643 still to do)
+- pack: CHE-VAULT-B05-20261214-0624-13780r.json
