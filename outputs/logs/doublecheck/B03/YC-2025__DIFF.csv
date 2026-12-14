@@ -1,0 +1,236 @@
+instance_id,field,part_value,check_value,detail,resolved
+2025-5622-Q10,numbers,1 2025 5622,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5622']",vault right
+2025-5622-Q17-a,numbers,2 2025 3 5622,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5622']",vault right
+2025-5622-Q24-b,marks_part,1,,marks differ,vault right
+2025-5622-Q24-c,marks_part,1,,marks differ,vault right
+2025-5622-Q24-c,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2025-5622-Q29-a,numbers,2025 3 4 5622,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5622']",vault right
+2025-5622-Q32B-a,marks_part,1,,marks differ,vault right
+2025-5622-Q32B-a,numbers,2025 4 5622,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5622']",vault right
+2025-5622-Q32B-b,marks_part,1,,marks differ,vault right
+2025-5622-Q32B-b,numbers,2 2025 5 5622,2,"only in the checker's reading: -; only in the vault: ['2025', '5', '5622']",vault right
+2025-5622-Q32B-c,marks_part,1,,marks differ,vault right
+2025-5622-Q32B-c,numbers,1 2 2025 5622 6,,"only in the checker's reading: -; only in the vault: ['2025', '5622', '6']",vault right
+2025-5622-Q32B-d,marks_part,1,,marks differ,vault right
+2025-5622-Q32B-d,numbers,1 2 2025 5622 7,,"only in the checker's reading: -; only in the vault: ['2025', '5622', '7']",vault right
+2025-5622-Q32B-e,marks_part,1,,marks differ,vault right
+2025-5622-Q32B-e,numbers,2025 5622 8,,"only in the checker's reading: -; only in the vault: ['2025', '5622', '8']",vault right
+2025-5653-Q07,numbers,1 2025 5653,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5653']",vault right
+2025-5653-Q07,figure_values,,0,only in the checker's reading: ['0']; only in the vault: -,vault right
+2025-5653-Q33B-ii,numbers,2 2025 5653,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5653']",vault right
+2025-5643-Q05,numbers,1 2 2025 3 4 5 5643,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5', '5643']",vault right
+2025-5643-Q07,numbers,0 2025 5 5643 8,0 5,"only in the checker's reading: -; only in the vault: ['2025', '5643', '8']",vault right
+2025-5643-Q07,options,A) C6H5-OH (drawn as a benzene ring) | B) C6H6 (drawn as a benzene ring) | C) C6H5-NO2 (drawn as a benzene ring) | D) C6H5-N2^+ Cl^- (drawn as a benzene ring),"A) phenol, C6H5-OH | B) benzene, C6H6 | C) nitrobenzene, C6H5-NO2 | D) benzenediazonium chloride, C6H5-N2^+ Cl^-","options differ at A, B, C, D",vault right
+2025-5643-Q18-a,numbers,2 2025 5643,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5643']",vault right
+2025-5643-Q33A-i-I,numbers,2025 3 5643,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5643']",vault right
+2025-5643-Q33A-i-III,numbers,2025 4 5643,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5643']",vault right
+2025-5643-Q33B-i-I,numbers,2025 5 5643,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5643']",vault right
+2025-5643-Q33B-i-II,numbers,2025 5643 6,,"only in the checker's reading: -; only in the vault: ['2025', '5643', '6']",vault right
+2025-5643-Q33B-i-III,numbers,1 2 2025 4 5643 7,,"only in the checker's reading: -; only in the vault: ['2', '2025', '4', '5643', '7']",vault right
+2025-5671-Q04,numbers,,1,only in the checker's reading: ['1']; only in the vault: -,vault right
+2025-5671-Q19A-d1,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5671-Q26-a,marks_part,1,,marks differ,vault right
+2025-5671-Q26-a,numbers,2 2025 5671,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5671']",vault right
+2025-5671-Q26-b,marks_part,1,,marks differ,vault right
+2025-5671-Q26-b,numbers,2025 3 5671,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5671']",vault right
+2025-5671-Q26-c,marks_part,1,,marks differ,vault right
+2025-5671-Q26-c,numbers,2025 4 5671,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5671']",vault right
+2025-5671-Q28-a,marks_part,1,,marks differ,vault right
+2025-5671-Q32B-ii,marks_part,1,,marks differ,vault right
+2025-5671-Q32B-iv,marks_part,1,,marks differ,vault right
+2025-5671-Q32B-iv,numbers,2025 5 5671,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5671']",vault right
+2025-5671-Q33B-i,marks_part,2,,marks differ,vault right
+2025-5671-Q33B-ii,marks_part,2,,marks differ,vault right
+2025C-56S2-Q09,numbers,-0.5 -2.54 0.5 0.68 2.54,-0.5 -2.54 0.68,"only in the checker's reading: -; only in the vault: ['0.5', '2.54']",vault right
+2025C-56S2-Q22,numbers,0.0003 0.0006 0.0009 0.1 0.2 0.3 0.4 1 2 3 4,0.0003 0.0006 0.0009 0.1 0.2 0.3 0.4,"only in the checker's reading: -; only in the vault: ['1', '2', '3', '4']",vault right
+2025C-56S2-Q25A,numbers,-1 2 2025 56,,"only in the checker's reading: -; only in the vault: ['-1', '2025', '56']",vault right
+2025C-56S2-Q33B-ii,marks_part,3,,marks differ,vault right
+2025-5641-Q04,numbers,1 2 2025 3 4 5 5641,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5', '5641']",vault right
+2025-5641-Q07,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2025-5641-Q08,numbers,0 2 2025 5 5641,0 5,"only in the checker's reading: -; only in the vault: ['2', '2025', '5641']",vault right
+2025-5641-Q08,options,A) C6H5-OH (drawn as a benzene ring) | B) C6H6 (drawn as a benzene ring) | C) C6H5-NO2 (drawn as a benzene ring) | D) C6H5-N2^+ Cl^- (drawn as a benzene ring),"A) phenol, C6H5-OH | B) benzene, C6H6 | C) nitrobenzene, C6H5-NO2 | D) benzenediazonium chloride, C6H5-N2^+ Cl^-","options differ at A, B, C, D",vault right
+2025-5641-Q20-a,numbers,2 2025 3 5641,,"only in the checker's reading: -; only in the vault: ['2', '2025', '3', '5641']",vault right
+2025-5641-Q26-a,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5641-Q27,numbers,2 4,,"only in the checker's reading: -; only in the vault: ['2', '4']",vault right
+2025-5641-Q31A-i-I,numbers,2025 4 5641,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5641']",vault right
+2025-5641-Q31A-i-III,numbers,2025 5 5641,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5641']",vault right
+2025-5641-Q31B-i-I,numbers,2025 5641 6,,"only in the checker's reading: -; only in the vault: ['2025', '5641', '6']",vault right
+2025-5641-Q31B-i-II,numbers,2025 5641 7,,"only in the checker's reading: -; only in the vault: ['2025', '5641', '7']",vault right
+2025-5641-Q31B-i-III,numbers,1 2 2025 4 5641 8,,"only in the checker's reading: -; only in the vault: ['2', '2025', '4', '5641', '8']",vault right
+2025-5641-Q31B-ii-II,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2025-5661-Q06,options,A) Nitrous acid | B) CHCl3 + aq. NaOH | C) C6H5-SO2Cl (drawn as a benzene ring) | D) HCl / ZnCl2,"A) Nitrous acid | B) CHCl3 + aq. NaOH | C) benzenesulphonyl chloride, C6H5-SO2Cl (drawn: benzene ring with SO2Cl) | D) HCl / ZnCl2",options differ at C,vault right
+2025-5661-Q18-a,marks_part,1,,marks differ,vault right
+2025-5661-Q18-a,numbers,2025 3 5661,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5661']",vault right
+2025-5661-Q18-a,figure_values,,0,only in the checker's reading: ['0']; only in the vault: -,vault right
+2025-5661-Q18-b,marks_part,1,,marks differ,vault right
+2025-5661-Q18-b,numbers,2025 3 5661,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5661']",vault right
+2025-5661-Q20-a,marks_part,1,,marks differ,vault right
+2025-5661-Q20-a,numbers,1 2025 5 5661,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5', '5661']",vault right
+2025-5661-Q20-b,marks_part,1,,marks differ,vault right
+2025-5661-Q20-b,numbers,2025 5661 6,,"only in the checker's reading: -; only in the vault: ['2025', '5661', '6']",vault right
+2025-5661-Q24-a,marks_part,1,,marks differ,vault right
+2025-5661-Q25B-ii,marks_part,1,,marks differ,vault right
+2025-5661-Q26-d2,numbers,2025 5661 7,,"only in the checker's reading: -; only in the vault: ['2025', '5661', '7']",vault right
+2025-5661-Q31A-i,marks_part,3,,marks differ,vault right
+2025-5661-Q31B-i,marks_part,2,,marks differ,vault right
+2025-5661-Q31B-ii,marks_part,2,,marks differ,vault right
+2025-5661-Q32A-i-I,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5661-Q32B-iv,marks_part,1,,marks differ,vault right
+2025-5661-Q33A-i,marks_part,3,,marks differ,vault right
+2025-5661-Q33A-i,numbers,2 2025 273 283 5661 8,273 283,"only in the checker's reading: -; only in the vault: ['2', '2025', '5661', '8']",vault right
+2025-5661-Q33B-i-II,numbers,2 2025 5661 9,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5661', '9']",vault right
+2025-5661-Q33B-i-III,numbers,1 10 2 2025 5661,,"only in the checker's reading: -; only in the vault: ['1', '10', '2', '2025', '5661']",vault right
+2025-5652-Q06,numbers,1 2025 5652,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5652']",vault right
+2025-5652-Q06,figure_values,,0,only in the checker's reading: ['0']; only in the vault: -,vault right
+2025-5652-Q24-b,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5652-Q27,numbers,2025 3 5652,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5652']",vault right
+2025-5652-Q31B-ii,numbers,2 2025 5652,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5652']",vault right
+2025-5672-Q24-a,marks_part,1,,marks differ,vault right
+2025-5672-Q24-a,numbers,2 2025 5672,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5672']",vault right
+2025-5672-Q24-b,marks_part,1,,marks differ,vault right
+2025-5672-Q24-b,numbers,2025 3 5672,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5672']",vault right
+2025-5672-Q24-c,marks_part,1,,marks differ,vault right
+2025-5672-Q24-c,numbers,2025 4 5672,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5672']",vault right
+2025-5672-Q31B-i,marks_part,2,,marks differ,vault right
+2025-5672-Q31B-ii,marks_part,2,,marks differ,vault right
+2025-5672-Q33B-iv,marks_part,1,,marks differ,vault right
+2025-5672-Q33B-iv,numbers,2025 5 5672,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5672']",vault right
+2025-5663-Q19-a,marks_part,1,,marks differ,vault right
+2025-5663-Q19-a,numbers,1 2 2025 5663 7,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5663', '7']",vault right
+2025-5663-Q19-b,marks_part,1,,marks differ,vault right
+2025-5663-Q19-b,numbers,2025 5663 8,,"only in the checker's reading: -; only in the vault: ['2025', '5663', '8']",vault right
+2025-5663-Q20-a,marks_part,1,,marks differ,vault right
+2025-5663-Q20-a,numbers,1 2025 5663,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5663']",vault right
+2025-5663-Q20-a,figure_values,,0,only in the checker's reading: ['0']; only in the vault: -,vault right
+2025-5663-Q20-b,marks_part,1,,marks differ,vault right
+2025-5663-Q20-b,numbers,1 2025 5663,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5663']",vault right
+2025-5663-Q25-d2,numbers,2025 3 5663,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5663']",vault right
+2025-5663-Q32A-i,marks_part,3,,marks differ,vault right
+2025-5663-Q32A-i,numbers,2 2025 273 283 4 5663,273 283,"only in the checker's reading: -; only in the vault: ['2', '2025', '4', '5663']",vault right
+2025-5663-Q32B-i-II,numbers,2 2025 5 5663,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5', '5663']",vault right
+2025-5663-Q32B-i-III,numbers,1 2 2025 5663 6,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5663', '6']",vault right
+2025-5663-Q33A-i,marks_part,3,,marks differ,vault right
+2025-5663-Q33B-i,marks_part,2,,marks differ,vault right
+2025-5623-Q08,numbers,1 2025 5623,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5623']",vault right
+2025-5623-Q23-b,marks_part,1,,marks differ,vault right
+2025-5623-Q23-c,marks_part,1,,marks differ,vault right
+2025-5623-Q30-a,numbers,2 2025 4 5623,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5623']",vault right
+2025-5623-Q33B-a,marks_part,1,,marks differ,vault right
+2025-5623-Q33B-a,numbers,2025 3 5623,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5623']",vault right
+2025-5623-Q33B-b,marks_part,1,,marks differ,vault right
+2025-5623-Q33B-b,numbers,2 2025 4 5623,2,"only in the checker's reading: -; only in the vault: ['2025', '4', '5623']",vault right
+2025-5623-Q33B-c,marks_part,1,,marks differ,vault right
+2025-5623-Q33B-c,numbers,1 2 2025 5 5623,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5623']",vault right
+2025-5623-Q33B-d,marks_part,1,,marks differ,vault right
+2025-5623-Q33B-d,numbers,1 2 2025 5623 6,,"only in the checker's reading: -; only in the vault: ['2025', '5623', '6']",vault right
+2025-5623-Q33B-e,marks_part,1,,marks differ,vault right
+2025-5623-Q33B-e,numbers,2025 5623 7,,"only in the checker's reading: -; only in the vault: ['2025', '5623', '7']",vault right
+2025-56B-Q19-b,marks_part,1,,marks differ,vault right
+2025-56B-Q24-iii,marks_part,1,,marks differ,vault right
+2025-56B-Q25B-iii,marks_part,1,,marks differ,vault right
+2025-56B-Q25B-iii,numbers,28 4,28,only in the checker's reading: -; only in the vault: ['4'],vault right
+2025-56B-Q31A-b,marks_part,2,,marks differ,vault right
+2025C-56S1-Q06,numbers,-0.5 -2.54 0.5 0.68 2.54,-0.5 -2.54 0.68,"only in the checker's reading: -; only in the vault: ['0.5', '2.54']",vault right
+2025C-56S1-Q25A,numbers,-1 2 2025 56,,"only in the checker's reading: -; only in the vault: ['-1', '2025', '56']",vault right
+2025C-56S1-Q27,numbers,0.0003 0.0006 0.0009 0.1 0.2 0.3 0.4 1 2 3 4,0.0003 0.0006 0.0009 0.1 0.2 0.3 0.4,"only in the checker's reading: -; only in the vault: ['1', '2', '3', '4']",vault right
+2025C-56S1-Q31A-i,marks_part,2,,marks differ,vault right
+2025C-56S1-Q32B-ii,marks_part,3,,marks differ,vault right
+2025C-56S1-Q33A-i,marks_part,4,,marks differ,vault right
+2025C-56S1-Q33B-ii-II,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5662-Q03,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2025-5662-Q12,options,A) C_1 and C_5 | B) C_2 and C_5 | C) C_1 and C_4 | D) C_1 and C_2,A) C1 and C5 | B) C2 and C5 | C) C1 and C4 | D) C1 and C2,"options differ at A, B, C, D",vault right
+2025-5662-Q19-a,marks_part,1,,marks differ,vault right
+2025-5662-Q19-a,numbers,1 2025 5662,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5662']",vault right
+2025-5662-Q19-a,figure_values,,0,only in the checker's reading: ['0']; only in the vault: -,vault right
+2025-5662-Q19-b,marks_part,1,,marks differ,vault right
+2025-5662-Q19-b,numbers,1 2025 5662,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5662']",vault right
+2025-5662-Q21-a,marks_part,1,,marks differ,vault right
+2025-5662-Q21-a,numbers,2025 4 5662 7,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5662', '7']",vault right
+2025-5662-Q21-b,marks_part,1,,marks differ,vault right
+2025-5662-Q21-b,numbers,2025 5662 8,,"only in the checker's reading: -; only in the vault: ['2025', '5662', '8']",vault right
+2025-5662-Q24-d2,numbers,2025 3 5662,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5662']",vault right
+2025-5662-Q31A-i,marks_part,3,,marks differ,vault right
+2025-5662-Q31A-i,numbers,2 2025 273 283 4 5662,273 283,"only in the checker's reading: -; only in the vault: ['2', '2025', '4', '5662']",vault right
+2025-5662-Q31B-i-II,numbers,2 2025 5 5662,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5', '5662']",vault right
+2025-5662-Q31B-i-III,numbers,1 2 2025 5662 6,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5662', '6']",vault right
+2025-5662-Q32A-i,marks_part,3,,marks differ,vault right
+2025-5662-Q32B-i,marks_part,2,,marks differ,vault right
+2025C-56S3-Q09,numbers,-0.5 -2.54 0.5 0.68 2.54,-0.5 -2.54 0.68,"only in the checker's reading: -; only in the vault: ['0.5', '2.54']",vault right
+2025C-56S3-Q26A,numbers,-1 2 2025 56,,"only in the checker's reading: -; only in the vault: ['-1', '2025', '56']",vault right
+2025C-56S3-Q28,numbers,0.006 0.0072 0.024 0.1 0.2 0.288 0.3 0.4 1 2 3 4,0.006 0.0072 0.024 0.1 0.2 0.288 0.3 0.4,"only in the checker's reading: -; only in the vault: ['1', '2', '3', '4']",vault right
+2025C-56S3-Q31B-ii,marks_part,3,,marks differ,vault right
+2025-5621-Q18-a,marks_part,1,,marks differ,vault right
+2025-5621-Q21-b,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2025-5621-Q25-b,marks_part,1.5,,marks differ,vault right
+2025-5621-Q25-b,numbers,27 28 4,27 28,only in the checker's reading: -; only in the vault: ['4'],vault right
+2025-5621-Q28-b,marks_part,1,,marks differ,vault right
+2025-5621-Q31B-a,marks_part,1,,marks differ,vault right
+2025-5621-Q31B-a,numbers,2025 4 5621,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5621']",vault right
+2025-5621-Q31B-b,marks_part,1,,marks differ,vault right
+2025-5621-Q31B-b,numbers,2 2025 5 5621,2,"only in the checker's reading: -; only in the vault: ['2025', '5', '5621']",vault right
+2025-5621-Q31B-c,marks_part,1,,marks differ,vault right
+2025-5621-Q31B-c,numbers,1 2 2025 5621 6,,"only in the checker's reading: -; only in the vault: ['2025', '5621', '6']",vault right
+2025-5621-Q31B-d,marks_part,1,,marks differ,vault right
+2025-5621-Q31B-d,numbers,1 2 2025 5621 7,,"only in the checker's reading: -; only in the vault: ['2025', '5621', '7']",vault right
+2025-5621-Q31B-e,marks_part,1,,marks differ,vault right
+2025-5621-Q31B-e,numbers,2025 5621 8,,"only in the checker's reading: -; only in the vault: ['2025', '5621', '8']",vault right
+2025-5673-Q04,numbers,,2.303,only in the checker's reading: ['2.303']; only in the vault: -,vault right
+2025-5673-Q08,numbers,1 2 2025 5673,1 2,"only in the checker's reading: -; only in the vault: ['2025', '5673']",vault right
+2025-5673-Q27-a,marks_part,1,,marks differ,vault right
+2025-5673-Q27-a,numbers,2025 3 5673,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5673']",vault right
+2025-5673-Q27-b,marks_part,1,,marks differ,vault right
+2025-5673-Q27-b,numbers,2025 4 5673,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5673']",vault right
+2025-5673-Q27-c,marks_part,1,,marks differ,vault right
+2025-5673-Q27-c,numbers,2025 5 5673,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5673']",vault right
+2025-5673-Q31B-iv,marks_part,1,,marks differ,vault right
+2025-5673-Q31B-iv,numbers,2025 5673 6,,"only in the checker's reading: -; only in the vault: ['2025', '5673', '6']",vault right
+2025-5673-Q32B-i,marks_part,2,,marks differ,vault right
+2025-5673-Q32B-ii,marks_part,2,,marks differ,vault right
+2025-5651-Q05,numbers,1 2025 5651,,"only in the checker's reading: -; only in the vault: ['1', '2025', '5651']",vault right
+2025-5651-Q05,figure_values,,0,only in the checker's reading: ['0']; only in the vault: -,vault right
+2025-5651-Q27,numbers,2 4,,"only in the checker's reading: -; only in the vault: ['2', '4']",vault right
+2025-5651-Q32A-ii,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",vault right
+2025-5651-Q32B-ii,numbers,2 2025 5651,,"only in the checker's reading: -; only in the vault: ['2', '2025', '5651']",vault right
+2025-5611-Q25-a,marks_part,1,,marks differ,vault right
+2025-5611-Q25-a,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+2025-5611-Q26A-a,marks_part,1,,marks differ,vault right
+2025-5611-Q26A-a,numbers,1 2025 4 5611,,"only in the checker's reading: -; only in the vault: ['1', '2025', '4', '5611']",vault right
+2025-5611-Q26A-b,marks_part,1,,marks differ,vault right
+2025-5611-Q26A-b,numbers,1 2 2025 5611,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5611']",vault right
+2025-5611-Q26A-c,marks_part,1,,marks differ,vault right
+2025-5611-Q26A-c,numbers,2025 3 4 5611,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5611']",vault right
+2025-5611-Q28-b,marks_part,1,,marks differ,vault right
+2025-5611-Q31B-a,marks_part,2,,marks differ,vault right
+2025-5611-Q32A-c,numbers,6,,only in the checker's reading: -; only in the vault: ['6'],vault right
+2025-5642-Q04,numbers,0 2025 5 5642 8,0 5,"only in the checker's reading: -; only in the vault: ['2025', '5642', '8']",vault right
+2025-5642-Q04,options,A) C6H5-OH (drawn as a benzene ring) | B) C6H6 (drawn as a benzene ring) | C) C6H5-NO2 (drawn as a benzene ring) | D) C6H5-N2^+ Cl^- (drawn as a benzene ring),"A) phenol, C6H5-OH | B) benzene, C6H6 | C) nitrobenzene, C6H5-NO2 | D) benzenediazonium chloride, C6H5-N2^+ Cl^-","options differ at A, B, C, D",vault right
+2025-5642-Q06,numbers,1 2 2025 3 4 5 5642,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5', '5642']",vault right
+2025-5642-Q21-b,numbers,1 2 2025 5642,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5642']",vault right
+2025-5642-Q23-b,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5642-Q32A-i-I,numbers,2025 3 5642,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5642']",vault right
+2025-5642-Q32A-i-III,numbers,2025 4 5642,,"only in the checker's reading: -; only in the vault: ['2025', '4', '5642']",vault right
+2025-5642-Q32B-i-I,numbers,2025 5 5642,,"only in the checker's reading: -; only in the vault: ['2025', '5', '5642']",vault right
+2025-5642-Q32B-i-II,numbers,2025 5642 6,,"only in the checker's reading: -; only in the vault: ['2025', '5642', '6']",vault right
+2025-5642-Q32B-i-III,numbers,1 2 2025 4 5642 7,,"only in the checker's reading: -; only in the vault: ['2', '2025', '4', '5642', '7']",vault right
+2025-5613-Q25A-a,marks_part,1,,marks differ,vault right
+2025-5613-Q25A-a,numbers,1 2025 4 5613,,"only in the checker's reading: -; only in the vault: ['1', '2025', '4', '5613']",vault right
+2025-5613-Q25A-b,marks_part,1,,marks differ,vault right
+2025-5613-Q25A-b,numbers,1 2 2025 5613,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5613']",vault right
+2025-5613-Q25A-c,marks_part,1,,marks differ,vault right
+2025-5613-Q25A-c,numbers,2025 3 4 5613,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5613']",vault right
+2025C-56BS-Q24A-d1,numbers,22 6,,"only in the checker's reading: -; only in the vault: ['22', '6']",vault right
+2025C-56BS-Q27-c,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5612-Q25A-a,marks_part,1,,marks differ,vault right
+2025-5612-Q25A-a,numbers,1 2025 4 5612,,"only in the checker's reading: -; only in the vault: ['1', '2025', '4', '5612']",vault right
+2025-5612-Q25A-b,marks_part,1,,marks differ,vault right
+2025-5612-Q25A-b,numbers,1 2 2025 5612,,"only in the checker's reading: -; only in the vault: ['1', '2', '2025', '5612']",vault right
+2025-5612-Q25A-c,marks_part,1,,marks differ,vault right
+2025-5612-Q25A-c,numbers,2025 3 4 5612,,"only in the checker's reading: -; only in the vault: ['2025', '3', '5612']",vault right
+2025-5621-Q33B-c,step_marks,0,,scoring-line marks differ,vault right
+2025-5611-Q17B-d2,step_marks,0.5 | 0.5,1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2025-5641-Q30-a-d1,step_marks,1,1 | 1,scoring-line marks differ,vault right
+2025-5643-Q19-d2,step_marks,0.5,0.5 | 1 | 0.5,scoring-line marks differ,vault right
+2025-5651-Q33B-ii-III,step_marks,0,,scoring-line marks differ,vault right
+2025-5651-Q33B-ii-I,step_marks,1 | 1,1,scoring-line marks differ,vault right
+2025-5651-Q31B-i-d2,step_marks,0.5 | 0.5,1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2025-56B-Q28-d2,step_marks,1 | 1,1,scoring-line marks differ,vault right

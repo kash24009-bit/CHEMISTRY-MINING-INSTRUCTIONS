@@ -1,0 +1,16 @@
+instance_id,blind_code,confidence,reason
+2025-5641-Q33A-ii-I,CH-03-035,H,one line: order is found experimentally so not from the balanced equation
+2025-5663-Q14,CH-03-015,H,A-R on whether molecularity is found experimentally and applies only to elementary reactions
+2025-5671-Q18-d2,CH-03-036,H,names elementary single-step reactions as those with order equal to molecularity
+2025C-56BS-Q30A-b-i,CH-03-014,H,two factors affecting rate at 1/2 each
+2025C-56S1-Q21-b,CH-03-053,H,rate increases with catalyst (1/2) because activation energy is lowered (1/2)
+2026-5612-Q04,CH-03-013,H,MCQ rate expression through NH3 with its coefficient and sign
+2026-5613-Q11,CH-03-056,H,MCQ plot ln k vs 1/T whose slope gives Ea
+2026-5622-Q18-b-i,CH-03-004,H,unit of the rate constant for a first order reaction
+2026-5641-Q27-c,CH-03-019,H,molecularity of a step of a given mechanism
+2026C-5671-Q18-ii,CH-03-047,H,reactant A in excess drops from rate law; rate depends on B only and becomes second order
+2026C-5671-Q31A-ii-I,CH-03-008,H,order read from the straight ln[R]-t plot (1)
+2026C-5671-Q31B-i,CH-03-040,H,first order integrated equation for two extents and ratio t3/4:t1/2
+2026C-5672-Q18-i,CH-03-020,H,doubled concentrations put into the rate law for the factor of rate change
+2026C-56B7-Q18,CH-03-040,H,prove ratio t99/t90 = 2 by the same integrated-equation lines (written-answer group)
+SQP2627-043-Q11,CH-03-042,H,MCQ time for 75% completion counted in half-lives

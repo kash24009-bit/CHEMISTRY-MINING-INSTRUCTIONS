@@ -1,0 +1,17 @@
+instance_id,blind_code,confidence,reason
+2025-5621-Q07,CH-06-015,H,MCQ choosing IUPAC name of a para haloarene
+2025-5621-Q21-a,CH-06-032,H,faster SN1 compound with reason of more stable tertiary carbocation
+2025-5621-Q26-a-ii,CH-06-009,H,definition of racemic mixture
+2025-5652-Q25-a,CH-06-004,H,pick halide reacting with inversion (SN2) with reason less hindered primary carbon
+2025-5661-Q20-a,CH-06-019,H,Markovnikov addition of HI to unsymmetrical alkene; one product structure
+2025-5662-Q21-b,CH-06-020,H,HBr with peroxide anti-Markovnikov; bromine on terminal carbon
+2025-5671-Q07,CH-06-035,H,MCQ choosing haloalkane fastest by SN1
+2025C-56BS-Q16,CH-06-044,H,A-R on AgCN product and ambident cyanide
+2026-5631-Q17-b,CH-06-025,M,halide that gives a stated Wurtz coupled product with Na in dry ether
+2026-5633-Q28-c,CH-06-046,H,reason Grignard needs anhydrous conditions: water gives hydrocarbon
+2026-5641-Q21-b,CH-06-019,H,Markovnikov HBr addition; Br on more substituted carbon
+2026-56B-Q20-b,CH-06-011,H,electrophilic substitution of chlorobenzene with CH3Cl/AlCl3; para product
+2026C-56B7-Q10,CH-06-023,H,MCQ preferred reagent SOCl2 for alkyl halide from alcohol
+2026C-56B7-Q26-b,CH-06-009,H,one difference between chiral and achiral molecules
+SQP2627-043-Q27A-II,CH-06-042,H,KCN gives cyanide and AgCN isocyanide with ionic/covalent reasons
+SQP2627-043-Q27B-II,CH-06-032,H,halide hydrolysed more readily with reason allyl carbocation resonance stability

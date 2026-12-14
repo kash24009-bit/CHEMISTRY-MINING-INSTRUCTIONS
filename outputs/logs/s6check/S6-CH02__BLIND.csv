@@ -1,0 +1,20 @@
+instance_id,blind_code,confidence,reason
+2025-5611-Q31A-b-i,CH-02-055,H,reason Cl2 not O2 at anode is overpotential of oxygen
+2025-5623-Q23-a,CH-02-077,H,one advantage of fuel cells over thermal plants for 1 mark
+2025-5661-Q31A-ii-d1,CH-02-062,H,statement of Faraday's first law
+2025-5661-Q31B-iii,CH-02-042,H,metallic conductance decreases as temperature rises
+2025-5671-Q23A,CH-02-010,H,lead storage battery named with its anode and cathode reactions in use
+2025-56B-Q12,CH-02-030,H,MCQ on signs of Delta G0 and E0 for a spontaneous reaction
+2025C-56BS-Q32B-ii-d1,CH-02-015,H,definition of a galvanic cell
+2026-5611-Q23B,CH-02-071,H,mercury cell type plus advantage over dry cell plus overall reaction
+2026-5621-Q23,CH-02-003,H,E0_cell then Nernst substitution for full cell EMF
+2026-5641-Q09,CH-02-024,H,MCQ on how concentration changes raise the cell EMF
+2026-5651-Q22,CH-02-003,H,E0_cell then Nernst substitution for full cell EMF
+2026-5651-Q30-c,CH-02-055,H,feasible anode reaction and overpotential reason
+2026-5651-Q30B-b-ii,CH-02-063,H,statement of Faraday's second law
+2026C-5671-Q10,CH-02-030,H,MCQ on the relation Delta G0 = -nFE0
+2026C-5673-Q27-b,CH-02-007,M,Kohlrausch sum then alpha = Lambda_m/Lambda0_m; Lambda_m step sits in part a so row is a subset of 007
+2026C-56B7-Q23-a,CH-02-079,H,fuel cell defined with example and two advantages
+2026C-56B7-Q33A-ii,CH-02-026,H,Delta G0 = -nFE0 from given E0_cell with no log K step
+SQP2627-043-Q33A-I-a,CH-02-023,H,Nernst reasoning on reaction quotient for largest EMF
+SQP2627-043-Q33A-III,CH-02-076,H,specific gravity rises on charging and falls on discharging
