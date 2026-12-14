@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T07:21:50Z · batch B05.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T07:26:36Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B05-20261214-0721-14586r.json](vault/CHE-VAULT-B05-20261214-0721-14586r.json) · 14586 rows in all
+- Newest vault: [CHE-VAULT-B05-20261214-0726-14607r.json](vault/CHE-VAULT-B05-20261214-0726-14607r.json) · 14607 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 4906 question rows saved · years closed: none yet
@@ -11,18 +11,18 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
-- 2024: 1 file(s) fully mined
+- 2024: 2 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S5 scheme 56/1/2 (56_1_2.pdf)
 - Y2024 S5 scheme 56/1/3 (56_1_3.pdf)
 - Y2024 S5 scheme 56/2/1 (56_2_1.pdf)
 - Y2024 S5 scheme 56/2/2 (56_2_2.pdf)
 - Y2024 S5 scheme 56/2/3 (56_2_3.pdf)
-- 83 received file(s) waiting to be mined.
+- Y2024 S5 scheme 56/3/1 (56_3_1.pdf)
+- 82 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -31,7 +31,7 @@ Optional (yours)
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
 | 2024-5611 | 56/1/1 | MAIN | 78 | 78 | 0 | 6 | 21 | 104 |
-| 2024-5612 | 56/1/2 | MAIN | 77 | 19 | 58 | 5 | 15 | 0 |
+| 2024-5612 | 56/1/2 | MAIN | 77 | 19 | 58 | 5 | 15 | 20 |
 | 2024-5613 | 56/1/3 | MAIN | 78 | 21 | 57 | 10 | 16 | 0 |
 | 2024-5621 | 56/2/1 | MAIN | 75 | 75 | 0 | 8 | 15 | 0 |
 | 2024-5622 | 56/2/2 | MAIN | 75 | 20 | 55 | 7 | 17 | 0 |
