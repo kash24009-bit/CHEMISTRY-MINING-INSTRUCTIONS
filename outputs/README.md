@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:47:41Z · batch B04.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T04:46:14Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B04-20261212-0747-12141r.json](vault/CHE-VAULT-B04-20261212-0747-12141r.json) · 12141 rows in all
+- Newest vault: [CHE-VAULT-B05-20261214-0446-12385r.json](vault/CHE-VAULT-B05-20261214-0446-12385r.json) · 12385 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 3388 question rows saved · years closed: none yet
+Status - batch 5 · 3388 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -15,7 +15,7 @@ Done
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 44 received file(s) waiting to be mined.
+- 104 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -84,3 +84,4 @@ Optional (yours)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
+- [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
