@@ -673,3 +673,7 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-21T11:19:21Z | checkpoint | Instructor I-1 analysed again (preview, 2023-2026: 918 patterns, 120 families); notes rewritten for four years; mining_instructor.py check PASS; teacher edition rebuilt by che_teacher.py with 2023 (B06 edits: two-or-three-years wording, blueprint sentence computed)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B06-20261221-1119-22542r.json
+
+## 2026-12-21T11:20:31Z | checkpoint | Final proof 2023: che_final_check.py extended to 2023 (four board years, 2023 units and reviews, 2023 coverage): 14 of 14 lines PASS, FINAL PASS (outputs/reports/CHE-FINAL-CHECK-2023.txt); CHE-S6-VERIFICATION.md with the 2023 units
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B06-20261221-1120-22542r.json

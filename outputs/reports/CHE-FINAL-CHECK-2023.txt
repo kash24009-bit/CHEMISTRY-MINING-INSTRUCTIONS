@@ -1,0 +1,20 @@
+PASS 1 every question reference exists in INSTANCES (2492 references checked)
+PASS 2a every pattern of INSTRUCTOR-TIERS.csv is listed exactly once, with its rank, chapter and years (918 of 918)
+PASS 2b the overview's totals equal the instructor report's sort (patterns, every year, most + some years, once, sample paper only, hard: (918, 143, 351, 401, 23, 24) vs (918, 143, 351, 401, 23, 24))
+PASS 2c every line counts papers out of the 83 board papers in INSTANCES
+PASS 3a size caps met: every chapter file under 25600 bytes (largest 25503), the overview under 10240 bytes (9106)
+PASS 3b no percentage anywhere in the teacher edition (counts only)
+PASS 3c question types written in full: no type code in any pattern line
+PASS 3d patterns numbered 1, 2, 3 … in the tool's learning order, no gaps
+PASS 4 INSTRUCTOR-RUN.json fingerprints unchanged (7 inputs, 15 outputs)
+PASS 4b mining_instructor.py check: CHECK PASS
+PASS 5 every S6 unit has its __PROOF.md (31 of 31)
+PASS 6 every 2024 question row is coded to a VERIFIED pattern (1518 of 1518 rows, 20 papers)
+PASS 8 every 2023 question row is coded to a VERIFIED pattern (1572 of 1572 rows, 20 papers)
+PASS 7 check_s6.py table lists every S6 unit (31 of 31)
+TOTALS 2024 units 10 · decided 775 · sample 85 · agreement 81 of 85 = 95.3% · disagreements 4 · fixes 4
+TOTALS 2023 units 10 · decided 769 · sample 86 · agreement 85 of 86 = 98.8% · disagreements 1 · fixes 0
+TOTALS all units 31 · rows on TODO 3333 · decided 3333 · sample 356 · agreement 350 of 356 = 98.3% · disagreements 6 · fixes 5 · S6-FIX-CH08 3 errata · S6-REVIEW-1 55 errata · S6-REVIEW-2 109 errata · S6-FIX-CH01-2024 21 errata · S6-FIX-CH02-2024 2 errata · S6-FIX-CH03-2024 12 errata · S6-REVIEW-3 12 errata · S6-REVIEW-4 16 errata · S6-REVIEW-5 1 errata · S6-REVIEW-6 10 errata
+COVERAGE 2024 rows 1518 · coded 1518 · papers 20
+COVERAGE 2023 rows 1572 · coded 1572 · papers 20
+FINAL PASS
