@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-5611-Q27-a,CH-06-012,H,halogen exchange: CH3Cl with NaI in dry acetone gives CH3I (Finkelstein)
+2023-5611-Q27-b,CH-06-056,H,nucleophilic substitution of a nitro chlorobenzene by water gives the phenol (picric acid)
+2023-5611-Q27-c,CH-06-040,H,"dehydrohalogenation with alcoholic KOH gives the alkene (but-1-ene); one alkene only, no Saytzeff choice"
+2023-5621-Q27-c,CH-06-030,H,reason p-dichlorobenzene melts higher: symmetrical para isomer packs better in the lattice
+2023-5622-Q06,CH-06-037,H,MCQ on the stereochemical result (retention/inversion/racemisation) of SN1 and SN2
+2023-5623-Q18,CH-06-053,H,"A-R on chlorobenzene's resistance to nucleophilic substitution, resonance in the C-Cl bond"
+2023-56B-Q29-c,CH-06-013,H,reason chloroform kept in dark airtight bottles: air and light oxidise it to phosgene
+2023C-56C1-Q30B-iii,CH-06-010,H,reason haloarenes resist nucleophilic substitution: partial double bond character by resonance / sp2 carbon
