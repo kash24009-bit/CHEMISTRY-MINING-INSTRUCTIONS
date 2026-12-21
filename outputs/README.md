@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T11:16:26Z · batch B06.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T11:16:51Z · batch B06.*
 
 ## Where things stand
 - Newest vault: [CHE-VAULT-B06-20261221-1116-22542r.json](vault/CHE-VAULT-B06-20261221-1116-22542r.json) · 22542 rows in all
 - Checks: 16/16 pass
 
-Status - batch 6 · 6478 question rows saved · years closed: none yet
+Status - batch 6 · 6478 question rows saved · years closed: 2023
 
 Done
 - 2027: 1 file(s) fully mined
@@ -18,7 +18,6 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 67 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -117,10 +116,12 @@ Optional (yours)
 - [CHE-2023-VI-FIT-PROOF.md](reports/CHE-2023-VI-FIT-PROOF.md)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
+- [CHE-YEAR-2023-REPORT.md](reports/CHE-YEAR-2023-REPORT.md)
 - [CHE-YEAR-2023.xlsx](reports/CHE-YEAR-2023.xlsx)
 - [CHE-YEAR-2024.xlsx](reports/CHE-YEAR-2024.xlsx)
 - [CHE-YEAR-2025.xlsx](reports/CHE-YEAR-2025.xlsx)
 - [CHE-YEAR-2026.xlsx](reports/CHE-YEAR-2026.xlsx)
+- [CHE-YEAR-CLOSE-2023.md](reports/CHE-YEAR-CLOSE-2023.md)
 - [CHE-YEARCHECK-2023.md](reports/CHE-YEARCHECK-2023.md)
 - [CHE-YEARCHECK-2024.md](reports/CHE-YEARCHECK-2024.md)
 - [CHE-YEARCHECK-2025.md](reports/CHE-YEARCHECK-2025.md)
