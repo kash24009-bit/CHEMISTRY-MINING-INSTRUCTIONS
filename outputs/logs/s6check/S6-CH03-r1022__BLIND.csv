@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-5611-Q31A-iii-2,CH-03-004,H,unit of the rate constant for a given order (zero order)
+2023-5631-Q29,CH-03-010,H,"rate ratio at two temperatures into Arrhenius log(k2/k1) relation, solve Ea"
+2023-5643-Q02,CH-03-080,H,choose integrated rate equation (expression for k) of a zero order reaction
+2023-5651-Q13,CH-03-026,H,choose orders in A and B from how initial rate changes with each concentration
+2023-5651-Q26-a,CH-03-001,H,rate of reaction from rate of disappearance divided by stoichiometric coefficient
+2023-5651-Q26-b,CH-03-040,H,"first order integrated equation for two extents (99% and 90%), ratio of times"
+2023-56B-Q27,CH-03-010,H,"rate constants at two temperatures into Arrhenius relation, solve Ea"
+2023C-56C1-Q19,CH-03-010,H,"rate ratio (x4) at two temperatures into Arrhenius relation, solve Ea; 2 marks same lines split"
