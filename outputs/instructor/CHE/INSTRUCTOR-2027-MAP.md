@@ -1,7 +1,7 @@
-# The 2027 paper as the evidence predicts it · Chemistry (043) · vault batch B05 · board years 2024, 2025, 2026 · years closed: none · PREVIEW (not every year is closed)
+# The 2027 paper as the evidence predicts it · Chemistry (043) · vault batch B06 · board years 2023, 2024, 2025, 2026 · years closed: 2023 · PREVIEW (not every year is closed)
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
-This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (backtested on 2026).
+This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (backtested on 2025, 2026).
 
 Blueprint (SQP2627-043, P33): 33 questions, 70 marks; sections A:1-16:1;B:17-21:2;C:22-28:3;D:29-30:4;E:31-33:5; internal choice B:17;C:27;D:29,30;E:31,32,33. Section marks add up to 70.
 
@@ -11,18 +11,18 @@ Asks, in earlier papers of this blueprint: MCQ 74%, AR 26%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| CH-07-041 Effect of substituents on the acidity of phenol (A-R) | 07 | 2024 2025 2026 | 84% | Easy |
-| CH-04-037 Oxidation states shown by 3d metals (MCQ) | 04 | 2024 2025 2026 | 68% | Easy |
-| CH-06-051 Identify the chiral molecule (MCQ) | 06 | 2024 2025 2026 | 68% | Easy |
-| CH-09-020 Substrate, reagents or products of Hoffmann bromamide degradation (MCQ) | 09 | 2024 2025 2026 | 68% | Easy |
-| CH-10-032 Levels of protein structure and their stabilising bonds (MCQ) | 10 | 2024 2025 2026 | 68% | Easy |
-| CH-10-035 Vitamin solubility and deficiency diseases (MCQ) | 10 | 2024 2025 2026 | 68% | Easy |
-| CH-10-039 Composition and linkages of nucleic acids (MCQ) | 10 | 2024 2025 2026 | 68% | Easy |
-| CH-07-061 Products of cleavage of an ether by hydrogen iodide (MCQ) | 07 | 2024 2025 2026 | 68% | Medium |
-| CH-09-013 Gabriel synthesis and aromatic primary amines (A-R) | 09 | 2024 2025 2026 | 68% | Medium |
-| CH-01-056 Value of the van 't Hoff factor (MCQ) | 01 | 2024 2025 2026 | 64% | Easy |
-| CH-02-060 Products at the electrodes in electrolysis (MCQ) | 02 | 2024 2025 2026 | 64% | Easy |
-| CH-02-065 Faradays needed to reduce or oxidise one mole (MCQ) | 02 | 2024 2025 2026 | 64% | Easy |
+| CH-09-020 Substrate, reagents or products of Hoffmann bromamide degradation (MCQ) | 09 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-10-035 Vitamin solubility and deficiency diseases (MCQ) | 10 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-01-056 Value of the van 't Hoff factor (MCQ) | 01 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-02-060 Products at the electrodes in electrolysis (MCQ) | 02 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-02-065 Faradays needed to reduce or oxidise one mole (MCQ) | 02 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-03-013 Express the rate of reaction through one species (MCQ) | 03 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-04-037 Oxidation states shown by 3d metals (MCQ) | 04 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-05-027 IUPAC name of a complex (MCQ) | 05 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-05-035 Structural isomerism of complexes (MCQ) | 05 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-06-051 Identify the chiral molecule (MCQ) | 06 | 2023 2024 2025 2026 | 67% | Easy |
+| CH-07-041 Effect of substituents on the acidity of phenol (A-R) | 07 | 2024 2025 2026 | 67% | Easy |
+| CH-10-016 Ring formation and anomeric carbon of glucose or fructose (MCQ) | 10 | 2023 2024 2025 2026 | 67% | Easy |
 
 ## Section B · questions 17-21 · 5 x 2 marks
 
@@ -30,18 +30,18 @@ Asks, in earlier papers of this blueprint: CON 32%, DEF 19%, RXN 18%, STR 12%, N
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| CH-01-011 Use the van 't Hoff factor for dissociation or association | 01 | 2024 2025 2026 | 84% | Hard |
-| CH-03-005 Use the first order integrated rate equation to find time or amount | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-03-040 Compare times for two extents of a first order reaction | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-02-022 Calculate a single electrode potential with the Nernst equation | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-02-069 Explain why a mercury cell gives a constant voltage | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-02-077 Write advantages of fuel cells | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-04-007 Explain why transition metals and their compounds act as catalysts | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-04-011 Explain why zinc, cadmium and mercury are not transition elements | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-04-022 Explain the high melting points and atomisation enthalpies of transition metals | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-04-023 Compare melting points or atomisation enthalpies of metals from unpaired electrons | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-04-062 Define lanthanoid contraction | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-05-029 Name the type of isomerism a complex shows | 05 | 2024 2025 2026 | 84% | Easy |
+| CH-01-010 Find molar mass or mass of solute from boiling or freezing point | 01 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-01-011 Use the van 't Hoff factor for dissociation or association | 01 | 2023 2024 2025 2026 | 87% | Hard |
+| CH-02-052 State Kohlrausch's law of independent migration of ions | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-062 State Faraday's first law of electrolysis | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-022 Calculate a single electrode potential with the Nernst equation | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-005 Use the first order integrated rate equation to find time or amount | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-040 Compare times for two extents of a first order reaction | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-069 Explain why a mercury cell gives a constant voltage | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-077 Write advantages of fuel cells | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-03-009 Explain a pseudo first order reaction with an example | 03 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-04-007 Explain why transition metals and their compounds act as catalysts | 04 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-04-023 Compare melting points or atomisation enthalpies of metals from unpaired electrons | 04 | 2023 2024 2025 2026 | 87% | Easy |
 
 ## Section C · questions 22-28 · 7 x 3 marks
 
@@ -49,18 +49,18 @@ Asks, in earlier papers of this blueprint: CON 30%, STR 15%, RXN 12%, NUM 11%, D
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| CH-02-003 Calculate cell EMF using the Nernst equation | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-03-010 Use the Arrhenius equation to find activation energy | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-01-011 Use the van 't Hoff factor for dissociation or association | 01 | 2024 2025 2026 | 84% | Hard |
-| CH-03-005 Use the first order integrated rate equation to find time or amount | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-03-040 Compare times for two extents of a first order reaction | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-02-010 Write the electrode reactions of a lead storage battery | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-02-069 Explain why a mercury cell gives a constant voltage | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-07-008 Write bromination or nitration products of phenol under given conditions | 07 | 2024 2025 2026 | 84% | Easy |
-| CH-02-077 Write advantages of fuel cells | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-04-009 Explain the consequences of lanthanoid contraction | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-04-023 Compare melting points or atomisation enthalpies of metals from unpaired electrons | 04 | 2024 2025 2026 | 84% | Easy |
-| CH-04-062 Define lanthanoid contraction | 04 | 2024 2025 2026 | 84% | Easy |
+| CH-01-010 Find molar mass or mass of solute from boiling or freezing point | 01 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-003 Calculate cell EMF using the Nernst equation | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-007 Apply Kohlrausch's law to find degree of dissociation | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-010 Use the Arrhenius equation to find activation energy | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-01-011 Use the van 't Hoff factor for dissociation or association | 01 | 2023 2024 2025 2026 | 87% | Hard |
+| CH-02-052 State Kohlrausch's law of independent migration of ions | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-062 State Faraday's first law of electrolysis | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-010 Write the electrode reactions of a lead storage battery | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-005 Use the first order integrated rate equation to find time or amount | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-040 Compare times for two extents of a first order reaction | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-069 Explain why a mercury cell gives a constant voltage | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-077 Write advantages of fuel cells | 02 | 2023 2024 2025 2026 | 87% | Easy |
 
 ## Section D · questions 29-30 · 2 x 4 marks
 
@@ -68,12 +68,12 @@ Asks, in earlier papers of this blueprint: CON 42%, DEF 18%, RXN 9%, CMP 9%, STR
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| CH-03-040 Compare times for two extents of a first order reaction | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-02-064 Find the charge needed to reduce or oxidise one mole | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-02-010 Write the electrode reactions of a lead storage battery | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-02-069 Explain why a mercury cell gives a constant voltage | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-07-008 Write bromination or nitration products of phenol under given conditions | 07 | 2024 2025 2026 | 84% | Easy |
-| CH-02-077 Write advantages of fuel cells | 02 | 2024 2025 2026 | 84% | Easy |
+| CH-02-064 Find the charge needed to reduce or oxidise one mole | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-010 Write the electrode reactions of a lead storage battery | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-040 Compare times for two extents of a first order reaction | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-069 Explain why a mercury cell gives a constant voltage | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-077 Write advantages of fuel cells | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-04-007 Explain why transition metals and their compounds act as catalysts | 04 | 2023 2024 2025 2026 | 87% | Easy |
 
 ## Section E · questions 31-33 · 3 x 5 marks
 
@@ -81,14 +81,14 @@ Asks, in earlier papers of this blueprint: CON 36%, RXN 16%, STR 11%, NUM 10%, D
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| CH-02-003 Calculate cell EMF using the Nernst equation | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-03-010 Use the Arrhenius equation to find activation energy | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-01-011 Use the van 't Hoff factor for dissociation or association | 01 | 2024 2025 2026 | 84% | Hard |
-| CH-02-026 Calculate standard Gibbs energy from cell potential | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-03-005 Use the first order integrated rate equation to find time or amount | 03 | 2024 2025 2026 | 84% | Medium |
-| CH-02-064 Find the charge needed to reduce or oxidise one mole | 02 | 2024 2025 2026 | 84% | Easy |
-| CH-02-010 Write the electrode reactions of a lead storage battery | 02 | 2024 2025 2026 | 84% | Medium |
-| CH-02-022 Calculate a single electrode potential with the Nernst equation | 02 | 2024 2025 2026 | 84% | Medium |
+| CH-01-010 Find molar mass or mass of solute from boiling or freezing point | 01 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-003 Calculate cell EMF using the Nernst equation | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-02-007 Apply Kohlrausch's law to find degree of dissociation | 02 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-03-010 Use the Arrhenius equation to find activation energy | 03 | 2023 2024 2025 2026 | 87% | Medium |
+| CH-01-011 Use the van 't Hoff factor for dissociation or association | 01 | 2023 2024 2025 2026 | 87% | Hard |
+| CH-02-052 State Kohlrausch's law of independent migration of ions | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-062 State Faraday's first law of electrolysis | 02 | 2023 2024 2025 2026 | 87% | Easy |
+| CH-02-064 Find the charge needed to reduce or oxidise one mole | 02 | 2023 2024 2025 2026 | 87% | Easy |
 
 ## Marks by unit (the official syllabus, VERIFIED at Batch 0)
 

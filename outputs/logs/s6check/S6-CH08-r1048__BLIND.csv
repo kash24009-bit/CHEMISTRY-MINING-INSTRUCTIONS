@@ -1,0 +1,11 @@
+instance_id,blind_code,confidence,reason
+2023-5631-Q34B-i-1,CH-08-059,M,"side chain of acetophenone oxidised by alkaline KMnO4 then H3O+ to benzoic acid; same chain as alkylbenzene oxidation (haloform CH-08-038 is the alternative route, not the one marked)"
+2023-5633-Q05,CH-08-099,H,MCQ: reagent (CH3)2Cd turning acyl chloride CH3COCl into acetone
+2023-5642-Q07,CH-08-036,H,"MCQ: NaBH4 reduces the ketone of a keto ester, ester unchanged"
+2023-5651-Q17,CH-08-108,H,"A-R: HVZ alpha halogenation needs alpha hydrogen (acetic yes, formic no)"
+2023-5651-Q34A-i,CH-08-007,H,write Cannizzaro: two HCHO with conc. KOH give CH3OH and HCOOK
+2023-5652-Q17,CH-08-092,H,A-R: bromination of benzoic acid gives meta product; carboxyl is deactivating
+2023C-56B-Q12,CH-08-111,H,MCQ: Clemmensen reagent Zn-Hg with conc. HCl
+2023C-56B-Q24-b,CH-08-033,M,"carbonyl reduced by LiAlH4 to the alcohol; aldehyde to primary alcohol instead of ketone to secondary, same one-step chain, no new idea"
+2023C-56B-Q35A-i-1,CH-08-007,H,"products of methanal (no alpha H) with conc. NaOH: Cannizzaro, sodium formate and methanol"
+2023C-56B-Q35B-i-1,CH-08-016,H,toluene with CrO2Cl2 in CS2 then H3O+ to benzaldehyde: Etard reaction

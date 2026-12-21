@@ -1,23 +1,24 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T11:21:38Z · batch B05.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T11:20:32Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B05-20261214-1121-17382r.json](vault/CHE-VAULT-B05-20261214-1121-17382r.json) · 17382 rows in all
+- Newest vault: [CHE-VAULT-B06-20261221-1120-22542r.json](vault/CHE-VAULT-B06-20261221-1120-22542r.json) · 22542 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 4906 question rows saved · years closed: none yet
+Status - batch 6 · 6478 question rows saved · years closed: 2023
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 20 file(s) fully mined
+- 2023: 40 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 64 received file(s) waiting to be mined.
+- 67 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -25,6 +26,26 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2023-5611 | 56/1/1 | MAIN | 79 | 79 | 0 | 3 | 20 | 102 |
+| 2023-5612 | 56/1/2 | MAIN | 78 | 27 | 51 | 4 | 17 | 32 |
+| 2023-5613 | 56/1/3 | MAIN | 80 | 26 | 54 | 4 | 18 | 32 |
+| 2023-5621 | 56/2/1 | MAIN | 78 | 78 | 0 | 9 | 18 | 110 |
+| 2023-5622 | 56/2/2 | MAIN | 79 | 18 | 61 | 8 | 13 | 18 |
+| 2023-5623 | 56/2/3 | MAIN | 79 | 21 | 58 | 8 | 13 | 21 |
+| 2023-5631 | 56/3/1 | MAIN | 83 | 83 | 0 | 3 | 14 | 109 |
+| 2023-5632 | 56/3/2 | MAIN | 81 | 18 | 63 | 5 | 9 | 23 |
+| 2023-5633 | 56/3/3 | MAIN | 81 | 19 | 62 | 3 | 9 | 25 |
+| 2023-5641 | 56/4/1 | MAIN | 79 | 79 | 0 | 9 | 17 | 107 |
+| 2023-5642 | 56/4/2 | MAIN | 79 | 18 | 61 | 12 | 11 | 19 |
+| 2023-5643 | 56/4/3 | MAIN | 79 | 18 | 61 | 11 | 11 | 20 |
+| 2023-5651 | 56/5/1 | MAIN | 74 | 74 | 0 | 4 | 18 | 110 |
+| 2023-5652 | 56/5/2 | MAIN | 77 | 20 | 57 | 3 | 11 | 22 |
+| 2023-5653 | 56/5/3 | MAIN | 76 | 19 | 57 | 3 | 11 | 22 |
+| 2023-56B | 56/B | MAIN | 77 | 77 | 0 | 0 | 13 | 108 |
+| 2023C-56B | 56/B | COMPT | 79 | 79 | 0 | 2 | 15 | 103 |
+| 2023C-56C1 | 56/C/1 | COMPT | 78 | 78 | 0 | 3 | 20 | 111 |
+| 2023C-56C2 | 56/C/2 | COMPT | 78 | 21 | 57 | 2 | 15 | 23 |
+| 2023C-56C3 | 56/C/3 | COMPT | 78 | 21 | 57 | 2 | 14 | 24 |
 | 2024-5611 | 56/1/1 | MAIN | 78 | 78 | 0 | 6 | 21 | 104 |
 | 2024-5612 | 56/1/2 | MAIN | 77 | 19 | 58 | 5 | 15 | 20 |
 | 2024-5613 | 56/1/3 | MAIN | 78 | 21 | 57 | 10 | 16 | 22 |
@@ -92,11 +113,17 @@ Optional (yours)
 
 ## Reports
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
+- [CHE-2023-VI-FIT-PROOF.md](reports/CHE-2023-VI-FIT-PROOF.md)
+- [CHE-FINAL-CHECK-2023.txt](reports/CHE-FINAL-CHECK-2023.txt)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
+- [CHE-YEAR-2023-REPORT.md](reports/CHE-YEAR-2023-REPORT.md)
+- [CHE-YEAR-2023.xlsx](reports/CHE-YEAR-2023.xlsx)
 - [CHE-YEAR-2024.xlsx](reports/CHE-YEAR-2024.xlsx)
 - [CHE-YEAR-2025.xlsx](reports/CHE-YEAR-2025.xlsx)
 - [CHE-YEAR-2026.xlsx](reports/CHE-YEAR-2026.xlsx)
+- [CHE-YEAR-CLOSE-2023.md](reports/CHE-YEAR-CLOSE-2023.md)
+- [CHE-YEARCHECK-2023.md](reports/CHE-YEARCHECK-2023.md)
 - [CHE-YEARCHECK-2024.md](reports/CHE-YEARCHECK-2024.md)
 - [CHE-YEARCHECK-2025.md](reports/CHE-YEARCHECK-2025.md)
 - [CHE-YEARCHECK-2026.md](reports/CHE-YEARCHECK-2026.md)
@@ -109,3 +136,4 @@ Optional (yours)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
+- [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)
