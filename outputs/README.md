@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T08:07:16Z · batch B06.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T08:11:16Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B06-20261221-0807-19923r.json](vault/CHE-VAULT-B06-20261221-0807-19923r.json) · 19923 rows in all
+- Newest vault: [CHE-VAULT-B06-20261221-0811-19945r.json](vault/CHE-VAULT-B06-20261221-0811-19945r.json) · 19945 rows in all
 - Checks: 16/16 pass
 
 Status - batch 6 · 6478 question rows saved · years closed: none yet
@@ -12,18 +12,18 @@ Done
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 20 file(s) fully mined
-- 2023: 5 file(s) fully mined
+- 2023: 6 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S5 scheme 56/2/3 (043_56_2_3 Chemistry (Main paper).pdf)
 - Y2023 S5 scheme 56/3/1 (043_56_3_1 Chemistry (Main paper).pdf)
 - Y2023 S5 scheme 56/3/2 (043_56_3_2 Chemistry (Main paper).pdf)
 - Y2023 S5 scheme 56/3/3 (043_56_3_3 Chemistry (Main paper).pdf)
-- 82 received file(s) waiting to be mined.
+- Y2023 S5 scheme 56/4/1 (043_56_4_1 Chemistry (Main paper)new.pdf)
+- 81 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -36,7 +36,7 @@ Optional (yours)
 | 2023-5613 | 56/1/3 | MAIN | 80 | 26 | 54 | 4 | 18 | 32 |
 | 2023-5621 | 56/2/1 | MAIN | 78 | 78 | 0 | 9 | 18 | 110 |
 | 2023-5622 | 56/2/2 | MAIN | 79 | 18 | 61 | 8 | 13 | 18 |
-| 2023-5623 | 56/2/3 | MAIN | 79 | 21 | 58 | 8 | 13 | 0 |
+| 2023-5623 | 56/2/3 | MAIN | 79 | 21 | 58 | 8 | 13 | 21 |
 | 2023-5631 | 56/3/1 | MAIN | 83 | 83 | 0 | 3 | 9 | 0 |
 | 2023-5632 | 56/3/2 | MAIN | 81 | 18 | 63 | 5 | 8 | 0 |
 | 2023-5633 | 56/3/3 | MAIN | 81 | 19 | 62 | 3 | 8 | 0 |
