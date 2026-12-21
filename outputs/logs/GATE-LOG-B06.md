@@ -657,3 +657,10 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B06-20261221-1115-22522r.json
+
+## 2026-12-21T11:16:26Z | S8-FILES-2023 | OTHER | GATE PASS
+- part files: ERRATA 20
+- merged 20 row(s) into l1/ERRATA.csv · now 1088
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B06-20261221-1116-22542r.json
