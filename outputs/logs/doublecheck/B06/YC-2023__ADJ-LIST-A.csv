@@ -1,0 +1,84 @@
+instance_id,field,part_value,check_value,detail,resolved,file_id,page
+2023-56B-Q04,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",no,FL-00d0074184,5
+2023-56B-Q31A-iii-1,numbers,1,,only in the checker's reading: -; only in the vault: ['1'],no,FL-00d0074184,17
+2023-5653-Q02,options,A) A: Zero; B: Second | B) A: First; B: Zero | C) A: Second; B: Zero | D) A: Second; B: First,"A) A: Zero, B: Second | B) A: First, B: Zero | C) A: Second, B: Zero | D) A: Second, B: First","options differ at A, B, C, D",no,FL-0b276c417a,5
+2023-5653-Q03,numbers,-0.14 0.77 2,-0.14 0.77,only in the checker's reading: -; only in the vault: ['2'],no,FL-0b276c417a,5
+2023-5653-Q03,options,A) 2 Fe^2+(aq) + Sn^2+(aq) -> 2 Fe^3+(aq) + Sn(s) E0 = -0.91 V | B) 2 Fe^3+(aq) + Sn(s) -> 2 Fe^2+(aq) + Sn^2+(aq) E0 = +0.91 V | C) 2 Fe^2+(aq) + Sn^2+(aq) -> 2 Fe^3+(aq) + Sn(s) E0 = +0.91 V | D) 2 Fe^3+(aq) + Sn(s) -> 2 Fe^2+(aq) + Sn^2+(aq) E0 = +1.68 V,A) 2 Fe2+(aq) + Sn2+(aq) -> 2 Fe3+(aq) + Sn(s) E° = -0.91 V | B) 2 Fe3+(aq) + Sn(s) -> 2 Fe2+(aq) + Sn2+(aq) E° = +0.91 V | C) 2 Fe2+(aq) + Sn2+(aq) -> 2 Fe3+(aq) + Sn(s) E° = +0.91 V | D) 2 Fe3+(aq) + Sn(s) -> 2 Fe2+(aq) + Sn2+(aq) E° = +1.68 V,"options differ at A, B, C, D",no,FL-0b276c417a,5
+2023-5653-Q24B-i,numbers,2 2023 5653,,"only in the checker's reading: -; only in the vault: ['2', '2023', '5653']",no,FL-0b276c417a,13
+2023-5653-Q30-a,numbers,0.0014 2 318 4,0.0014 318,"only in the checker's reading: -; only in the vault: ['2', '4']",no,FL-0b276c417a,15
+2023-5653-Q31A-c-ii,numbers,2023 3 5653,,"only in the checker's reading: -; only in the vault: ['2023', '3', '5653']",no,FL-0b276c417a,19
+2023-5653-Q34B-ii,numbers,0.0232 0.082 174 2 2.32 25,0.0232 0.082 174 2 25,only in the checker's reading: -; only in the vault: ['2.32'],no,FL-0b276c417a,23
+2023-5653-Q35-c-iii,numbers,4 6,,"only in the checker's reading: -; only in the vault: ['4', '6']",no,FL-0b276c417a,23
+2023-5632-Q19-a,numbers,1 2023 3 5632,,"only in the checker's reading: -; only in the vault: ['1', '2023', '3', '5632']",no,FL-23902fc794,11
+2023-5632-Q19-b,numbers,2023 4 5632,,"only in the checker's reading: -; only in the vault: ['2023', '4', '5632']",no,FL-23902fc794,11
+2023-5632-Q24,numbers,0.006 0.012 0.048 0.05 0.1 0.2 0.4 0.8 1 2 3,0.006 0.012 0.048 0.05 0.1 0.2 0.4 0.8,"only in the checker's reading: -; only in the vault: ['1', '2', '3']",no,FL-23902fc794,13
+2023-5632-Q26-b,numbers,2023 5 5632,,"only in the checker's reading: -; only in the vault: ['2023', '5', '5632']",no,FL-23902fc794,13
+2023-5632-Q30A-i,numbers,0 2 2023 5632,0,"only in the checker's reading: -; only in the vault: ['2', '2023', '5632']",no,FL-23902fc794,15
+2023-5632-Q32B-iii-2,numbers,1 2 2023 5632,,"only in the checker's reading: -; only in the vault: ['1', '2', '2023', '5632']",no,FL-23902fc794,19
+2023-5621-Q02,numbers,5,,only in the checker's reading: -; only in the vault: ['5'],no,FL-2c9c22c61c,5
+2023-5621-Q03,numbers,1 2023 5621,,"only in the checker's reading: -; only in the vault: ['1', '2023', '5621']",no,FL-2c9c22c61c,5
+2023-5621-Q03,options,A) C6H5-NH2 (drawn: benzene ring with NH2) | B) H3C-C6H4-NH2 (drawn: benzene ring with CH3 and NH2 para) | C) C6H5-CH2-NH2 (drawn: benzene ring with CH2-NH2) | D) O2N-C6H4-NH2 (drawn: benzene ring with NO2 and NH2 para),A) C6H5-NH2 | B) H3C-C6H4-NH2 (para) | C) C6H5-CH2-NH2 | D) O2N-C6H4-NH2 (para),"options differ at A, B, C, D",no,FL-2c9c22c61c,5
+2023-5621-Q11,numbers,2 2023 5621,,"only in the checker's reading: -; only in the vault: ['2', '2023', '5621']",no,FL-2c9c22c61c,9
+2023-5621-Q11,options,A) CH3-CHO | B) C6H11-CHO (drawn: cyclohexane ring with CHO) | C) C6H5-CHO (drawn: benzene ring with CHO) | D) CH3COCH3,"A) CH3-CHO | B) C6H11-CHO (cyclohexanecarbaldehyde, drawn) | C) C6H5-CHO (benzaldehyde, drawn) | D) CH3COCH3","options differ at B, C",no,FL-2c9c22c61c,9
+2023-5621-Q12,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",no,FL-2c9c22c61c,9
+2023-5621-Q24-b,numbers,2023 3 5621,,"only in the checker's reading: -; only in the vault: ['2023', '3', '5621']",no,FL-2c9c22c61c,13
+2023-5621-Q27-a,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],no,FL-2c9c22c61c,15
+2023-5621-Q27-d,numbers,2023 3 4 5621,,"only in the checker's reading: -; only in the vault: ['2023', '3', '4', '5621']",no,FL-2c9c22c61c,15
+2023-5621-Q31B-c-i,numbers,1 2 2023 3 5621 6,,"only in the checker's reading: -; only in the vault: ['2', '2023', '5621', '6']",no,FL-2c9c22c61c,19
+2023-5621-Q31B-c-ii,numbers,2023 5621 7,,"only in the checker's reading: -; only in the vault: ['2023', '5621', '7']",no,FL-2c9c22c61c,19
+2023-5621-Q34B-I-i,numbers,2023 5621 8,,"only in the checker's reading: -; only in the vault: ['2023', '5621', '8']",no,FL-2c9c22c61c,23
+2023-5621-Q34B-I-ii,numbers,2023 273 5621 9,273,"only in the checker's reading: -; only in the vault: ['2023', '5621', '9']",no,FL-2c9c22c61c,23
+2023-5621-Q35-b,numbers,-0.25 0.8 1 2 298 96500,-0.25 0.8 1 298 96500,only in the checker's reading: -; only in the vault: ['2'],no,FL-2c9c22c61c,23
+2023-5613-Q06,numbers,2 2023 3 5 5613,,"only in the checker's reading: -; only in the vault: ['2023', '5', '5613']",no,FL-2f019d8377,5
+2023-5613-Q06,options,A) (CH3)2NH | B) NH3 | C) C6H5-NH2 (drawn: benzene ring with NH2) | D) (CH3)3N,"A) (CH3)2NH | B) NH3 | C) C6H5-NH2 (aniline, drawn) | D) (CH3)3N",options differ at C,no,FL-2f019d8377,5
+2023-5613-Q09,numbers,2023 3 5613,,"only in the checker's reading: -; only in the vault: ['2023', '3', '5613']",no,FL-2f019d8377,5
+2023-5613-Q11,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],no,FL-2f019d8377,7
+2023-5613-Q11,options,A) 2Ag | Ag^+ || Zn | Zn^2+ | B) Ag^+ | Ag || Zn^2+ | Zn | C) Ag | Ag^+ || Zn | Zn^2+ | D) Zn | Zn^2+ || Ag^+ | Ag,A) 2Ag|Ag+||Zn|Zn2+ | B) Ag+|Ag||Zn2+|Zn | C) Ag|Ag+||Zn|Zn2+ | D) Zn|Zn2+||Ag+|Ag,"options differ at B, D, E, G, 10, 12, 14, 15",no,FL-2f019d8377,7
+2023-5613-Q24-a,numbers,2023 4 5613,,"only in the checker's reading: -; only in the vault: ['2023', '4', '5613']",no,FL-2f019d8377,11
+2023-5613-Q31A-iii-1,numbers,1,,only in the checker's reading: -; only in the vault: ['1'],no,FL-2f019d8377,15
+2023-5613-Q33B-iii,numbers,2023 5613 6,,"only in the checker's reading: -; only in the vault: ['2023', '5613', '6']",no,FL-2f019d8377,17
+2023-5613-Q35A-ii,numbers,-0.25 0.8 1 2 298 96500,-0.25 0.8 1 298 96500,only in the checker's reading: -; only in the vault: ['2'],no,FL-2f019d8377,19
+2023-5622-Q09,numbers,2 2023 3 5622 8,,"only in the checker's reading: -; only in the vault: ['2023', '5622', '8']",no,FL-3649d0723c,7
+2023-5622-Q09,options,A) (CH3)3C-CHO | B) (CH3)2CH-CHO | C) C6H5-CHO (drawn: benzene ring with CHO) | D) HCHO,"A) (CH3)3C-CHO | B) (CH3)2CH-CHO | C) C6H5-CHO (benzaldehyde, drawn) | D) HCHO",options differ at C,no,FL-3649d0723c,7
+2023-5622-Q25-b,numbers,2023 5622 9,,"only in the checker's reading: -; only in the vault: ['2023', '5622', '9']",no,FL-3649d0723c,13
+2023-5622-Q28-d,numbers,11 2023 3 5622,,"only in the checker's reading: -; only in the vault: ['11', '2023', '3', '5622']",no,FL-3649d0723c,15
+2023-5622-Q32B-c-i,numbers,1 12 2 2023 3 5622,,"only in the checker's reading: -; only in the vault: ['12', '2', '2023', '5622']",no,FL-3649d0723c,19
+2023-5622-Q32B-c-ii,numbers,13 2023 5622,,"only in the checker's reading: -; only in the vault: ['13', '2023', '5622']",no,FL-3649d0723c,19
+2023-5622-Q33-b,numbers,-0.25 0.8 1 2 298 96500,-0.25 0.8 1 298 96500,only in the checker's reading: -; only in the vault: ['2'],no,FL-3649d0723c,21
+2023-5622-Q35B-I-i,numbers,14 2023 5622,,"only in the checker's reading: -; only in the vault: ['14', '2023', '5622']",no,FL-3649d0723c,23
+2023-5622-Q35B-I-ii,numbers,15 2023 273 5622,273,"only in the checker's reading: -; only in the vault: ['15', '2023', '5622']",no,FL-3649d0723c,23
+2023C-56C2-Q07,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",no,FL-473b2f9949,7
+2023C-56C2-Q09,numbers,-1 2023 56,,"only in the checker's reading: -; only in the vault: ['-1', '2023', '56']",no,FL-473b2f9949,7
+2023C-56C2-Q09,options,"A) >C = C< + HX -> >C - C< with H and X on the two carbons (drawn, F-2023C-56C2-01) | B) R - X + NaI -[Dry acetone]-> R - I + NaX | C) R - OH + HCl -[ZnCl2]-> R - Cl + H2O | D) toluene + Br2 -[Fe, dark]-> o-bromotoluene + p-bromotoluene (drawn as rings, F-2023C-56C2-01)","A) >C=C< + HX -> >C(H)-C(X)< (H and X added across the double bond) | B) R-X + NaI -[Dry acetone]-> R-I + NaX | C) R-OH + HCl -[ZnCl2]-> R-Cl + H2O | D) toluene (C6H5CH3) + Br2 -[Fe, dark]-> o-bromotoluene + p-bromotoluene","options differ at A, D",no,FL-473b2f9949,7
+2023C-56C2-Q14,numbers,-2 2023 56,,"only in the checker's reading: -; only in the vault: ['-2', '2023', '56']",no,FL-473b2f9949,9
+2023C-56C2-Q14,options,"A) nitrobenzene (drawn, F-2023C-56C2-02) | B) phthalimide (drawn, F-2023C-56C2-02) | C) CH3 - C#N (triple bond) | D) CH3 - CH2 - C(=O) - NH2","A) nitrobenzene (C6H5NO2, drawn) | B) phthalimide (C6H4(CO)2N-H, drawn) | C) CH3-C≡N | D) CH3-CH2-C(=O)-NH2","options differ at A, B, C",no,FL-473b2f9949,9
+2023-5651-Q03,numbers,-0.14 0.77 2,-0.14 0.77,only in the checker's reading: -; only in the vault: ['2'],no,FL-60a6a48311,5
+2023-5651-Q03,options,A) Fe^2+ is oxidised and the voltage of the cell is -0.91 V | B) Sn is oxidised and the voltage of the cell is 0.91 V | C) Fe^2+ is oxidised and the voltage of the cell is 0.91 V | D) Sn is oxidised and the voltage of the cell is 0.63 V,A) Fe2+ is oxidised and the voltage of the cell is -0.91 V | B) Sn is oxidised and the voltage of the cell is 0.91 V | C) Fe2+ is oxidised and the voltage of the cell is 0.91 V | D) Sn is oxidised and the voltage of the cell is 0.63 V,"options differ at A, C",no,FL-60a6a48311,5
+2023-5651-Q13,options,A) A: Zero; B: Second | B) A: First; B: Zero | C) A: Second; B: Zero | D) A: Second; B: First,"A) A: Zero, B: Second | B) A: First, B: Zero | C) A: Second, B: Zero | D) A: Second, B: First","options differ at A, B, C, D",no,FL-60a6a48311,9
+2023-5651-Q24B-i,numbers,2 2023 5651,,"only in the checker's reading: -; only in the vault: ['2', '2023', '5651']",no,FL-60a6a48311,13
+2023-5651-Q26-a,numbers,0.0014 2 318 4,0.0014 318,"only in the checker's reading: -; only in the vault: ['2', '4']",no,FL-60a6a48311,15
+2023-5651-Q31A-c-ii,numbers,2023 3 5651,,"only in the checker's reading: -; only in the vault: ['2023', '3', '5651']",no,FL-60a6a48311,19
+2023-5651-Q33B-ii,numbers,0.0232 0.082 174 2 2.32 25,0.0232 0.082 174 2 25,only in the checker's reading: -; only in the vault: ['2.32'],no,FL-60a6a48311,21
+2023-5651-Q35-c,numbers,2023 4 5651,,"only in the checker's reading: -; only in the vault: ['2023', '4', '5651']",no,FL-60a6a48311,23
+2023-5631-Q04,numbers,1 2023 5631,,"only in the checker's reading: -; only in the vault: ['1', '2023', '5631']",no,FL-6d2a8eb36d,5
+2023-5631-Q04,options,A) H3C-C6H4-NH2 (drawn: benzene ring with H3C and NH2 para) | B) O2N-C6H4-NH2 (drawn: benzene ring with O2N and NH2 para) | C) C6H5-NH2 (drawn: benzene ring with NH2) | D) C6H5-CH2-NH2 (drawn: benzene ring with CH2 - NH2),A) H3C-C6H4-NH2 (para) | B) O2N-C6H4-NH2 (para) | C) C6H5-NH2 | D) C6H5-CH2-NH2,"options differ at A, B, C, D",no,FL-6d2a8eb36d,5
+2023-5631-Q20-a,numbers,0.005 10 2 4,0.005 10,"only in the checker's reading: -; only in the vault: ['2', '4']",no,FL-6d2a8eb36d,11
+2023-5631-Q20-b,numbers,0.005 10 2 4,0.005 10,"only in the checker's reading: -; only in the vault: ['2', '4']",no,FL-6d2a8eb36d,11
+2023-5631-Q27A-i,numbers,0 2 2023 5631,0,"only in the checker's reading: -; only in the vault: ['2', '2023', '5631']",no,FL-6d2a8eb36d,13
+2023-5631-Q27B-iii,numbers,1,,only in the checker's reading: -; only in the vault: ['1'],no,FL-6d2a8eb36d,13
+2023-5631-Q31B-iii-2,numbers,2 2023 3 5631,,"only in the checker's reading: -; only in the vault: ['2', '2023', '3', '5631']",no,FL-6d2a8eb36d,17
+2023-5631-Q32-i,numbers,2 6,2,only in the checker's reading: -; only in the vault: ['6'],no,FL-6d2a8eb36d,19
+2023-5631-Q33A-i-2,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],no,FL-6d2a8eb36d,19
+2023-5631-Q33B-ii-1,numbers,1 14 2 6,,"only in the checker's reading: -; only in the vault: ['1', '14', '2', '6']",no,FL-6d2a8eb36d,21
+2023-5631-Q34A-ii-2,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],no,FL-6d2a8eb36d,21
+2023C-56C1-Q02,numbers,-1 2023 56,,"only in the checker's reading: -; only in the vault: ['-1', '2023', '56']",no,FL-72e5ba7889,3
+2023C-56C1-Q02,options,"A) >C = C< + HX -> >C - C< with H and X on the two carbons (drawn, F-2023C-56C1-01) | B) R - X + NaI -[Dry acetone]-> R - I + NaX | C) R - OH + HCl -[ZnCl2]-> R - Cl + H2O | D) toluene + Br2 -[Fe, dark]-> o-bromotoluene + p-bromotoluene (drawn as rings, F-2023C-56C1-01)","A) >C=C< + HX -> >C(H)-C(X)< (H and X added across the double bond) | B) R-X + NaI -[Dry acetone]-> R-I + NaX | C) R-OH + HCl -[ZnCl2]-> R-Cl + H2O | D) toluene (C6H5CH3) + Br2 -[Fe, dark]-> o-bromotoluene + p-bromotoluene","options differ at A, D",no,FL-72e5ba7889,3
+2023C-56C1-Q07,numbers,-2 2023 56,,"only in the checker's reading: -; only in the vault: ['-2', '2023', '56']",no,FL-72e5ba7889,5
+2023C-56C1-Q11,numbers,-3 2023 56,,"only in the checker's reading: -; only in the vault: ['-3', '2023', '56']",no,FL-72e5ba7889,7
+2023C-56C1-Q11,options,"A) nitrobenzene (drawn, F-2023C-56C1-03) | B) phthalimide (drawn, F-2023C-56C1-03) | C) CH3 - C#N (triple bond) | D) CH3 - CH2 - C(=O) - NH2","A) nitrobenzene (C6H5NO2, drawn) | B) phthalimide (C6H4(CO)2N-H, drawn) | C) CH3-C≡N | D) CH3-CH2-C(=O)-NH2","options differ at A, B, C",no,FL-72e5ba7889,7
+2023C-56C1-Q20A-ii-2,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],no,FL-72e5ba7889,11
+2023-5643-Q04,numbers,12 2023 5643,,"only in the checker's reading: -; only in the vault: ['12', '2023', '5643']",no,FL-89b50f6aa4,5
+2023-5643-Q04,options,A) Haworth ring (drawn): CH2OH up on the ring carbon left of O; H up and OH down on the ring carbon right of O | B) Haworth ring (drawn): CH2OH up on the ring carbon left of O; OH up and H down on the ring carbon right of O | C) Haworth ring (drawn): two H on the ring carbon left of O; CH2OH up and OH down on the ring carbon right of O | D) Haworth ring (drawn): two H on the ring carbon left of O; OH up and CH2OH down on the ring carbon right of O,"A) pyranose ring (Haworth-type): C5 CH2OH up, H down; C4 H up, HO down; C3 OH up, H down; C2 H up, OH down; C1 H up, OH down | B) same ring but C1 OH up, H down; C4 H up, OH down | C) ring with C5 H up, H down (no CH2OH at C5); C4 H up, OH down; C3 H up, OH down; C2 OH up, H down; C1 CH2OH up, OH down | D) as C but C1 OH up, CH2OH down","options differ at A, B, C, D",no,FL-89b50f6aa4,5
+2023-5643-Q07,numbers,10 2023 5643,,"only in the checker's reading: -; only in the vault: ['10', '2023', '5643']",no,FL-89b50f6aa4,5
+2023-5643-Q07,options,A) C6H5-NH2 (drawn) | B) C6H5-NH3^+Cl^- (drawn) | C) C6H5-N = N-C6H5 (drawn) | D) C6H5-Cl (drawn),A) C6H5-NH2 (aniline) | B) C6H5-NH3+ Cl- (anilinium chloride) | C) C6H5-N=N-C6H5 (azobenzene) | D) C6H5-Cl (chlorobenzene),"options differ at A, B, C, D",no,FL-89b50f6aa4,5
+2023-5643-Q13,numbers,11 2023 5643,,"only in the checker's reading: -; only in the vault: ['11', '2023', '5643']",no,FL-89b50f6aa4,7

@@ -1,0 +1,94 @@
+instance_id,step_marks,key,numbers,note
+2023-5623-Q19-d1,0,,,no mark printed beside 'Nucleic acids are polymers of Nucleotides.' (Q19 cell p3 has an empty marks column; p4 starts with Q20)
+2023-5623-Q19-d2,0,,,no mark printed beside 'Because the H-bonds are formed between specific pairs of bases / pairing between A & T and between C & G.' (marks column empty)
+2023-5653-Q35-a,1,,,"(a) 'Three unpaired electrons.'; Q35 column prints five 1s, none level with (a): first 1 sits between the (b) equation and '(c)'; taken in order as (a). Page footer of this 56/5/3 file reads 56/5/1 (header p3 reads 56/5/3)"
+2023-5653-Q35-b,1,,,"(b) 'Cr2O7^2- + 3H2S + 8H+ -> 2Cr^3+ + 3S + 7H2O'; second 1 of the column, printed level with (c)(i); marks column positions do not align with lines"
+2023-5611-Q30-b,1,,,(b) 'Starch is a polymer of alpha-glucose while cellulose is a polymer of beta-glucose (or any other correct structural difference)' 1; (a) printed 1+1
+2023-5611-Q14,1,(c),,key printed (c) with 1 beside it
+2023-5611-Q33A-i-d1,1,,,(a)(i) Kohlrausch statement 'Limiting molar conductivity ... sum of the individual contributions of the anion and cation' 1; the expression line below has its own 1
+2023-5611-Q29A-i,1,,,"(a)(i)-(iii) share one cell '1 x 3'; (i) 'electron-withdrawing group / deactivating group / -R effect, electrophilic substitution takes place at the m-position'"
+2023-5611-Q31-i,1,,,(i) 'Change in the concentration of a reactant or product per unit time.' 1
+2023-5611-Q28-c,1,,,"(c) phenol + NaOH -[CH3I]-> anisole, printed on p7 with no mark beside it; Q28's only mark is '1 x 3' printed on p6 beside (b), covering (a)-(d); (d) ends '(or by any other correct method)'"
+2023-5611-Q11,1,(b),,key printed (b) with 1 beside it
+2023-5611-Q35A-i-1,1,,,"(a)(i)(1) CH3CHO -[dil. NaOH]-> CH3CH(OH)CH2CHO -[heat, -H2O]-> CH3-CH=CH-CHO 1"
+2023-5612-Q28-c,1,,,(c) CH3CH=CH2 + H2O <=[H+]=> CH3-CH(OH)-CH3; Q28 (a)-(d) share one cell '1 x 3' printed level with (c); '(or by any other correct method)'
+2023-5612-Q23A-i,1,,,(a)(i) 'No reaction possible at 273 K / CH3CHO at 573 K' 1
+2023-5612-Q29-a-ii,1,,,"(a)(i) 'Glucose and Galactose' and (ii) 'Glucose and Glucose' on one line, cell '1+1'"
+2023-5613-Q31A-iii-1,1,,,(iii)(1) 'rate is independent of the concentration of reactant(s) / rate remains constant / rate = k' and (2) 'mol L^-1 s^-1' share the cell '1+1' printed beside (2)
+2023-5613-Q34-a-i,1 | 1,,,"(a)(i) 'Copper,' then 1 beside 'Copper, due to high Delta_sub H and low Delta_Hyd H / The sum of enthalpies of sublimation' and 1 beside its continuation 'and ionisation of copper is not balanced by the hydration enthalpy.'"
+2023-5613-Q34-b-ii,1,,,(b)(ii) 'KMnO4 being an oxidising agent oxidises HCl to chlorine (Cl2).' 1
+2023-5621-Q03,1,(c),,key printed (c) with 1 beside it
+2023-5621-Q32-a,1,,,(a) 'Absence of free - CHO group.' 1
+2023-5621-Q34A-I-i,1,,,(a)(I)(i) 'Aniline gets protonated and is deactivated / Aniline on protonation forms anilinium ion which is meta-directing.' 1
+2023-5621-Q30-a,1 | 1,,,"1 beside the cis and trans [Co(en)2Cl2] structures (p6); 1 beside 'The trans isomer is not optically active because its mirror image is superimposable.' (p7); then '(If the student writes charge (+2 / +1) over the isomers, award full marks).'"
+2023-5621-Q27-a,1,,,(a) 'Cyclopentane / [pentagon drawn]'; (a)-(d) share one cell '1 x 3'
+2023-5621-Q26B-iii,1,,,(b)(i)-(iii) share one cell '1 x 3'; (iii) (CH3)3C-OH -[Cu / 573 K]-> CH2=C(CH3)-CH3
+2023-5621-Q08,1,(a),,key printed (a) with 1 beside it
+2023-5621-Q22A-i,1,,,(a)(i) 'Pentaamminenitrito-O-cobalt(III) ion' and (ii) share one cell '1 x 2'
+2023-5622-Q04,1,(b),,key printed (b) with 1 beside it
+2023-5622-Q24-a,1,,,(a) phenol -[NaOH]-> sodium phenoxide -[(i) CO2 (ii) H+]-> salicylic acid 1
+2023-5623-Q03,1,(d),,key printed (d) with 1 beside it
+2023-5623-Q15,1,(c),,key printed (c) with 1 beside it
+2023-5631-Q12,1,(b),,key printed (b) with 1 beside it
+2023-5631-Q34B-i-3,1,,,"(b)(i)(1)-(3) share one cell '1 x 3' (p8); (3) C6H5Br -[Mg, ether]-> C6H5MgBr -[O=C=O]-> C6H5COOMgBr -[H3O+]-> C6H5COOH; '(or any other suitable method of conversion)'"
+2023-5631-Q09,1,(a),,key printed (a) with 1 beside it
+2023-5631-Q31B-iii-2,1,,,OR (iii)(2) structure of 4-chloroacetophenone (p-Cl-C6H4-COCH3) drawn; 1
+2023-5631-Q11,1,(c),,key printed (c) with 1 beside it
+2023-5631-Q34A-ii-1,1,,,"(a)(ii)(1) >C=O -[NH2NH2, -H2O]-> >C=NNH2 -[KOH/ethylene glycol, heat]-> >CH2 + N2; 1"
+2023-5631-Q30-b,1,,,(b) 'HOOC - (CHOH)4 - COOH'; (a)-(d) share one cell '1 x 3'
+2023-5631-Q33B-ii-1,1,,,(b)(ii)(1) 'Cr2O7^2- + 14 H+ + 6 Fe^2+ -> 2 Cr^3+ + 6 Fe^3+ + 7 H2O' 1
+2023-5632-Q12,1,(d),,key printed (d) with 1 beside it
+2023-5632-Q06,1,(b),,key printed (b) with 1 beside it
+2023-5633-Q25-b,1,,,(b) 'Because of the resonance stabilisation of conjugate base.' 1
+2023-5633-Q20,0.5 | 0.5 | 0.5 | 0.5,,t = 199.3 min,½ beside 't1/2 = 0.693/k'; ½ between 'k = 0.693/60 min^-1' and 'k = 2.303/t log [R]o/[R]'; ½ beside '0.693/60 = 2.303/t log 100/10'; ½ beside 't = 199.3 min' (Python: 2.303 x 60/0.693 = 199.39 min)
+2023-5641-Q28-c,1,,,(c) 'Cl- being a weak field ligand does not cause pairing ... [NiCl4]2- is paramagnetic while CO being a strong field ligand causes pairing ... [Ni(CO)4] is diamagnetic'; (a)-(d) share one cell '1 x 3'
+2023-5641-Q21-c,0.5,,,(c) 'Mercury cell'; (a)-(d) share one cell '½ x 4'
+2023-5641-Q15,1,(a),,key printed (a) with 1 beside it
+2023-5641-Q19,1 | 0.5 | 0.5,,,"1 beside A = 2-chloro-2,3-dimethylbutane (skeletal structure, p3); ½ beside B = CH2=C(CH3)-CH(CH3)2 OR (CH3)2C=C(CH3)2 (p4); ½ beside C = (CH3)2C=C(CH3)2 OR CH2=C(CH3)-CH(CH3)2 (p4)"
+2023-5641-Q06,1,(a),,key printed (a) with 1 beside it
+2023-5641-Q33B-ii,0.5 | 0.5 | 1,,E(Zn2+|Zn) = -0.7895 V,"½ beside 'E = E° - 0.059/2 log 1/[Zn2+]'; ½ beside 'E = -0.76 V - 0.059/2 log 1/0.1'; 1 beside '= -0.7895 V' (Python: -0.76 - 0.0295 = -0.7895, agrees)"
+2023-5641-Q34B-i,1,,,(b)(i) 'Dichromate ion / Chromate ion / Permanganate ion (any two)'; (b)(i)-(v) share one cell '1 x 5' (p9)
+2023-5641-Q22,0.5 | 0.5 | 0.5 | 0.5,,Ea = 3.830e5 J mol^-1,½ beside 'log k = log A - Ea/2.303RT'; ½ beside '-Ea/2.303R = -2 x 10^4 K'; ½ beside 'Ea = 2.303 x 8.314 J K^-1 mol^-1 x 2 x 10^4 K'; ½ beside 'Ea = 3.830 x 10^5 J mol^-1' (Python: 3.8294e5 J mol^-1)
+2023-5642-Q15,1,(a),,key printed (a) with 1 beside it
+2023-5642-Q14,1,(d),,key printed (d) with 1 beside it
+2023-5643-Q11,1,(b),,key printed (b) with 1 beside it
+2023-5643-Q12,1,(b),,key printed (b) with 1 beside it
+2023-5651-Q20,0.5 | 0.5 | 0.5 | 0.5,,,½ 'k increases.'; ½ 'Reason: k is proportional to the rate of the reaction / temperature of the reaction.'; ½ 'Ea unchanged / No effect.'; ½ 'Reason: Ea only depends on the nature of reactants / ... difference between the energy of activated complex and reactants.'
+2023-5651-Q19B,0.5 | 1 | 0.5,,Ecell = 0.499 V,"OR (b): ½ beside 'Ecell = E°cell - 0.059/2 log [Fe2+(aq)]/[H+(aq)]^2' (p3); 1 beside '= 0.44 - 0.059/2 log (0.01)/(1)^2' (p3); ½ beside '= 0.44 - 0.059/2 log 10^-2 = 0.499 V' (p4) (Python: 0.499, agrees)"
+2023-5651-Q24B-ii,1,,,OR (b)(ii) CH3CH2Br -[KCN]-> CH3CH2CN -[H2/Ni or LiAlH4 or Na(Hg)/C2H5OH]-> CH3CH2CH2NH2; 1
+2023-5651-Q09,1,(d),,key printed (d) with 1 beside it
+2023-5651-Q33B-ii,0.5 | 0.5 | 0.5 | 0.5,,pi = 4.88e-3 atm,OR (b)(ii): ½ 'pi = i CRT'; ½ 'i = 3'; ½ 'pi = 3 x (2.32 x 10^-2)/(174 x 2) x 0.082 x 298'; ½ '= 4.88 x 10^-3 atm' (Python: 4.887e-3 atm)
+2023-5651-Q34A-ii,1,,,(a)(ii) 'Carboxylic acids have strong hydrogen bonding whereas aldehydes and ketones have weak dipole-dipole interactions.' 1
+2023-5651-Q08,1,(a),,key printed (a) with 1 beside it
+2023-5652-Q10,1,(d),,key printed (d) with 1 beside it
+2023-5652-Q35-c-i,1,,,(c)(i) 'It has d10 configuration / absence of unpaired electrons in d-orbitals resulting in weak metallic bonding.' 1
+2023-5653-Q32-a,1,,,'(a) Award full mark if the question is attempted (Error in question).' 1
+2023-5653-Q18,1,(c),,key printed (c) with 1 beside it
+2023-56B-Q14,1,(a) / (b) / (d),,key printed (a) / (b) / (d) with 1 beside it
+2023-56B-Q32-i,1,,,(i) 'Peptide linkage: ... -CONH- bond. Glycosidic linkage: ... joined through oxygen atom. (or any other correct difference)' 1 beside the last line
+2023-56B-Q10,1,(b),,key printed (b) with 1 beside it
+2023-56B-Q32B-iii-2,1,,,OR (iii)(2) 'Glucose + Galactose' 1
+2023-56B-Q35B-i,0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5,,Lambda_m° = 390.5 S cm^2 mol^-1; Lambda_m = 39.05 S cm^2 mol^-1; alpha = 0.1,OR (i): ½ beside 'Lambda_m° = v+ lambda°+ + v- lambda°-'; ½ beside '= 390.5 S cm2 mol-1' (from 349.6 + 40.9); ½ beside 'Lambda_m = kappa x 1000/c'; ½ beside 'Lambda_m = 39.05 S cm2 mol-1' (from 3.905 x 10^-5 x 1000/0.001); ½ beside 'alpha = Lambda_m/Lambda_m°'; ½ beside '= 39.05/390.5 = 0.1' (Python agrees on all three)
+2023-56B-Q29-a,1,,,(a) 'Due to electron withdrawing nature of - NO2 group.'; (a)-(d) share one cell '1 x 3'
+2023-56B-Q13,1,(d),,key printed (d) with 1 beside it
+2023-56B-Q31B-iii-1,1,,,"OR (iii)(1) 'On adding CHCl3 and alc. KOH in primary amine, foul smelling isocyanide is [p6] Formed / Chemical reaction.': 1 printed on p5 beside its first line; a second 1 printed on p6 level with 'Formed / Chemical reaction.' (the end of (1)), above (2), taken as (2)'s mark"
+2023C-56B-Q32A-iii,1 | 1,,,"(iii) DNA vs RNA table (double-strand helix / single strand helix; thymine / uracil; 2-deoxyribose / ribose) '(any two)', one cell '1+1'"
+2023C-56B-Q34A-i-3,1,,,"(a)(i)(3) 'Due to the comparable energies of 5f, 6d and 7s orbitals.' 1"
+2023C-56B-Q32-i,1,,,(i) 'Polymer of nucleotide.' 1
+2023C-56B-Q29-a,0.5 | 0.5,,,"(a) '[six-membered ring drawn]-CH2-Cl, it is primary alkyl halide.' cell '½ + ½' beside the one line; '(any three)' of (a)-(d)"
+2023C-56B-Q27,0.5 | 1 | 0.5 | 1,,Ea = 53606 J mol^-1 or 53.6 kJ mol^-1,½ beside 'log k2/k1 = Ea/2.303R (T2-T1)/(T1T2)'; 1 beside 'k2 = 2k1; log 2 = Ea/19.15 ((310-300)/(300 x 310))'; ½ between '0.3010 = 10 x Ea/(300 x 310 x 19.15)' and 'Ea = 0.3010 x 19.15 x 300 x 310/10'; 1 beside 'Ea = 53606 J mol-1 or 53.6 kJ mol-1' (Python: 53606.6 J mol^-1)
+2023C-56B-Q32B-iii-1,1,,,OR (iii)(1) 'The hydrogen bonds are formed between specific pairs of bases / Thymine forms H bonds with adenine while Guanine forms H bonds with cytosine of the other strand.' 1 (p7)
+2023C-56B-Q08,1,(a),,key printed (a) with 1 beside it
+2023C-56B-Q34B-i-d1,1,,,OR (b)(i) 'The steady decrease in the atomic/ionic radii of the lanthanoid series with the increase in atomic number.' 1; then consequences (1)-(4) '(Any two consequences)' ½ + ½ and 'Due to the poor shielding effect of 5f in comparison to 4f.' 1
+2023C-56C1-Q21A-i,1,,,"(a)(i) structure: cyclohexane ring with Cl at top and CH2CH3 at the para (1,4) carbon; 1"
+2023C-56C1-Q14,1,(d),,key printed (d) with 1 beside it
+2023C-56C1-Q24-a,1,,,(a) 't1/2 = [R]0/2k' 1
+2023C-56C1-Q33B-i,1,,,OR (b)(i) 'Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte.' 1 (p7)
+2023C-56C1-Q01,1,(a),,key printed (a) with 1 beside it
+2023C-56C1-Q21B-i,1,,,OR (b)(i) '2-chloropropane < 1-chloropropane < 1-chlorobutane' 1
+2023C-56C1-Q27-c,1,,,(c) 'Low spin complex' 1
+2023C-56C1-Q19,0.5 | 1 | 0.5,,Ea = 5.28e4 J mol^-1 or 52.8 kJ mol^-1,"½ beside 'log k2/k1 = Ea/2.303R ((T2-T1)/(T1T2))' (p3); 1 beside 'k2 = 4k1; log 4 = Ea/(2.303 x 8.314) ((313-293)/(293 x 313))' (p3); ½ printed at the foot of the p4 continuation, below 'Ea = 5.28 x 10^4 J mol-1 or 52.8 kJ mol-1' (after 0.6021 = 20 x Ea/(2.303 x 8.314 x 293 x 313)) (Python: 5.282e4 J mol^-1)"
+2023C-56C2-Q22-d2,1,,,'Six /6' 1 (second line; first line 'Pentaamminechloridocobalt(III)chloride' 1)
+2023C-56C2-Q29-d,1,,,"(d) 'Due to the presence of intermolecular hydrogen bonding in primary amines which is absent in tertiary amines.'; (a)-(d) share one cell '1 x 3', '(any three)'"
+2023C-56C3-Q25-b,1,,,(b) 'RCN + SnCl2 + HCl -> RCH=NH -[H3O+]-> RCHO' 1
+2023C-56C3-Q25-a,1,,,(a) 'Because -I effect of Fluorine decreases with distance from -COOH in CH2FCH2CH2COOH.' 1

@@ -1,0 +1,205 @@
+instance_id,paper_id,file_id,source_page,check,detail
+2023-5611-Q03,2023-5611,FL-da73bc16bb,5,options,16 options
+2023-5611-Q12,2023-5611,FL-da73bc16bb,7,text-layer,numbers not found in the page text: 2023 5611
+2023-5611-Q20B,2023-5611,FL-da73bc16bb,9,text-layer,numbers not found in the page text: 5550
+2023-5611-Q33A-ii,2023-5611,FL-da73bc16bb,17,text-layer,numbers not found in the page text: -0.25
+2023-5611-Q33B-ii,2023-5611,FL-da73bc16bb,17,text-layer,numbers not found in the page text: 0.01 0.1 2.71
+2023-5611-Q35B-iii,2023-5611,FL-da73bc16bb,19,text-layer,numbers not found in the page text: 2023 5611
+2023-5621-Q03,2023-5621,FL-2c9c22c61c,5,text-layer,numbers not found in the page text: 2023 5621
+2023-5621-Q11,2023-5621,FL-2c9c22c61c,9,text-layer,numbers not found in the page text: 2023 5621
+2023-5621-Q24-b,2023-5621,FL-2c9c22c61c,13,text-layer,numbers not found in the page text: 2023 5621
+2023-5621-Q27-d,2023-5621,FL-2c9c22c61c,15,text-layer,numbers not found in the page text: 2023 5621
+2023-5621-Q31B-c-i,2023-5621,FL-2c9c22c61c,19,text-layer,numbers not found in the page text: 2023 5621 6
+2023-5621-Q31B-c-ii,2023-5621,FL-2c9c22c61c,19,text-layer,numbers not found in the page text: 2023 5621
+2023-5621-Q34B-I-i,2023-5621,FL-2c9c22c61c,23,text-layer,numbers not found in the page text: 2023 5621
+2023-5621-Q34B-I-ii,2023-5621,FL-2c9c22c61c,23,text-layer,numbers not found in the page text: 2023 5621 9
+2023-5621-Q35-a,2023-5621,FL-2c9c22c61c,23,text-layer,numbers not found in the page text: 0.002 8e-05
+2023-5621-Q35-b,2023-5621,FL-2c9c22c61c,23,text-layer,numbers not found in the page text: -0.25
+2023-5631-Q04,2023-5631,FL-6d2a8eb36d,5,text-layer,numbers not found in the page text: 2023 5631
+2023-5631-Q20-a,2023-5631,FL-6d2a8eb36d,11,text-layer,numbers not found in the page text: 0.005
+2023-5631-Q20-b,2023-5631,FL-6d2a8eb36d,11,text-layer,numbers not found in the page text: 0.005
+2023-5631-Q21B,2023-5631,FL-6d2a8eb36d,11,text-layer,numbers not found in the page text: -0.14 -0.44 -2.36
+2023-5631-Q27A-i,2023-5631,FL-6d2a8eb36d,13,text-layer,numbers not found in the page text: 2023 5631
+2023-5631-Q31B-iii-2,2023-5631,FL-6d2a8eb36d,17,text-layer,numbers not found in the page text: 2023 5631
+2023-5631-Q35-a,2023-5631,FL-6d2a8eb36d,23,text-layer,numbers not found in the page text: -0.76
+2023-5641-Q01,2023-5641,FL-b3ffd1d51e,3,text-layer,numbers not found in the page text: 0.125 0.25
+2023-5641-Q03,2023-5641,FL-b3ffd1d51e,5,text-layer,numbers not found in the page text: 2023 5641
+2023-5641-Q22,2023-5641,FL-b3ffd1d51e,11,text-layer,numbers not found in the page text: 20000 23.6
+2023-5641-Q24A-i,2023-5641,FL-b3ffd1d51e,13,text-layer,numbers not found in the page text: 2023 5641
+2023-5641-Q24A-ii,2023-5641,FL-b3ffd1d51e,13,text-layer,numbers not found in the page text: 2023 5641
+2023-5641-Q26A-ii,2023-5641,FL-b3ffd1d51e,13,text-layer,numbers not found in the page text: 2023 5641
+2023-5641-Q30,2023-5641,FL-b3ffd1d51e,15,text-layer,numbers not found in the page text: 0.4 0.6
+2023-5641-Q32B-iii-1,2023-5641,FL-b3ffd1d51e,19,text-layer,numbers not found in the page text: 2023 5641
+2023-5641-Q32B-iii-2,2023-5641,FL-b3ffd1d51e,19,text-layer,numbers not found in the page text: 2023 5641
+2023-5641-Q33A-i,2023-5641,FL-b3ffd1d51e,21,text-layer,numbers not found in the page text: -0.25 -1.66 0.001
+2023-5641-Q33B-i,2023-5641,FL-b3ffd1d51e,21,text-layer,numbers not found in the page text: 0.0129
+2023-5641-Q33B-ii,2023-5641,FL-b3ffd1d51e,21,text-layer,numbers not found in the page text: -0.76
+2023-5641-Q35-b,2023-5641,FL-b3ffd1d51e,23,text-layer,numbers not found in the page text: 2023 5641 9
+2023-5651-Q03,2023-5651,FL-60a6a48311,5,text-layer,numbers not found in the page text: -0.14
+2023-5651-Q13,2023-5651,FL-60a6a48311,9,text-layer,numbers not found in the page text: 0
+2023-5651-Q24B-i,2023-5651,FL-60a6a48311,13,text-layer,numbers not found in the page text: 2023 5651
+2023-5651-Q26-a,2023-5651,FL-60a6a48311,15,text-layer,numbers not found in the page text: 0.0014
+2023-5651-Q31-b,2023-5651,FL-60a6a48311,19,text-layer,numbers not found in the page text: 24 79
+2023-5651-Q31A-c-ii,2023-5651,FL-60a6a48311,19,text-layer,numbers not found in the page text: 2023 5651
+2023-5651-Q33B-ii,2023-5651,FL-60a6a48311,21,text-layer,numbers not found in the page text: 0.0232
+2023-5651-Q35-c,2023-5651,FL-60a6a48311,23,text-layer,numbers not found in the page text: 2023 5651
+2023C-56C1-Q02,2023C-56C1,FL-72e5ba7889,3,text-layer,numbers not found in the page text: -1 2023
+2023C-56C1-Q07,2023C-56C1,FL-72e5ba7889,5,text-layer,numbers not found in the page text: -2 2023
+2023C-56C1-Q11,2023C-56C1,FL-72e5ba7889,7,text-layer,numbers not found in the page text: -3 2023
+2023C-56C1-Q33A-iii,2023C-56C1,FL-72e5ba7889,21,text-layer,numbers not found in the page text: -2.37 0.001
+2023C-56C1-Q33B-iii,2023C-56C1,FL-72e5ba7889,21,text-layer,numbers not found in the page text: -0.76
+2023-5612-Q03,2023-5612,FL-dc975a3e78,3,text-layer,numbers not found in the page text: -0.44 -1.16 1.24 1.6 2.04
+2023-5612-Q04,2023-5612,FL-dc975a3e78,5,text-layer,numbers not found in the page text: 0.000275 0.00125 0.00231 0.0025
+2023-5612-Q05,2023-5612,FL-dc975a3e78,5,shuffle,"differs from 2023-5611-Q12 in givens, stem"
+2023-5612-Q05,2023-5612,FL-dc975a3e78,5,text-layer,numbers not found in the page text: 2023 5612
+2023-5612-Q22B,2023-5612,FL-dc975a3e78,9,text-layer,numbers not found in the page text: 5550
+2023-5612-Q27-b,2023-5612,FL-dc975a3e78,13,text-layer,numbers not found in the page text: 2023 5612
+2023-5612-Q34B-iii,2023-5612,FL-dc975a3e78,19,shuffle,"differs from 2023-5611-Q35B-iii in givens, stem"
+2023-5612-Q34B-iii,2023-5612,FL-dc975a3e78,19,text-layer,numbers not found in the page text: 2023 5612 7
+2023-5612-Q35A-ii,2023-5612,FL-dc975a3e78,19,text-layer,numbers not found in the page text: -0.25
+2023-5612-Q35B-ii,2023-5612,FL-dc975a3e78,19,text-layer,numbers not found in the page text: 0.01 0.1 2.71
+2023-5613-Q06,2023-5613,FL-2f019d8377,5,shuffle,"differs from 2023-5611-Q12 in givens, stem"
+2023-5613-Q06,2023-5613,FL-2f019d8377,5,text-layer,numbers not found in the page text: 2023 5613
+2023-5613-Q09,2023-5613,FL-2f019d8377,5,text-layer,numbers not found in the page text: 2023 5613
+2023-5613-Q11,2023-5613,FL-2f019d8377,7,options,16 options
+2023-5613-Q20A,2023-5613,FL-2f019d8377,9,text-layer,numbers not found in the page text: -0.76 0.4
+2023-5613-Q20B,2023-5613,FL-2f019d8377,9,text-layer,numbers not found in the page text: 5550
+2023-5613-Q24-a,2023-5613,FL-2f019d8377,11,text-layer,numbers not found in the page text: 2023 5613
+2023-5613-Q33B-iii,2023-5613,FL-2f019d8377,17,shuffle,"differs from 2023-5611-Q35B-iii in givens, stem"
+2023-5613-Q33B-iii,2023-5613,FL-2f019d8377,17,text-layer,numbers not found in the page text: 2023 5613 6
+2023-5613-Q35A-ii,2023-5613,FL-2f019d8377,19,text-layer,numbers not found in the page text: -0.25
+2023-5613-Q35B-ii,2023-5613,FL-2f019d8377,19,text-layer,numbers not found in the page text: 0.01 0.1 2.71
+2023-5622-Q09,2023-5622,FL-3649d0723c,7,text-layer,numbers not found in the page text: 2023 5622
+2023-5622-Q25-b,2023-5622,FL-3649d0723c,13,shuffle,"differs from 2023-5621-Q24-b in givens, stem"
+2023-5622-Q25-b,2023-5622,FL-3649d0723c,13,text-layer,numbers not found in the page text: 2023 5622 9
+2023-5622-Q28-d,2023-5622,FL-3649d0723c,15,shuffle,"differs from 2023-5621-Q27-d in givens, stem"
+2023-5622-Q28-d,2023-5622,FL-3649d0723c,15,text-layer,numbers not found in the page text: 11 2023 5622
+2023-5622-Q32B-c-i,2023-5622,FL-3649d0723c,19,shuffle,"differs from 2023-5621-Q31B-c-i in givens, stem"
+2023-5622-Q32B-c-i,2023-5622,FL-3649d0723c,19,text-layer,numbers not found in the page text: 12 2023 5622
+2023-5622-Q32B-c-ii,2023-5622,FL-3649d0723c,19,shuffle,"differs from 2023-5621-Q31B-c-ii in givens, stem"
+2023-5622-Q32B-c-ii,2023-5622,FL-3649d0723c,19,text-layer,numbers not found in the page text: 13 2023 5622
+2023-5622-Q33-a,2023-5622,FL-3649d0723c,21,text-layer,numbers not found in the page text: 0.002 8e-05
+2023-5622-Q33-b,2023-5622,FL-3649d0723c,21,text-layer,numbers not found in the page text: -0.25
+2023-5622-Q35B-I-i,2023-5622,FL-3649d0723c,23,shuffle,"differs from 2023-5621-Q34B-I-i in givens, stem"
+2023-5622-Q35B-I-i,2023-5622,FL-3649d0723c,23,text-layer,numbers not found in the page text: 14 2023 5622
+2023-5622-Q35B-I-ii,2023-5622,FL-3649d0723c,23,shuffle,"differs from 2023-5621-Q34B-I-ii in givens, stem"
+2023-5622-Q35B-I-ii,2023-5622,FL-3649d0723c,23,text-layer,numbers not found in the page text: 15 2023 5622
+2023-5623-Q03,2023-5623,FL-96814afca4,5,text-layer,numbers not found in the page text: 2023 5623
+2023-5623-Q20-b,2023-5623,FL-96814afca4,11,text-layer,numbers not found in the page text: 2023 5623 8
+2023-5623-Q26-d,2023-5623,FL-96814afca4,13,shuffle,"differs from 2023-5621-Q27-d in givens, stem"
+2023-5623-Q26-d,2023-5623,FL-96814afca4,13,text-layer,numbers not found in the page text: 2023 5623
+2023-5623-Q31B-c-i,2023-5623,FL-96814afca4,17,shuffle,"differs from 2023-5621-Q31B-c-i in givens, stem"
+2023-5623-Q31B-c-i,2023-5623,FL-96814afca4,17,text-layer,numbers not found in the page text: 2023 5623
+2023-5623-Q31B-c-ii,2023-5623,FL-96814afca4,17,shuffle,"differs from 2023-5621-Q31B-c-ii in givens, stem"
+2023-5623-Q31B-c-ii,2023-5623,FL-96814afca4,17,text-layer,numbers not found in the page text: 2023 4 5623
+2023-5623-Q33B-I-i,2023-5623,FL-96814afca4,21,shuffle,"differs from 2023-5621-Q34B-I-i in givens, stem"
+2023-5623-Q33B-I-i,2023-5623,FL-96814afca4,21,text-layer,numbers not found in the page text: 2023 5623
+2023-5623-Q33B-I-ii,2023-5623,FL-96814afca4,21,shuffle,"differs from 2023-5621-Q34B-I-ii in givens, stem"
+2023-5623-Q33B-I-ii,2023-5623,FL-96814afca4,21,text-layer,numbers not found in the page text: 2023 5623 6
+2023-5623-Q34-a,2023-5623,FL-96814afca4,21,text-layer,numbers not found in the page text: 0.002 8e-05
+2023-5623-Q34-b,2023-5623,FL-96814afca4,21,text-layer,numbers not found in the page text: -0.25
+2023-5632-Q19-a,2023-5632,FL-23902fc794,11,text-layer,numbers not found in the page text: 2023 5632
+2023-5632-Q19-b,2023-5632,FL-23902fc794,11,text-layer,numbers not found in the page text: 2023 5632
+2023-5632-Q22B,2023-5632,FL-23902fc794,11,text-layer,numbers not found in the page text: -0.14 -0.44 -2.36
+2023-5632-Q24,2023-5632,FL-23902fc794,13,text-layer,numbers not found in the page text: 0.006 0.012 0.048 0.05 0.1 0.2 0.4 0.8
+2023-5632-Q26-b,2023-5632,FL-23902fc794,13,text-layer,numbers not found in the page text: 2023 5632
+2023-5632-Q30A-i,2023-5632,FL-23902fc794,15,shuffle,"differs from 2023-5631-Q27A-i in givens, stem"
+2023-5632-Q30A-i,2023-5632,FL-23902fc794,15,text-layer,numbers not found in the page text: 2023 5632
+2023-5632-Q32B-iii-2,2023-5632,FL-23902fc794,19,shuffle,"differs from 2023-5631-Q31B-iii-2 in givens, stem"
+2023-5632-Q32B-iii-2,2023-5632,FL-23902fc794,19,text-layer,numbers not found in the page text: 2023 5632
+2023-5632-Q33-a,2023-5632,FL-23902fc794,19,text-layer,numbers not found in the page text: -0.76
+2023-5633-Q19-a,2023-5633,FL-db87bc835a,11,text-layer,numbers not found in the page text: 2023 5633
+2023-5633-Q24B,2023-5633,FL-db87bc835a,13,text-layer,numbers not found in the page text: -0.14 -0.44 -2.36
+2023-5633-Q28A-i,2023-5633,FL-db87bc835a,13,shuffle,"differs from 2023-5631-Q27A-i in givens, stem"
+2023-5633-Q28A-i,2023-5633,FL-db87bc835a,13,text-layer,numbers not found in the page text: 2023 5633
+2023-5633-Q31B-iii-2,2023-5633,FL-db87bc835a,17,shuffle,"differs from 2023-5631-Q31B-iii-2 in givens, stem"
+2023-5633-Q31B-iii-2,2023-5633,FL-db87bc835a,17,text-layer,numbers not found in the page text: 2023 5633
+2023-5633-Q34-a,2023-5633,FL-db87bc835a,21,text-layer,numbers not found in the page text: -0.76
+2023-5642-Q01,2023-5642,FL-d4379c5820,3,text-layer,numbers not found in the page text: 0.25
+2023-5642-Q06,2023-5642,FL-d4379c5820,5,shuffle,"differs from 2023-5641-Q03 in givens, stem"
+2023-5642-Q06,2023-5642,FL-d4379c5820,5,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q07,2023-5642,FL-d4379c5820,5,text-layer,numbers not found in the page text: 2023 3 5642
+2023-5642-Q13,2023-5642,FL-d4379c5820,7,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q21,2023-5642,FL-d4379c5820,11,text-layer,numbers not found in the page text: 20000 23.6
+2023-5642-Q24,2023-5642,FL-d4379c5820,13,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q25A-i,2023-5642,FL-d4379c5820,13,shuffle,"differs from 2023-5641-Q24A-i in givens, stem"
+2023-5642-Q25A-i,2023-5642,FL-d4379c5820,13,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q25A-ii,2023-5642,FL-d4379c5820,13,shuffle,"differs from 2023-5641-Q24A-ii in givens, stem"
+2023-5642-Q25A-ii,2023-5642,FL-d4379c5820,13,text-layer,numbers not found in the page text: 15 2023 5642
+2023-5642-Q26,2023-5642,FL-d4379c5820,13,text-layer,numbers not found in the page text: 0.4 0.6
+2023-5642-Q30A-ii,2023-5642,FL-d4379c5820,15,shuffle,"differs from 2023-5641-Q26A-ii in givens, stem"
+2023-5642-Q30A-ii,2023-5642,FL-d4379c5820,15,text-layer,numbers not found in the page text: 17 2023 5642
+2023-5642-Q31B-iii-1,2023-5642,FL-d4379c5820,19,shuffle,"differs from 2023-5641-Q32B-iii-1 in givens, stem"
+2023-5642-Q31B-iii-1,2023-5642,FL-d4379c5820,19,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q31B-iii-2,2023-5642,FL-d4379c5820,19,shuffle,"differs from 2023-5641-Q32B-iii-2 in givens, stem"
+2023-5642-Q31B-iii-2,2023-5642,FL-d4379c5820,19,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q33-b,2023-5642,FL-d4379c5820,21,shuffle,"differs from 2023-5641-Q35-b in givens, stem"
+2023-5642-Q33-b,2023-5642,FL-d4379c5820,21,text-layer,numbers not found in the page text: 2023 5642
+2023-5642-Q34A-i,2023-5642,FL-d4379c5820,21,text-layer,numbers not found in the page text: -0.25 -1.66 0.001
+2023-5642-Q34B-i,2023-5642,FL-d4379c5820,21,text-layer,numbers not found in the page text: 0.0129
+2023-5642-Q34B-ii,2023-5642,FL-d4379c5820,21,text-layer,numbers not found in the page text: -0.76
+2023-5643-Q04,2023-5643,FL-89b50f6aa4,5,shuffle,"differs from 2023-5641-Q03 in givens, stem"
+2023-5643-Q04,2023-5643,FL-89b50f6aa4,5,text-layer,numbers not found in the page text: 2023 5643
+2023-5643-Q07,2023-5643,FL-89b50f6aa4,5,text-layer,numbers not found in the page text: 2023 5643
+2023-5643-Q13,2023-5643,FL-89b50f6aa4,7,text-layer,numbers not found in the page text: 2023 5643
+2023-5643-Q22A-i,2023-5643,FL-89b50f6aa4,11,shuffle,"differs from 2023-5641-Q24A-i in givens, stem"
+2023-5643-Q22A-i,2023-5643,FL-89b50f6aa4,11,text-layer,numbers not found in the page text: 13 2023 5643
+2023-5643-Q22A-ii,2023-5643,FL-89b50f6aa4,11,shuffle,"differs from 2023-5641-Q24A-ii in givens, stem"
+2023-5643-Q22A-ii,2023-5643,FL-89b50f6aa4,11,text-layer,numbers not found in the page text: 14 2023 5643
+2023-5643-Q23,2023-5643,FL-89b50f6aa4,13,text-layer,numbers not found in the page text: 20000 23.6
+2023-5643-Q27,2023-5643,FL-89b50f6aa4,13,text-layer,numbers not found in the page text: 0.4 0.6
+2023-5643-Q29A-ii,2023-5643,FL-89b50f6aa4,15,shuffle,"differs from 2023-5641-Q26A-ii in givens, stem"
+2023-5643-Q29A-ii,2023-5643,FL-89b50f6aa4,15,text-layer,numbers not found in the page text: 2023 5643
+2023-5643-Q32B-iii-1,2023-5643,FL-89b50f6aa4,19,shuffle,"differs from 2023-5641-Q32B-iii-1 in givens, stem"
+2023-5643-Q32B-iii-1,2023-5643,FL-89b50f6aa4,19,text-layer,numbers not found in the page text: 17 2023 5643
+2023-5643-Q32B-iii-2,2023-5643,FL-89b50f6aa4,19,shuffle,"differs from 2023-5641-Q32B-iii-2 in givens, stem"
+2023-5643-Q32B-iii-2,2023-5643,FL-89b50f6aa4,19,text-layer,numbers not found in the page text: 2023 5643
+2023-5643-Q34-b,2023-5643,FL-89b50f6aa4,21,shuffle,"differs from 2023-5641-Q35-b in givens, stem"
+2023-5643-Q34-b,2023-5643,FL-89b50f6aa4,21,text-layer,numbers not found in the page text: 19 2023 5643
+2023-5643-Q35A-i,2023-5643,FL-89b50f6aa4,23,text-layer,numbers not found in the page text: -0.25 -1.66 0.001
+2023-5643-Q35B-i,2023-5643,FL-89b50f6aa4,23,text-layer,numbers not found in the page text: 0.0129
+2023-5643-Q35B-ii,2023-5643,FL-89b50f6aa4,23,text-layer,numbers not found in the page text: -0.76
+2023-5652-Q03,2023-5652,FL-8a2f9c360e,3,text-layer,numbers not found in the page text: -0.74 -2.28
+2023-5652-Q04,2023-5652,FL-8a2f9c360e,5,text-layer,numbers not found in the page text: 0
+2023-5652-Q08,2023-5652,FL-8a2f9c360e,7,text-layer,numbers not found in the page text: -0.14
+2023-5652-Q21B-i,2023-5652,FL-8a2f9c360e,13,shuffle,"differs from 2023-5651-Q24B-i in givens, stem"
+2023-5652-Q21B-i,2023-5652,FL-8a2f9c360e,13,text-layer,numbers not found in the page text: 2023 5652
+2023-5652-Q29-a,2023-5652,FL-8a2f9c360e,15,text-layer,numbers not found in the page text: 0.0014
+2023-5652-Q32-b,2023-5652,FL-8a2f9c360e,21,text-layer,numbers not found in the page text: 24 79
+2023-5652-Q32A-c-ii,2023-5652,FL-8a2f9c360e,21,shuffle,"differs from 2023-5651-Q31A-c-ii in givens, stem"
+2023-5652-Q32A-c-ii,2023-5652,FL-8a2f9c360e,21,text-layer,numbers not found in the page text: 2023 5652
+2023-5652-Q34B-ii,2023-5652,FL-8a2f9c360e,23,text-layer,numbers not found in the page text: 0.0232
+2023-5653-Q02,2023-5653,FL-0b276c417a,5,text-layer,numbers not found in the page text: 0
+2023-5653-Q03,2023-5653,FL-0b276c417a,5,text-layer,numbers not found in the page text: -0.14 -0.91
+2023-5653-Q24B-i,2023-5653,FL-0b276c417a,13,shuffle,"differs from 2023-5651-Q24B-i in givens, stem"
+2023-5653-Q24B-i,2023-5653,FL-0b276c417a,13,text-layer,numbers not found in the page text: 2023 5653
+2023-5653-Q30-a,2023-5653,FL-0b276c417a,15,text-layer,numbers not found in the page text: 0.0014
+2023-5653-Q31-b,2023-5653,FL-0b276c417a,19,text-layer,numbers not found in the page text: 24 79
+2023-5653-Q31A-c-ii,2023-5653,FL-0b276c417a,19,shuffle,"differs from 2023-5651-Q31A-c-ii in givens, stem"
+2023-5653-Q31A-c-ii,2023-5653,FL-0b276c417a,19,text-layer,numbers not found in the page text: 2023 5653
+2023-5653-Q34B-ii,2023-5653,FL-0b276c417a,23,text-layer,numbers not found in the page text: 0.0232
+2023-5653-Q35-c-iii,2023-5653,FL-0b276c417a,23,text-layer,numbers not found in the page text: 6
+2023C-56C2-Q09,2023C-56C2,FL-473b2f9949,7,shuffle,"differs from 2023C-56C1-Q02 in options, stem"
+2023C-56C2-Q09,2023C-56C2,FL-473b2f9949,7,text-layer,numbers not found in the page text: -1 2023
+2023C-56C2-Q14,2023C-56C2,FL-473b2f9949,9,shuffle,"differs from 2023C-56C1-Q11 in options, stem"
+2023C-56C2-Q14,2023C-56C2,FL-473b2f9949,9,text-layer,numbers not found in the page text: -2 2023
+2023C-56C2-Q35A-iii,2023C-56C2,FL-473b2f9949,23,text-layer,numbers not found in the page text: -2.37 0.001
+2023C-56C2-Q35B-iii,2023C-56C2,FL-473b2f9949,23,text-layer,numbers not found in the page text: -0.76
+2023C-56C3-Q09,2023C-56C3,FL-d425dce4a3,7,shuffle,"differs from 2023C-56C1-Q11 in options, stem"
+2023C-56C3-Q09,2023C-56C3,FL-d425dce4a3,7,text-layer,numbers not found in the page text: -1 2023
+2023C-56C3-Q14,2023C-56C3,FL-d425dce4a3,9,shuffle,"differs from 2023C-56C1-Q02 in options, stem"
+2023C-56C3-Q14,2023C-56C3,FL-d425dce4a3,9,text-layer,numbers not found in the page text: -2 2023
+2023C-56C3-Q34A-iii,2023C-56C3,FL-d425dce4a3,21,text-layer,numbers not found in the page text: -2.37 0.001
+2023C-56C3-Q34B-iii,2023C-56C3,FL-d425dce4a3,23,text-layer,numbers not found in the page text: -0.76
+2023-56B-Q04,2023-56B,FL-00d0074184,5,text-layer,numbers not found in the page text: -3
+2023-56B-Q27,2023-56B,FL-00d0074184,13,text-layer,numbers not found in the page text: 0.02 0.08 0.301 0.6021 8.314
+2023-56B-Q35A-ii,2023-56B,FL-00d0074184,23,text-layer,numbers not found in the page text: -0.14 -0.44 -2.37
+2023-56B-Q35B-i,2023-56B,FL-00d0074184,23,text-layer,numbers not found in the page text: 0.001 3.905e-05 349.6 40.9
+2023C-56B-Q27,2023C-56B,FL-a308cf4e3f,15,text-layer,numbers not found in the page text: 0.02 0.04
+2023C-56B-Q29-a,2023C-56B,FL-a308cf4e3f,15,text-layer,numbers not found in the page text: 2023
+2023C-56B-Q33-a,2023C-56B,FL-a308cf4e3f,19,text-layer,numbers not found in the page text: -0.25
+2023-5623-Q19-d1,2023-5623,FL-96814afca4,11,scheme,"lines add up to 0, printed 1"
+2023-5623-Q19-d2,2023-5623,FL-96814afca4,11,scheme,"lines add up to 0, printed 1"
+2023-5653-Q35-a,2023-5653,FL-0b276c417a,23,scheme,"lines add up to 0, printed 1"
+2023-5653-Q35-b,2023-5653,FL-0b276c417a,23,scheme,"lines add up to 1, printed 2"
+2023-5653-Q35-b,2023-5653,FL-0b276c417a,23,lint-scheme-sum,"lines add up to 1, printed 2"
