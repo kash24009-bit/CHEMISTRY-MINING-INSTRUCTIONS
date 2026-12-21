@@ -535,3 +535,7 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-21T10:22:15Z | checkpoint | B06 S6-CH02-r1017 verified: blind 8 of 8
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B06-20261221-1022-21236r.json
+
+## 2026-12-21T10:23:44Z | checkpoint | B06 S6-CH02-r1017 verified: blind 8 of 8 (proof files S6-CH02-r1017-B06; 2024 S6-CH02-r1017 files restored from main)
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B06-20261221-1023-21236r.json

@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-5611-Q20B,CH-02-031,H,"column of solution: cell constant l/A from diameter and length, then kappa = l/(RA)"
+2023-5641-Q21-a,CH-02-074,H,name the cell used for a stated purpose (Apollo space programme)
+2023-5641-Q33B-i,CH-02-007,H,"Kohlrausch sum of ionic conductivities, Lambda_m = kappa x 1000/C, alpha = Lambda_m/Lambda0_m"
+2023-5643-Q17,CH-02-104,H,A-R on Lambda0_m by extrapolation for strong and by Kohlrausch law for weak electrolytes
+2023-5651-Q32B-c-d2,CH-02-106,M,"difference in molar conductivity on dilution, weak against strong; this row is the difference half of the similar/different demand"
+2023-5653-Q06,CH-02-102,H,MCQ on the unit of molar conductivity
+2023C-56C1-Q23-b,CH-02-069,H,reason a mercury cell keeps constant voltage: no ion in solution whose concentration changes
+2023C-56C1-Q33A-ii,CH-02-100,H,write the relation DeltaG0 = -RT ln K
