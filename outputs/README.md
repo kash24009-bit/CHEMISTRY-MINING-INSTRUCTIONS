@@ -1,21 +1,23 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-12T07:47:41Z · batch B04.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-14T11:21:38Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B04-20261212-0747-12141r.json](vault/CHE-VAULT-B04-20261212-0747-12141r.json) · 12141 rows in all
+- Newest vault: [CHE-VAULT-B05-20261214-1121-17382r.json](vault/CHE-VAULT-B05-20261214-1121-17382r.json) · 17382 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 3388 question rows saved · years closed: none yet
+Status - batch 5 · 4906 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
+- 2024: 20 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 44 received file(s) waiting to be mined.
+- Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 64 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -23,6 +25,26 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2024-5611 | 56/1/1 | MAIN | 78 | 78 | 0 | 6 | 21 | 104 |
+| 2024-5612 | 56/1/2 | MAIN | 77 | 19 | 58 | 5 | 15 | 20 |
+| 2024-5613 | 56/1/3 | MAIN | 78 | 21 | 57 | 10 | 16 | 22 |
+| 2024-5621 | 56/2/1 | MAIN | 75 | 75 | 0 | 8 | 23 | 102 |
+| 2024-5622 | 56/2/2 | MAIN | 75 | 20 | 55 | 7 | 18 | 23 |
+| 2024-5623 | 56/2/3 | MAIN | 75 | 23 | 52 | 6 | 20 | 28 |
+| 2024-5631 | 56/3/1 | MAIN | 78 | 78 | 0 | 6 | 25 | 111 |
+| 2024-5632 | 56/3/2 | MAIN | 78 | 23 | 55 | 8 | 19 | 24 |
+| 2024-5633 | 56/3/3 | MAIN | 78 | 21 | 57 | 9 | 19 | 22 |
+| 2024-5641 | 56/4/1 | MAIN | 73 | 73 | 0 | 3 | 23 | 105 |
+| 2024-5642 | 56/4/2 | MAIN | 73 | 20 | 53 | 3 | 16 | 25 |
+| 2024-5643 | 56/4/3 | MAIN | 73 | 20 | 53 | 2 | 17 | 24 |
+| 2024-5651 | 56/5/1 | MAIN | 73 | 73 | 0 | 5 | 20 | 98 |
+| 2024-5652 | 56/5/2 | MAIN | 73 | 17 | 56 | 5 | 15 | 20 |
+| 2024-5653 | 56/5/3 | MAIN | 73 | 18 | 55 | 5 | 18 | 26 |
+| 2024-56B | 56/B | MAIN | 81 | 81 | 0 | 1 | 15 | 99 |
+| 2024C-56BS | 56/B/S | COMPT | 79 | 79 | 0 | 0 | 14 | 96 |
+| 2024C-56S1 | 56/S/1 | COMPT | 76 | 76 | 0 | 4 | 23 | 107 |
+| 2024C-56S2 | 56/S/2 | COMPT | 76 | 17 | 59 | 3 | 17 | 26 |
+| 2024C-56S3 | 56/S/3 | COMPT | 76 | 18 | 58 | 4 | 15 | 20 |
 | 2025-5611 | 56/1/1 | MAIN | 74 | 74 | 0 | 3 | 15 | 105 |
 | 2025-5612 | 56/1/2 | MAIN | 73 | 21 | 52 | 3 | 16 | 33 |
 | 2025-5613 | 56/1/3 | MAIN | 71 | 17 | 54 | 3 | 16 | 33 |
@@ -72,8 +94,10 @@ Optional (yours)
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
+- [CHE-YEAR-2024.xlsx](reports/CHE-YEAR-2024.xlsx)
 - [CHE-YEAR-2025.xlsx](reports/CHE-YEAR-2025.xlsx)
 - [CHE-YEAR-2026.xlsx](reports/CHE-YEAR-2026.xlsx)
+- [CHE-YEARCHECK-2024.md](reports/CHE-YEARCHECK-2024.md)
 - [CHE-YEARCHECK-2025.md](reports/CHE-YEARCHECK-2025.md)
 - [CHE-YEARCHECK-2026.md](reports/CHE-YEARCHECK-2026.md)
 - [CHE-YEARCHECK-2027.md](reports/CHE-YEARCHECK-2027.md)
@@ -84,3 +108,4 @@ Optional (yours)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
+- [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)

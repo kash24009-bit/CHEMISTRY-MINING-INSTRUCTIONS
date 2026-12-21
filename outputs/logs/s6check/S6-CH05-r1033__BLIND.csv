@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+2024-5631-Q33-a,CH-05-001,H,IUPAC name of a complex from its formula; one result line
+2024-5631-Q33-c,CH-05-008,H,order of Delta_o from ligand field strength; one order line
+2024-5631-Q33-g-i,CH-05-045,H,t2g/eg configuration of d5 for Delta_o > P; one result line
+2024-5641-Q29-a,CH-05-038,M,magnetic nature with reason (weak field F- no pairing); result + reason lines as 038 per complex; 037 has no reason line
+2024-5641-Q29A-c-ii,CH-05-039,M,explain inner orbital type from pairing by NH3; one reason line; 037 states type without reason
+2024-56B-Q18A-ii,CH-05-001,H,formula of a complex from its IUPAC name; one structure line
+2024-56B-Q25-a,CH-05-045,H,t2g/eg configuration of d5 for Delta_o > P; one result line
+2024C-56S1-Q02,CH-05-021,H,MCQ most stable complex = chelate (en) complex
+2024C-56S1-Q03,CH-05-040,M,MCQ shape of [Ni(CN)4]2- from dsp2 hybridisation; inverse direction of 040's wording

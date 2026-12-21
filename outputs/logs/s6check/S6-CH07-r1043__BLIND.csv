@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-5611-Q26-b-i,CH-07-017,H,but-1-ene by B2H6 then H2O2/OH- to butan-1-ol: hydroboration oxidation product
+2024-5621-Q24-c,CH-07-064,M,one-step Friedel Crafts acylation of anisole to the ortho product with equation; not a multi-step conversion (013)
+2024-5622-Q07,CH-07-048,H,compound acetylated to aspirin (MCQ)
+2024-5623-Q07,CH-07-072,H,alcohol C3H8O identified from its oxidation product C3H6O2 (MCQ)
+2024-5631-Q26-b,CH-07-008,H,reagent (bromine water) for bromination of phenol to 2 4 6-tribromophenol
+2024-5641-Q11,CH-07-073,H,match oxidation reduction bromination dehydration reactions with reagents (MCQ)
+2024-5651-Q23-c,CH-07-008,H,structure of product of phenol with bromine water (tri substitution); same skeleton as 008 product for stated conditions
+2024-5652-Q07,CH-07-071,H,alkene that gives tert-butyl alcohol on acid catalysed hydration (MCQ)

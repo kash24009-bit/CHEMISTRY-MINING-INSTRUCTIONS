@@ -1,0 +1,20 @@
+unit S6-CH02-r1017
+scratch: this unit's 145 CLASSIFY rows taken back out, part files restored
+B1 che_s6.py check: PASS
+  CHECK PASS S6-CH02-r1017: 145 CLASSIFY rows · codes used by this unit's origin rows: 46; used once: 28
+B1 che_gate.py check: PASS
+  CHECK PASS | S6-CH02-r1017 | CLASSIFY 145 | no check-paper at this stage | validate 16/16 checks pass
+B2 coverage: PASS
+  rows on the TODO list: 73
+  rows decided: 73
+  TODO rows without a decision: 0
+  decisions not on the TODO list: 0
+  duplicate decisions: 0
+  decisions PENDING or blank: 0
+  codes used (decisions and CLASSIFY): 46
+  codes not in REGISTRY: 0
+  codes not VERIFIED (DRAFT, ALIAS, SPLIT): 0
+  unit CLASSIFY rows: 145
+  unit CLASSIFY rows not in the vault's CLASSIFY: 0
+B3 seed 2026121220 · leader rows 73 · sample 8 (10% rounded up, at least 8)
+  2024-5611-Q29-a 2024-5633-Q11 2024-5641-Q30-b 2024-5651-Q07 2024-5652-Q10 2024-56B-Q33A-i-1 2024-56B-Q33A-ii 2024C-56S1-Q32A-i-d2

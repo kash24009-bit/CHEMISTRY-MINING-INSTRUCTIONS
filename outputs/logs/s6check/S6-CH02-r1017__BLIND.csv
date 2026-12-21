@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-5611-Q29-a,CH-02-068,H,one mark for a difference: primary not rechargeable vs secondary rechargeable; same line as the 068 skeleton
+2024-5633-Q11,CH-02-075,H,MCQ identifying a cell from its use (hearing aids); 075 covers matching cells with uses
+2024-5641-Q30-b,CH-02-017,M,written 1-mark result E_ext > E_cell turns a galvanic cell electrolytic; same fact as 017 asked from the condition side; 016 is MCQ so excluded
+2024-5651-Q07,CH-02-075,H,MCQ identifying the cell from its use (Apollo programme = H2-O2 fuel cell); 075 names this
+2024-5652-Q10,CH-02-075,M,MCQ identifying a cell from its use (inverter = lead storage); 094 (identify a secondary cell) is a near alternative but the stem asks by use
+2024-56B-Q33A-i-1,NONE,M,one result line: negatively charged electrode is the anode (Zn); no written code asks the sign of an electrode (018 asks current direction; 001 notation; 020 is MCQ)
+2024-56B-Q33A-ii,CH-02-096,H,definition (1) plus two fuels from hydrogen/methane/methanol (1/2 each); exact 096 skeleton
+2024C-56S1-Q32A-i-d2,CH-02-010,H,anode (1/2) cathode (1/2) overall (1) reactions of a lead storage battery in use; matches 010 skeleton

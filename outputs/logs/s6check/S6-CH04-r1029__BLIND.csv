@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+2024-5621-Q30A-c-ii,CH-04-075,H,one reason line: oxidation states differ by one unit in transition and by two in non-transition elements
+2024-5621-Q30B-c-i,CH-04-028,H,reason line: Cr2+ and Mn3+ reach stable half-filled t2g3 or d5 configurations; ion given in question so reason alone
+2024-5641-Q31-e,CH-04-006,H,reason line: d-d transition of unpaired d electrons gives colour
+2024-5651-Q31-a,CH-04-087,H,reason line: Ce(IV) has the more stable 4f0 configuration
+2024-5651-Q31-b,CH-04-026,H,reason line: half-filled d5 stability of Mn2+ makes E0 highly negative
+2024-5651-Q31-g,CH-04-048,L,reason line ties basic or acidic character of oxides to oxidation state via ionic vs covalent character; general transition metals not only Mn; covalent-character idea may be new
+2024-56B-Q32A-iii,CH-04-030,H,result Mn (0.5) and reason 3d and 4s electrons take part (0.5)
+2024-56B-Q32B-i-3,CH-04-007,H,reason line: variable oxidation states or complex formation or large surface area
+2024C-56S1-Q31-d,CH-04-008,M,reaction line: acidified permanganate reduced to Mn2+ in balanced ionic (half) equation; no given species to oxidise

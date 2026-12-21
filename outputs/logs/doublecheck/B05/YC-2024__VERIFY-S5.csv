@@ -1,0 +1,87 @@
+instance_id,step_marks,key,numbers,note
+2024-5611-Q28,0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5,,,"printed '½ x6' in one cell beside (A) on p5, one per product line (A) to (F); (A),(B) on p5, (C) to (F) continue on p6 top; '(Either structure or name of A to F)'"
+2024-5611-Q26-b-ii,1,,,1 beside '(ii)' structure: o-hydroxybenzoic acid (OH and COOH ortho on benzene) (p5)
+2024-5611-Q06,1,(A),,
+2024-5611-Q26-b-i,1,,,1 beside '(b)(i) CH3-CH2-CH2-CH2-OH' (p5)
+2024-5611-Q07,1,(C),,
+2024-5611-Q30B-c,1 | 1,,,"printed '1+1' in one cell beside the OR (c) answer (p6): [Fe(CN)6]3- CN- strong ligand, pairing, d2sp3 / [Fe(H2O)6]3+ H2O weak ligand, sp3d2; with alternative inner/outer orbital wording after '/'"
+2024-5611-Q31B-iii,1,,,"1 beside '(iii) Because sodium chloride undergoes dissociation (i=2) in water while glucose does not./ pi = i C R T; For NaCl, i=2 and for glucose i=1' (p7)"
+2024-5611-Q11,1,(A),,
+2024-5612-Q04,1,(A),,"printed 'A,  As carbon atom is missing in all the four structures so award 1 mark if attempted.' with 1 (p3): key A plus a special award for attempting"
+2024-5612-Q18-b,1,,,"1 beside (b): glucose (CHO,(CHOH)4,CH2OH) -[HCN]-> cyanohydrin CH(CN)(OH),(CHOH)4,CH2OH (p3)"
+2024-5613-Q14,1,(C),,
+2024-5613-Q13,1,(A),,
+2024-5621-Q24-d,1,,,"printed '1 x 3' in one cell beside (a) on p5, '(Any three)' of (a) to (d); (d) phenol -[Conc. HNO3]-> 2,4,6-trinitrophenol (picric acid) (p5)"
+2024-5621-Q19B-d2,1,,,1 beside 'Zinc / Zn' (p4); the d1 reason line above has its own 1
+2024-5621-Q10,1,(A),,
+2024-5621-Q23-a,1,,,"1 beside (a) Wolff-Kishner: >C=O -[NH2NH2, -H2O]-> >C=NNH2 -[KOH/ethylene glycol, heat]-> >CH2 + N2 (p4); '(Or any other correct reaction)' printed under (c)"
+2024-5621-Q09,1,(D),,
+2024-5621-Q32B-i,1,,,"1 beside OR (b)(i) structure: C6H5-CH=NNH-C6H3(NO2)2 (benzaldehyde 2,4-dinitrophenylhydrazone) (p7)"
+2024-5621-Q30B-c-i,1,,,1 printed at the foot of OR (c)(i) 'Because Cr2+ will be converted to Cr3+ which has more stable half filled t2g configuration while Mn3+ changes to Mn2+ ... half-filled d5' (p6); the next 1 is beside (ii)
+2024-5621-Q33A-ii-d2,1,,,1 beside '5F' (p8); the law statement (d1) above has its own 1
+2024-5622-Q09,1,(B),,
+2024-5622-Q18-a,0.5 | 0.5,,,"scheme prints this part as (i): '½ , ½' in one cell beside 'C6H5-CH2-Cl, because benzyl carbocation is resonance stabilized' (product ½, reason ½) (p3); mapped to part a by order, (ii) bromocyclohexene structure has its own 1"
+2024-5623-Q14,1,(A),,
+2024-5623-Q17-a,1,,,"1 printed between the (a) line and the (b) label, (b) has its own 1 lower down; (a) 'CH2 = CH - CH2 - Cl because CH2 = CH - CH(+) is resonance stabilized' (printed CH with superscript (+), sic for CH2+; 400 dpi crop sheets/s5623q17_1.png) (p3)"
+2024-5631-Q33-f,1,,,"printed '1x5' in one cell beside (a), '(Any Five)' (p8); (f) 'An ambidentate ligand is one which can ligate through either of the two different donor atoms while bidentate ligand is bound to metal through two donor atoms.'"
+2024-5631-Q29B-c,1 | 1,,,"printed '1,1' in one cell beside the OR (c) answer (p6): 'Cr2+ is stronger reducing agent than Fe2+' / 'Reason: d4 -> d3 occurs in case of Cr2+ to Cr3+ but d6 -> d5 in case of Fe2+ to Fe3+; in a medium (like water) d3 is more stable as compared to d5'"
+2024-5631-Q33-b,1,,,"printed '1x5' in one cell beside (a), '(Any Five)' of (a) to (g) (p8); (b) 'Because of same relative positions of the unidentate ligands attached to the central metal atom.'"
+2024-5631-Q31B-i,0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5,,E0cell = 1.24 V; DeltaG0 = -239320 J mol^-1; log Kc = 42.0,Q.No printed '3`' (sic for 31) at the OR (b) head (p7). ½ beside '= 0.80V - (-0.44V)' (E0cell = 1.24 V); ½ beside 'DeltaG0 = -nFE0cell'; ½ printed between '= -2 x 96500 x 1.24 J mol^-1' and '= -239320 J mol^-1' (nearer the result; 400 dpi crop sheets/s5631q31b_1.png); ½ beside 'log Kc = nE0cell/0.059'; ½ beside '= 2 x 1.24 V/0.059'; ½ beside '= 42.0'. Checked: 2x96500x1.24 = 239320; 2x1.24/0.059 = 42.03
+2024-5631-Q31B-ii,0.5 | 0.5,,,"printed '½ , ½' in one cell beside '(ii) More efficiency and Pollution free (Any other two correct advantages)' (p7); the ½ just above it belongs to '= 42.0' of (i)"
+2024-5631-Q10,1,(A),,
+2024-5631-Q17B-d2,1,,,"1 beside 'Minimum boiling azeotropes' (p3); d1 above (positive deviation, reason) has '½ , ½'"
+2024-5631-Q03,1,(A),,
+2024-5632-Q18-b,1,,,1 beside (b) '2 MnO4^- + 5 C2O4^2- + 16 H^+ -> 2 Mn^2+ + 10 CO2 + 8 H2O' (p3)
+2024-5632-Q13,1,(D),,
+2024-5633-Q20-b,1,,,1 beside (b) 'Cr2O7^2- + 14 H^+ + 6 Fe^2+ -> 2 Cr^3+ + 6 Fe^3+ + 7 H2O' (p4)
+2024-5633-Q21-b,1,,,1 beside '(b) Because of electron withdrawing nature of -NO2 group' (p4)
+2024-5641-Q11,1,(A),,
+2024-5641-Q16,1,(C),,
+2024-5641-Q31-c,1,,,"printed '1 x 5' in one cell beside (d), '(Any five)' of (a) to (g) (p7); (c) 'In chromium an electron is removed from 4s1 while in Zn it is from fully filled 4s2 orbital.'"
+2024-5641-Q10,1,(B),,
+2024-5641-Q33B-i-1,1,,,1 beside OR '(b)(i)(1) Benzene Sulphonyl Chloride (C6H5SO2Cl) (Name or formula)' (p8)
+2024-5641-Q30B-c-ii,1,,,1 beside OR '(ii) 2 F' (p7); (i) 5F above has its own 1
+2024-5641-Q03,1,(C),,
+2024-5642-Q22-b,1,,,1 beside '(b) t2g^4 eg^0' (p4)
+2024-5642-Q27-c,1,,,1 beside '(c) C2H5Cl + KOH(aq) -> C2H5OH + KCl / Ethanol is formed.' (p6)
+2024-5643-Q26-a,1,,,1 beside '(a) It is an oxide linkage between two monosaccharides formed by the loss of water molecule.' (p6)
+2024-5643-Q22-a,0.5 | 0.5,,,"printed '½ , ½' in one cell beside (a): cis isomer and trans isomer of the square planar Pt complex with 2 Cl and 2 NH3, each drawn with charge 2+ (p4)"
+2024-5651-Q30-a,1,,,1 beside 'a) Pyridoxine' (p6)
+2024-5651-Q30-b,1,,,1 beside 'b) Vitamin K' (p6)
+2024-5651-Q12,1,(B),,keys printed without brackets in this scheme (p3)
+2024-5651-Q17-b,1,,,1 beside 'b) The amount of chemical reaction which occurs at any electrode during electrolysis by a current is proportional to the quantity of electricity passed through the electrolyte. / m=ZIt ...' (p3)
+2024-5651-Q23-a,1,,,1 beside 'a) CH3CH(OH)CH3' (p4)
+2024-5651-Q26-b,1,,,1 beside 'b) Allyl carbocation formed is resonance stabilized./' with the two resonance structures H2C=CH-CH2(+) <-> (+)H2C-CH=CH2 (p5)
+2024-5651-Q14,1,(A) / (B),,printed 'A OR B' with 1 (p3): two keys accepted
+2024-5652-Q10,1,(C),,keys printed without brackets (p3)
+2024-5652-Q12,1,(C),,keys printed without brackets (p3)
+2024-5653-Q27-b,1,,,"LAYOUT: no mark is printed beside the (b) structure (p-bromophenol: OH and Br para on benzene); two 1s are printed stacked at the foot of Q27, the first level with 'c) CH3CH2CH2OH' and the second just below it (400 dpi crop sheets/s5653q27_1.png, _2.png) (p5); (a) has its own 1; Q27 lines 1+1+1 = 3, so one of the stacked pair is (b)'s by count, not by position"
+2024-5653-Q15,1,(D),,keys printed without brackets (p3)
+2024-56B-Q32A-iii,0.5 | 0.5,,,"printed '½ + ½' in one cell beside '(iii) Mn, because of the participation of both 3d and 4s electrons / Participation of maximum ...' (p5; the line runs on past the page foot); element ½, reason ½"
+2024-56B-Q31-e,1,,,"printed '1 x 5' in one cell beside (a), '(Any five)' of (a) to (g) (p5); (e) 'n-hexane is formed / CH3-(CH2)4-CH3'"
+2024-56B-Q09,1,(A),,keys printed without brackets (p3)
+2024-56B-Q02,1,(C),,keys printed without brackets (p3)
+2024-56B-Q29-b,1,,,1 beside 'b) Order is applicable to elementary as well as complex reactions whereas molecularity is applicable only for elementary reactions. For complex reaction molecularity has no meaning.' (p5)
+2024-56B-Q18B-i,1,,,1 beside OR 'b) i) A complex in which the metal atom/ion is bound to only one kind of donor group or ligand.' (p3)
+2024-56B-Q31-g,1,,,"printed '1 x 5' in one cell beside (a), '(Any five)' (p5); (g) 'Enzymes are biocatalysts that increases the rate of metabolism.'"
+2024-56B-Q28-a,1,,,1 beside 'a) CH3-CH(OH)-CH3 -[CrO3]-> CH3COCH3' (p4)
+2024C-56BS-Q28-a,1,,,"printed '1 X 3' in one cell, '(Any three)' of (a) to (d) (p4); (a) 'Due to resonance the lone pair of electrons on nitrogen are less available whereas it is easily available in methyl amine.'"
+2024C-56BS-Q21-a,1,,,1 beside '(a) D-Glucose cyanohydrin is formed.' (p3)
+2024C-56BS-Q24-a-d2,1,,,"1 beside 't2g^5 eg^0' (p4); the name line above (d1, 'potassium hexacyanidomanganate (II)') has its own 1"
+2024C-56BS-Q28-d,1,,,"printed '1 X 3' in one cell, '(Any three)' (p4); (d) 'Because aryl halides do not undergo nucleophilic substitution with the anion formed by phthalimide.'"
+2024C-56BS-Q25-a,1 | 0.5,,,1 beside '(a) 1-Bromobutane < 2-Bromobutane < 2-Bromo-2-methylpropane'; ½ beside 'Due to increasing stability of carbocation.' (p4)
+2024C-56BS-Q33B-i-1,1,,,1 beside OR '(b)(i)(1) CH3COCH3 / Acetone / Propanone is formed.' (p6)
+2024C-56BS-Q31B-ii,1 | 1 | 1,,Ea = 53428 J mol^-1 / 53.428 kJ mol^-1,"1 beside 'log k2/k1 = Ea/(2.303 R) [1/T1 - 1/T2]'; 1 printed between 'log 2 = Ea/(2.303 x 8.314) [1/300 - 1/310]' and 'Ea = 0.30 x 19.15 x 300 x 310 / 10' (nearer the Ea line); 1 beside '= 53428 J mol^-1 / 53.428 K J mol^-1' (unit printed 'K J', sic for kJ) (p5). Checked: 0.30 x 19.15 x 300 x 310 / 10 = 53428.5 (scheme uses log 2 = 0.30)"
+2024C-56BS-Q19-a,1,,,1 beside '(a) Br2 water' (p3)
+2024C-56S1-Q32A-ii,0.5 | 0.5 | 0.5 | 0.5,,Q = 1340.27 C; t = 893.51 s or 14.85 min,"(ii) 'Reaction at Cathode: Ag+ (aq) + e- -> Ag (s); 108 g of Ag required = 96500 C' carry no mark; ½ beside '1.5 g of Ag required = 96500/108 x 1.5/1'; ½ beside '= 1340.27 C'; ½ beside 'Time = Q/I = 1340.27/1.5'; ½ beside '= 893.51 s or 14.85 min.' (p6; 400 dpi crop sheets/s56s1_2.png). Checked: 96500 x 1.5/108 = 1340.28 C (printed 1340.27, truncated); 1340.27/1.5 = 893.51 s; 893.51 s = 14.89 min, so '14.85 min' is a slip (sic)"
+2024C-56S1-Q24,0.5 | 1 | 0.5 | 1,,DeltaTb = 0.34 K; Tb = 373.49 K / 373.34 K,"runs over pages 4-5: ½ beside 'DeltaTb = iKb m' (p4 foot); p5: 'i = 2', 'DeltaTb = 2 x 0.52 x 4/120 x 1000/100', 1 beside '= 0.34 K'; ½ printed between 'Tb = 373.15 + 0.34 / 373 + 0.34' and '= 373.49 K / 373.34 K'; 1 just below the '= 373.49 K / 373.34 K' line (400 dpi crop sheets/s56s1_1.png). Checked: 2 x 0.52 x 4/120 x 1000/100 = 0.3467 K (scheme writes 0.34, truncated; 0.35 to 2 d.p.); 373.15 + 0.34 = 373.49"
+2024C-56S1-Q32B-i-d1,1,,,"1 beside OR '(b)(i) Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte.' (p6); the Lambda0(NH4OH) calculation that follows (d2) has 1 on p6 and ½ + ½ on p7, with '(2 marks to be awarded for attempting the numerical part)' on p7"
+2024C-56S1-Q18-b,1,,,"mark printed '1`' (stray backtick, sic) beside (b): cyclohexane ring with CH3 and I on the same carbon (1-iodo-1-methylcyclohexane) (p3)"
+2024C-56S1-Q06,1,(D),,
+2024C-56S1-Q33B-ii-I,1,,,"1 beside OR (b)(ii)(I): CH3COCH3 -[LiAlH4]-> H3C-CH(OH)-CH3 -[H2SO4 (Conc.), Heat]-> H3C-CH=CH2 (p7); '(or any other suitable method)' printed under (III)"
+2024C-56S1-Q22-a,0.5 | 0.5,,,"printed '½ , ½' in one cell beside (a): cis isomer and trans isomer of square planar Pt with 2 Cl and 2 NH3 (no charge drawn) (p4)"
+2024C-56S1-Q17-a,1,,,1 printed between the (a) Reimer-Tiemann scheme (phenol -[CHCl3 + aq NaOH]-> sodium salicylaldehyde phenoxide -[H+]-> salicylaldehyde) and the (b) label (p3); (b) has its own 1
+2024C-56S2-Q28-a,0.5 | 0.5,,,"printed '½ , ½' in one cell beside (a): cis isomer and trans isomer of square planar Mn with 2 Cl and 2 Br, each drawn with charge 2- (p5)"
+2024C-56S2-Q24-b,1,,,1 beside '(b) Less energy is released when new attractions are set up between the alkyl halide and the water molecules as these are not as strong as the original hydrogen bonds in water / Alkyl halides are unable to form hydrogen bond with water.' (p5)
+2024C-56S3-Q21-a,1,,,1 beside (a): cyclohexane ring with CH3 and Br on the same carbon (1-bromo-1-methylcyclohexane) (p4)
+2024C-56S3-Q29-b,1,,,"1 beside '(b) Deoxyribose sugar, thymine and phosphoric acid.' (p5)"

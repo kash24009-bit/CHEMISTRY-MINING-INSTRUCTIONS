@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""che_final_check.py · Chemistry (043) final proof (her plan of 2026-12-12, step G).
+"""che_final_check.py · Chemistry (043) final proof (her plan of 2026-12-12, step G; extended to 2024 by her plan of
+2026-12-14, step E: three board years, the 2024 S6 units, a chapter that continues in CH<nn>-2.md).
 
 Reads only the vault, the instructor's files (outputs/instructor/CHE), the teacher edition (…/teacher) and the
 S6 check files (outputs/logs/s6check). Prints PASS or FAIL for each line, then writes
@@ -12,9 +13,17 @@ V = os.environ.get("CHE_VAULT", "/home/claude/vault")
 E = os.path.join(R, "outputs/instructor/CHE")
 T = os.path.join(E, "teacher")
 S = os.path.join(R, "outputs/logs/s6check")
-UNITS = ["S6-CH01", "S6-CH02", "S6-CH03", "S6-CH04", "S6-CH05", "S6-CH06", "S6-CH07", "S6-CH08",
-         "S6-CH09-1", "S6-CH09-2", "S6-CH10"]
-EXTRA = ["S6-FIX-CH08", "S6-REVIEW-1", "S6-REVIEW-2"]
+UNITS_B04 = ["S6-CH01", "S6-CH02", "S6-CH03", "S6-CH04", "S6-CH05", "S6-CH06", "S6-CH07", "S6-CH08",
+             "S6-CH09-1", "S6-CH09-2", "S6-CH10"]
+UNITS_2024 = ["S6-CH01-r1010", "S6-CH02-r1017", "S6-CH03-r1023", "S6-CH04-r1029", "S6-CH05-r1033", "S6-CH06-r1038",
+              "S6-CH07-r1043", "S6-CH08-r1047", "S6-CH09-r1052", "S6-CH10-r1057"]
+UNITS = UNITS_B04 + UNITS_2024
+EXTRA = [("S6-FIX-CH08", "4"), ("S6-REVIEW-1", "4"), ("S6-REVIEW-2", "4"),
+         ("S6-FIX-CH01-2024", "5"), ("S6-FIX-CH02-2024", "5"), ("S6-FIX-CH03-2024", "5"),
+         ("S6-REVIEW-3", "5"), ("S6-REVIEW-4", "5")]
+# a review's merges are written by "che_s6.py review" with no unit name; they belong to the review of their chapters
+REVIEW_CHAPTERS = {"S6-REVIEW-3": ("01", "02", "03", "04", "05"), "S6-REVIEW-4": ("06", "07", "08", "09", "10")}
+BOARD_YEARS = ("2024", "2025", "2026")
 CHAP_CAP, OV_CAP = 25 * 1024, 10 * 1024
 TYPE_CODES = ["RXN", "CNV", "NRX", "MEC", "STR", "DST", "ORD", "CON", "DEF", "NUM", "DRV", "GRF", "DGM", "CMP",
               "MCQ", "AR", "PRD", "EXP", "A-R"]
@@ -39,7 +48,7 @@ def line(passed, text):
 inst = rows(os.path.join(V, "l1/INSTANCES.csv"))
 keys = {(r["year"], r["exam"], r["paper_code"], str(int(r["q_no"]))) for r in inst}
 tiers = {t["code"]: t for t in rows(os.path.join(E, "INSTRUCTOR-TIERS.csv"))}
-chap_files = sorted(f for f in os.listdir(T) if re.fullmatch(r"CH\d\d\.md", f))
+chap_files = sorted(f for f in os.listdir(T) if re.fullmatch(r"CH\d\d(-\d+)?\.md", f))
 texts = {f: open(os.path.join(T, f), encoding="utf-8").read() for f in chap_files + ["CHEMISTRY-2027-OVERVIEW.md"]}
 
 # 1 every question reference exists in INSTANCES (parsed from the printed files, not from a side list)
@@ -57,7 +66,7 @@ line(found and not bad, f"1 every question reference exists in INSTANCES ({found
      + (f"; missing: {'; '.join(bad[:5])}" if bad else "") + ")")
 
 # 2 counts match the E files: each pattern once, years asked = the tool's n_years, chapter totals = the report's sort
-LINE = re.compile(r"^(\d+)\. .*?; (\d+) of 2 years, (\d+) of (\d+) papers.*\[(CH-\d\d-\d{3})\]$")
+LINE = re.compile(r"^(\d+)\. .*?; (\d+) of " + str(len(BOARD_YEARS)) + r" years, (\d+) of (\d+) papers.*\[(CH-\d\d-\d{3})\]$")
 seen, mism, ranks = collections.Counter(), [], {}
 for f in chap_files:
     for ln in texts[f].splitlines():
@@ -68,7 +77,7 @@ for f in chap_files:
         seen[code] += 1
         ranks[code] = int(rank)
         t = tiers.get(code)
-        if not t or t["n_years"] != ny or t["rank"] != rank or f != f"CH{t['chapter']}.md":
+        if not t or t["n_years"] != ny or t["rank"] != rank or not re.fullmatch(f"CH{t['chapter']}" + r"(-\d+)?\.md", f):
             mism.append(code)
 dup = [c for c, n in seen.items() if n != 1]
 missing = sorted(set(tiers) - set(seen))
@@ -79,11 +88,13 @@ rep = open(os.path.join(E, "INSTRUCTOR-REPORT.md"), encoding="utf-8").read()
 def rep_count(label):
     m = re.search(r"^\| " + re.escape(label) + r" \| (\d+) \|$", rep, re.M)
     return int(m.group(1)) if m else None
-allrow = re.search(r"^\| All \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", texts["CHEMISTRY-2027-OVERVIEW.md"], re.M)
+allrow = re.search(r"^\| All \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", texts["CHEMISTRY-2027-OVERVIEW.md"], re.M)
 ov = tuple(int(x) for x in allrow.groups()) if allrow else ()
-want = (len(tiers), rep_count("Every year"), rep_count("Once"), rep_count("Sample paper only"), rep_count("Hard"))
-line(ov == want, f"2b the overview's totals equal the instructor report's sort (patterns, every year, once, sample paper only, hard: {ov} vs {want})")
-pap = {r["paper_id"] for r in inst if r["year"] in ("2025", "2026") and r["exam"] in ("MAIN", "COMPT")}
+want = (len(tiers), rep_count("Every year"), rep_count("Most years"), rep_count("Once"), rep_count("Sample paper only"),
+        rep_count("Hard"))
+line(ov == want, f"2b the overview's totals equal the instructor report's sort (patterns, every year, most years, once, "
+     f"sample paper only, hard: {ov} vs {want})")
+pap = {r["paper_id"] for r in inst if r["year"] in BOARD_YEARS and r["exam"] in ("MAIN", "COMPT")}
 Ps = {m.group(4) for f in chap_files for ln in texts[f].splitlines() for m in [LINE.match(ln)] if m}
 line(Ps == {str(len(pap))}, f"2c every line counts papers out of the {len(pap)} board papers in INSTANCES")
 
@@ -120,34 +131,82 @@ line(r.stdout.strip().endswith("CHECK PASS"), "4b mining_instructor.py check: " 
 nop = [u for u in UNITS if not os.path.exists(os.path.join(S, f"{u}__PROOF.md"))]
 line(not nop, f"5 every S6 unit has its __PROOF.md ({len(UNITS) - len(nop)} of {len(UNITS)})" + (f"; missing: {nop}" if nop else ""))
 
+# 6 coverage of 2024: every question row of 2024 has a code, read through CLASSIFY's ERRATA, that resolves to a VERIFIED pattern
+reg = {r["code"]: r for r in rows(os.path.join(V, "j/REGISTRY.csv"))}
+def canon(c):
+    seen = set()
+    while c in reg and reg[c]["status"] == "ALIAS" and reg[c].get("alias_of") and c not in seen:
+        seen.add(c)
+        c = reg[c]["alias_of"]
+    return c
+code_of = {r["instance_id"]: r["code"] for r in rows(os.path.join(V, "j/CLASSIFY.csv")) if r["code"]}
+def eid(e):
+    m = re.match(r"ER-B(\d+)-(\d+)", e["errata_id"])
+    return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+err = rows(os.path.join(V, "l1/ERRATA.csv"))
+def of_unit(e, u, b):
+    if e["batch"] != b:
+        return False
+    if re.search(re.escape(u) + r"(?![-\w])", e["reason"] + " " + e["evidence"]):
+        return True
+    m = re.match(r"CH-(\d\d)-", e.get("new", ""))
+    return "che_s6.py review" in e["evidence"] and bool(m) and m.group(1) in REVIEW_CHAPTERS.get(u, ())
+extra = [(u, b, sum(1 for e in err if of_unit(e, u, b))) for u, b in EXTRA]
+for e in sorted((e for e in err if e["file"].endswith("CLASSIFY.csv") and e["field"] == "code"), key=eid):
+    if e["row_id"] in code_of:
+        code_of[e["row_id"]] = e["new"]
+y24 = [r["instance_id"] for r in inst if r["year"] == "2024"]
+coded24 = [i for i in y24 if reg.get(canon(code_of.get(i, "")), {}).get("status") == "VERIFIED"]
+p24 = sorted({r["paper_id"] for r in inst if r["year"] == "2024"})
+line(len(coded24) == len(y24) and y24, f"6 every 2024 question row is coded to a VERIFIED pattern ({len(coded24)} of {len(y24)} rows, "
+     f"{len(p24)} papers)")
+
 # the verification report
 tab = subprocess.run([sys.executable, os.path.join(R, "outputs/tools/check_s6.py"), "table"], capture_output=True, text=True).stdout
-trows = [l for l in tab.splitlines() if l.startswith("| S6-")]
-tot = collections.Counter()
-for l in trows:
-    c = [x.strip() for x in l.strip("|").split("|")]
-    tot["todo"] += int(c[1]); tot["dec"] += int(c[2]); tot["sample"] += int(c[3])
-    a = re.match(r"(\d+) of (\d+)", c[4]); tot["agree"] += int(a.group(1)); tot["n"] += int(a.group(2))
-    tot["dis"] += int(c[5]); tot["fix"] += int(c[6]); tot["pass"] += c[7] == "all PASS"
-err = rows(os.path.join(V, "l1/ERRATA.csv"))
-extra = [(u, sum(1 for e in err if e["batch"] == "4" and re.search(re.escape(u) + r"(?![-\w])", e["reason"] + " " + e["evidence"])))
-         for u in EXTRA]
-out = ["# Chemistry (043) · S6 verification · B04 · 2026-12-12",
+allrows = {l.strip("|").split("|")[0].strip(): l for l in tab.splitlines() if l.startswith("| S6-")}
+head2 = tab.strip().splitlines()[:2]
+
+
+def total(units, label):
+    t = collections.Counter()
+    for u in units:
+        c = [x.strip() for x in allrows[u].strip("|").split("|")]
+        t["todo"] += int(c[1]); t["dec"] += int(c[2]); t["sample"] += int(c[3])
+        a = re.match(r"(\d+) of (\d+)", c[4]); t["agree"] += int(a.group(1)); t["n"] += int(a.group(2))
+        t["dis"] += int(c[5]); t["fix"] += int(c[6]); t["pass"] += c[7] == "all PASS"
+    pc = 100.0 * t["agree"] / t["n"] if t["n"] else 0
+    row = (f"| **{label}: {len(units)} units** | {t['todo']} | {t['dec']} | {t['sample']} | {t['agree']} of {t['n']} = {pc:.1f}% "
+           f"| {t['dis']} | {t['fix']} | {t['pass']} of {len(units)} all PASS |")
+    return t, pc, row
+
+
+missing_rows = [u for u in UNITS if u not in allrows]
+line(not missing_rows, f"7 check_s6.py table lists every S6 unit ({len(UNITS) - len(missing_rows)} of {len(UNITS)})"
+     + (f"; missing: {missing_rows}" if missing_rows else ""))
+t04, pc04, row04 = total([u for u in UNITS_B04 if u in allrows], "2025 and 2026 (B04)")
+t24, pc24, row24 = total([u for u in UNITS_2024 if u in allrows], "2024 (B05)")
+tall, pcall, rowall = total([u for u in UNITS if u in allrows], "All")
+out = ["# Chemistry (043) · S6 verification · B04 (2025, 2026) and B05 (2024)",
        "_Written by outputs/tools/che_final_check.py from check_s6.py and the vault; every number computed._", "",
        "Each unit: che_s6 check and gate check re-run on a scratch copy, coverage (every row decided, every code VERIFIED in "
        "REGISTRY), and a blind sample of 10% of its rows (at least 8, fixed seed) coded again by a reader who did not see the "
        "decisions; each disagreement settled by the CHE-10 §3 test. Proof files: outputs/logs/s6check/<unit>__PROOF.md.", "",
-       tab.split("\n| S6-")[0].strip().splitlines()[0], tab.split("\n| S6-")[0].strip().splitlines()[1]] + trows
-pct_all = 100.0 * tot["agree"] / tot["n"] if tot["n"] else 0
-out.append(f"| **All {len(trows)} units** | {tot['todo']} | {tot['dec']} | {tot['sample']} | {tot['agree']} of {tot['n']} = {pct_all:.1f}% "
-           f"| {tot['dis']} | {tot['fix']} | {tot['pass']} of {len(trows)} all PASS |")
+       "## 2025 and 2026 (B04, 2026-12-12)"] + head2 + [allrows[u] for u in UNITS_B04 if u in allrows] + [row04]
+out += ["", "## 2024 (B05, 2026-12-14)"] + head2 + [allrows[u] for u in UNITS_2024 if u in allrows] + [row24]
+out += ["", f"2024 coverage: INSTANCES holds {len(y24)} question rows for 2024 in {len(p24)} papers; {len(coded24)} of them are coded "
+        "to a VERIFIED pattern (CLASSIFY read through its ERRATA). A 2024 row total typed by hand in an earlier thread message "
+        "was wrong; this computed count is the right one.",
+        "", "## All units", head2[0], head2[1], rowall]
 out += ["", "## Units that changed decisions after the chapters (through ERRATA, gate checks PASS)",
-        "| Unit | ERRATA rows (batch 4) |", "|---|---|"] + [f"| {u} | {n} |" for u, n in extra]
+        "| Unit | Batch | ERRATA rows |", "|---|---|---|"] + [f"| {u} | {b} | {n} |" for u, b, n in extra]
 out += ["", f"Final check: {'every line PASS' if OK else 'FAIL, see the check output'}."]
 os.makedirs(os.path.join(R, "outputs/reports"), exist_ok=True)
 open(os.path.join(R, "outputs/reports/CHE-S6-VERIFICATION.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
-print(f"TOTALS units {len(trows)} · rows on TODO {tot['todo']} · decided {tot['dec']} · sample {tot['sample']} · "
-      f"agreement {tot['agree']} of {tot['n']} = {pct_all:.1f}% · disagreements {tot['dis']} · fixes {tot['fix']} · "
-      + " · ".join(f"{u} {n} errata" for u, n in extra))
+print(f"TOTALS 2024 units {len(UNITS_2024)} · decided {t24['dec']} · sample {t24['sample']} · agreement {t24['agree']} of {t24['n']} = "
+      f"{pc24:.1f}% · disagreements {t24['dis']} · fixes {t24['fix']}")
+print(f"TOTALS all units {len(UNITS)} · rows on TODO {tall['todo']} · decided {tall['dec']} · sample {tall['sample']} · "
+      f"agreement {tall['agree']} of {tall['n']} = {pcall:.1f}% · disagreements {tall['dis']} · fixes {tall['fix']} · "
+      + " · ".join(f"{u} {n} errata" for u, b, n in extra))
+print(f"COVERAGE 2024 rows {len(y24)} · coded {len(coded24)} · papers {len(p24)}")
 print("FINAL " + ("PASS" if OK else "FAIL"))
 sys.exit(0 if OK else 1)
