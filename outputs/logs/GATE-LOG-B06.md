@@ -648,3 +648,7 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B06-20261221-1114-22522r.json
+
+## 2026-12-21T11:14:28Z | checkpoint | Correction to the S6 classify 2023 tick: 2023 blind total is 85 of 86 agree (computed from the ten BLIND/DISAGREE files), not 87 of 88 as typed; B6-9
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B06-20261221-1114-22522r.json
