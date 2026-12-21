@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-5613-Q01,CH-01-079,H,MCQ: faster dissolving of an endothermically dissolving salt from particle size and temperature
+2023-5621-Q15,CH-01-081,H,A-R: osmotic pressure colligative; reason about the concentration term it is proportional to
+2023-5621-Q29,CH-01-011,H,"Delta T_f = i K_f m gives i, then alpha = (i-1)/(n-1): degree of dissociation from van t Hoff factor"
+2023-5631-Q10,CH-01-049,H,MCQ: colligative property preferred for molar mass of proteins (osmotic pressure)
+2023-5641-Q01,CH-01-056,M,"MCQ: pick the value of i (complete tetramerization, i = 1/4); association not dissociation, but the demand is the value of i, not molar mass change or degree"
+2023-5651-Q33A-iii,CH-01-050,H,"i from complete dissociation of MgCl2, Delta T_b = i K_b m, substitution, Delta T_b; same chain, final BP line not asked"
+2023-56B-Q19,CH-01-005,H,"type of deviation for chloroform-acetone with reason from A-B interactions stronger than A-A, B-B"
+2023C-56C1-Q28-a,CH-01-085,H,"write i for complete association into a dimer (i = 1/2), one value line"
