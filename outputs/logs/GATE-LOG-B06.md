@@ -643,3 +643,8 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass (already failing before: V14)
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B06-20261221-1113-22522r.json
+
+## 2026-12-21T11:14:12Z | checkpoint | S6 classify 2023: follow + 10 chapter units (blind 87 of 88, one ruling, 0 fixes), review S6-REVIEW-5 and -6 (5 merges), misses written (outputs/logs/S6-MISSES.md)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B06-20261221-1114-22522r.json
