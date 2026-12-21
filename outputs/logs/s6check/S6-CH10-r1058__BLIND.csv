@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+2023-5621-Q32-b,CH-10-009,H,"reason why a vitamin cannot be stored: water soluble, excreted in urine (1)"
+2023-5632-Q06,CH-10-035,M,"MCQ picking the vitamin tied to a named body role or symptom (clotting, vitamin K); vitamin-disease MCQ skill"
+2023-5641-Q31-i,CH-10-020,H,peptide linkage (CONH between amino acids) set against glycosidic linkage (O between monosaccharides) (1)
+2023-5641-Q31-ii,CH-10-049,H,"definition of essential amino acids: not made in the body, must come from diet (1)"
+2023-5641-Q31B-iii-d1,CH-10-007,H,definition of denaturation (loss of biological activity of native protein on change of T or pH) with example curdling of milk
+2023-5643-Q11,CH-10-024,H,MCQ on hydrolysis units of a disaccharide: lactose gives glucose and galactose
+2023-5651-Q29-c,CH-10-009,H,"reason water soluble vitamins must be taken regularly: excreted in urine, cannot be stored (1)"
+2023-5652-Q25,CH-10-002,M,"reaction with acetic anhydride (pentaacetate) and the feature it proves, five OH groups, each marked (1+1); not 013 which marks only the product"
+2023C-56B-Q14,CH-10-039,H,MCQ on base composition of nucleic acids: uracil in RNA only (mirror of the DNA-only base)
