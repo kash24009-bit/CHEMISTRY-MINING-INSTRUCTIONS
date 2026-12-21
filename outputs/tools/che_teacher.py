@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """che_teacher.py · Chemistry (043) Teacher Edition of the 2027 map (her plan of 2026-12-12, step F;
-three board years from her plan of 2026-12-14, step D: 2024, 2025, 2026).
+three board years from her plan of 2026-12-14, step D: 2024, 2025, 2026; four from her plan of 2026-12-21,
+step D: 2023 added. B06 edits: the "some years" count is named two or three years; the blueprint sentence is
+computed from BLUEPRINTS, because 2023 used another blueprint).
 
 Reads only: the vault (j/, l1/) and the instructor's files in outputs/instructor/CHE/ (step E).
 Writes only: outputs/instructor/CHE/teacher/ (one file per chapter, CHEMISTRY-2027-OVERVIEW.md,
@@ -12,9 +14,10 @@ import collections, csv, hashlib, json, os, re, sys
 V = os.environ.get("CHE_VAULT", "/home/claude/vault")
 E = os.environ.get("CHE_INSTR", "/home/user/chemistry-mining-instructions/outputs/instructor/CHE")
 OUT = os.path.join(E, "teacher")
-BOARD_YEARS = ("2024", "2025", "2026")
+BOARD_YEARS = ("2023", "2024", "2025", "2026")
 CHAP_CAP = 25 * 1024   # the chapter files' size cap in bytes, as in che_final_check.py
 NW = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}
+SOME_WORDS = " or ".join(NW[k] for k in range(2, len(BOARD_YEARS)))   # years strictly between one and all
 
 TYPES = {"RXN": "reaction or product", "CNV": "conversion in steps", "NRX": "named reaction", "MEC": "mechanism",
          "STR": "structure or name", "DST": "distinguishing test", "ORD": "arrange in order",
@@ -22,6 +25,22 @@ TYPES = {"RXN": "reaction or product", "CNV": "conversion in steps", "NRX": "nam
          "GRF": "graph", "DGM": "diagram", "CMP": "compare", "MCQ": "multiple choice",
          "AR": "assertion and reason", "PRD": "predict", "EXP": "experiment-based"}
 PLAIN = [(r"\(MCQ\)", "(multiple choice)"), (r"\(A-R\)", "(assertion and reason)")]
+
+
+def bp_sentence(bps, sq):
+    """Which board years used the sample paper's blueprint (main papers), computed from BLUEPRINTS."""
+    same, other = [], {}
+    for y in BOARD_YEARS:
+        b = [x for x in bps if x.get("year") == y and x.get("exam") == "MAIN"]
+        keys = {(x.get("n_questions"), x.get("total_marks"), x.get("sections")) for x in b}
+        if keys == {(sq.get("n_questions"), sq.get("total_marks"), sq.get("sections"))}:
+            same.append(y)
+        else:
+            other[y] = keys
+    t = "The same blueprint was used in " + (", ".join(same[:-1]) + " and " + same[-1] if len(same) > 1 else same[0]) if same else "No board year used this blueprint"
+    for y, keys in other.items():
+        t += "; " + y + " used another: " + "; ".join(f"{q} questions, {m} marks, sections {sec}" for q, m, sec in sorted(keys))
+    return t
 
 
 def rows(path):
@@ -143,7 +162,7 @@ def main():
         head = [f"# Chemistry 2027 · Chapter {ch} {name} · Teacher edition · PREVIEW",
                 "",
                 f"{st['patterns']} patterns, each once, in the learning order: {st['all']} asked in all {NW[len(BOARD_YEARS)]} board years, "
-                f"{st['some']} in two, {st['one']} in one, {st['sqp_only']} only in the 2027 sample paper. "
+                f"{st['some']} in {SOME_WORDS}, {st['one']} in one, {st['sqp_only']} only in the 2027 sample paper. "
                 "How to read a line: the overview.",
                 ""]
         # 2026-12-14: three years give more patterns than one 25 KB file holds; a chapter over the cap continues in
@@ -197,7 +216,7 @@ def main():
     O = ["# Chemistry (043) · 2027 map · Teacher edition · overview · PREVIEW", "",
          "## How far to trust it (read this once)",
          f"{NW[len(BOARD_YEARS)].capitalize()} board years are mined ({', '.join(BOARD_YEARS[:-1])} and {BOARD_YEARS[-1]}), "
-         f"so the instructor could test his ranking on one year: the chances are {calib}. {trust} "
+         f"so the instructor could test his ranking on the later years: the chances are {calib}. {trust} "
          "No chance percentage is shown anywhere in this edition: each pattern shows counts instead (years asked, board "
          "papers asked in), which a teacher can check on the papers. The learning order is the instructor's ranking across "
          "the whole subject, so each chapter's numbers are not consecutive; the overview says where each chapter starts. "
@@ -210,7 +229,7 @@ def main():
          "part mark is printed); its difficulty; then PROOF: up to three real questions from different papers, newest first, "
          "as year · paper · question. Its code comes last, in brackets, for the instructor only.", "",
          "## B · The chapters",
-         f"| Chapter | Patterns | All {NW[len(BOARD_YEARS)]} years | Two years | One year | Sample paper only | Hard | Starts at |",
+         f"| Chapter | Patterns | All {NW[len(BOARD_YEARS)]} years | {SOME_WORDS.capitalize()} years | One year | Sample paper only | Hard | Starts at |",
          "|---|---|---|---|---|---|---|---|"]
     for ch in sorted(chap_stats):
         st = chap_stats[ch]
@@ -221,7 +240,7 @@ def main():
     O += ["", "## C · The 2027 paper"]
     if sq:
         O.append(f"From the 2026-27 sample paper: {sq.get('n_questions')} questions, {g(sq.get('total_marks'))} marks, "
-                 f"sections {sq.get('sections')}. The same blueprint was used in {', '.join(BOARD_YEARS[:-1])} and {BOARD_YEARS[-1]}; "
+                 f"sections {sq.get('sections')}. {bp_sentence(bps, sq)}; "
                  "the full map is INSTRUCTOR-2027-MAP.md.")
     O += ["", "## D · Case-based passages, by chapter and year",
           "Each line: the passage, then every paper that printed it (year · paper · question)."]

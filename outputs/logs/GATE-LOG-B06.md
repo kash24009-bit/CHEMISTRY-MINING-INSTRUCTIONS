@@ -669,3 +669,7 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: CHE-VAULT-B06-20261221-1116-22542r.json
+
+## 2026-12-21T11:19:21Z | checkpoint | Instructor I-1 analysed again (preview, 2023-2026: 918 patterns, 120 families); notes rewritten for four years; mining_instructor.py check PASS; teacher edition rebuilt by che_teacher.py with 2023 (B06 edits: two-or-three-years wording, blueprint sentence computed)
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B06-20261221-1119-22542r.json
