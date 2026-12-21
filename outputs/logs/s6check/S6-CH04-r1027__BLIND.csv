@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+2023-5621-Q33B-II,CH-04-101,H,"one similarity (contraction / stable +3) and one difference (radioactivity), 1 each"
+2023-5621-Q33B-III,CH-04-098,H,"dichromate + OH- gives chromate + water, one balanced ionic equation"
+2023-5641-Q34A-ii-1,CH-04-008,H,"acidified permanganate oxidises iodide: balanced ionic equation, Mn2+ and I2"
+2023-5641-Q34B-iv,CH-04-064,H,name a lanthanoid showing +4: cerium (or terbium)
+2023-5642-Q04,CH-04-083,H,MCQ: interstitial compounds are harder than the metal
+2023-5652-Q35-b,CH-04-054,H,heating KMnO4 to K2MnO4 + MnO2 + O2
+2023-5653-Q35-b,CH-04-008,H,acidified dichromate oxidises H2S: balanced ionic equation with Cr3+ and S
+2023C-56C1-Q35-b,CH-04-028,M,"Mn3+ is a strong oxidant: reduced to Mn2+ reaching stable d5 (alt: large third IE, cf CH-04-002)"
+2023C-56C3-Q22-a,CH-04-042,H,ZnSO4 colourless: Zn2+ d10 has no unpaired d electrons for d-d transitions
