@@ -1,9 +1,9 @@
 instance_id,blind_code,confidence,reason
-2024-5611-Q29-a,CH-02-068,H,one mark for a difference: primary not rechargeable vs secondary rechargeable; same line as the 068 skeleton
-2024-5633-Q11,CH-02-075,H,MCQ identifying a cell from its use (hearing aids); 075 covers matching cells with uses
-2024-5641-Q30-b,CH-02-017,M,written 1-mark result E_ext > E_cell turns a galvanic cell electrolytic; same fact as 017 asked from the condition side; 016 is MCQ so excluded
-2024-5651-Q07,CH-02-075,H,MCQ identifying the cell from its use (Apollo programme = H2-O2 fuel cell); 075 names this
-2024-5652-Q10,CH-02-075,M,MCQ identifying a cell from its use (inverter = lead storage); 094 (identify a secondary cell) is a near alternative but the stem asks by use
-2024-56B-Q33A-i-1,NONE,M,one result line: negatively charged electrode is the anode (Zn); no written code asks the sign of an electrode (018 asks current direction; 001 notation; 020 is MCQ)
-2024-56B-Q33A-ii,CH-02-096,H,definition (1) plus two fuels from hydrogen/methane/methanol (1/2 each); exact 096 skeleton
-2024C-56S1-Q32A-i-d2,CH-02-010,H,anode (1/2) cathode (1/2) overall (1) reactions of a lead storage battery in use; matches 010 skeleton
+2023-5611-Q20B,CH-02-031,H,"column of solution: cell constant l/A from diameter and length, then kappa = l/(RA)"
+2023-5641-Q21-a,CH-02-074,H,name the cell used for a stated purpose (Apollo space programme)
+2023-5641-Q33B-i,CH-02-007,H,"Kohlrausch sum of ionic conductivities, Lambda_m = kappa x 1000/C, alpha = Lambda_m/Lambda0_m"
+2023-5643-Q17,CH-02-104,H,A-R on Lambda0_m by extrapolation for strong and by Kohlrausch law for weak electrolytes
+2023-5651-Q32B-c-d2,CH-02-106,M,"difference in molar conductivity on dilution, weak against strong; this row is the difference half of the similar/different demand"
+2023-5653-Q06,CH-02-102,H,MCQ on the unit of molar conductivity
+2023C-56C1-Q23-b,CH-02-069,H,reason a mercury cell keeps constant voltage: no ion in solution whose concentration changes
+2023C-56C1-Q33A-ii,CH-02-100,H,write the relation DeltaG0 = -RT ln K
