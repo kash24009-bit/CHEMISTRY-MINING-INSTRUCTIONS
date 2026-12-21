@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T07:31:09Z · batch B06.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T07:40:23Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B06-20261221-0731-19513r.json](vault/CHE-VAULT-B06-20261221-0731-19513r.json) · 19513 rows in all
+- Newest vault: [CHE-VAULT-B06-20261221-0740-19610r.json](vault/CHE-VAULT-B06-20261221-0740-19610r.json) · 19610 rows in all
 - Checks: 16/16 pass
 
-Status - batch 6 · 6399 question rows saved · years closed: none yet
+Status - batch 6 · 6478 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -18,11 +18,11 @@ Next (my work, in order)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S4 visually-impaired papers (compared with every series): 2023-56B done (B06: 77 rows = 0 shuffle + 77 new; 0 figures, 9 formulae; check-paper PASS 35/35, 70/70; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2023C-56B
 - Y2023 S5 scheme 56/1/1 (043_56_1_1 Chemistry (Main paper).pdf)
 - Y2023 S5 scheme 56/1/2 (043_56_1_2 Chemistry (Main paper).pdf)
 - Y2023 S5 scheme 56/1/3 (043_56_1_3 Chemistry (Main paper).pdf)
-- 88 received file(s) waiting to be mined.
+- Y2023 S5 scheme 56/2/1 (043_56_2_1 Chemistry (Main paper).pdf)
+- 87 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -46,6 +46,7 @@ Optional (yours)
 | 2023-5652 | 56/5/2 | MAIN | 77 | 20 | 57 | 3 | 11 | 0 |
 | 2023-5653 | 56/5/3 | MAIN | 76 | 19 | 57 | 3 | 11 | 0 |
 | 2023-56B | 56/B | MAIN | 77 | 77 | 0 | 0 | 9 | 0 |
+| 2023C-56B | 56/B | COMPT | 79 | 79 | 0 | 2 | 12 | 0 |
 | 2023C-56C1 | 56/C/1 | COMPT | 78 | 78 | 0 | 3 | 12 | 0 |
 | 2023C-56C2 | 56/C/2 | COMPT | 78 | 21 | 57 | 2 | 13 | 0 |
 | 2023C-56C3 | 56/C/3 | COMPT | 78 | 21 | 57 | 2 | 12 | 0 |
