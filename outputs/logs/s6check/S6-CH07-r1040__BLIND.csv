@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+2023-5611-Q28-b,CH-07-002,M,"propanone + CH3MgBr then hydrolysis gives the tertiary alcohol: Grignard addition to a ketone in one step, not a multi-step conversion (CH-07-013)"
+2023-5621-Q09,CH-07-086,H,"pick which halide/alkoxide pair gives the ether by Williamson synthesis: primary halide with tertiary alkoxide feasible, tertiary halide eliminates"
+2023-5621-Q26A-ii,CH-07-024,H,"steam volatility of o- vs p-nitrophenol: intramolecular H-bonding in ortho, intermolecular in para"
+2023-5631-Q26-a,CH-07-006,H,"mechanism of acid dehydration of ethanol at 443 K: protonation, slow loss of water to carbocation, loss of proton to ethene"
+2023-5651-Q23-a,CH-07-005,H,"phenol more acidic than cyclohexanol: phenoxide stabilised by resonance, alkoxide not"
+2023C-56B-Q31A-iii-1,CH-07-010,H,name the mild oxidising agent (CrO3/PCC) for primary alcohol to aldehyde
+2023C-56C1-Q01,CH-07-077,H,pick the most acidic among substituted phenols and ethanol: electron-withdrawing o-NO2 raises acidity
+2023C-56C2-Q26-a,CH-07-074,L,"write the equation of a secondary alcohol oxidised to the ketone with the reagent given; same product chain as the Cu/573 K equation code, only the reagent over the arrow differs; CH-07-010 asks the reagent, not the equation"
+2023C-56C3-Q26-b,CH-07-064,M,electrophilic substitution of anisole (bromination in ethanoic acid): ortho and para bromoanisole; halogenation not named in the code but same o/p-directing chain
