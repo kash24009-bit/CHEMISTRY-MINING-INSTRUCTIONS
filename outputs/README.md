@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T08:34:16Z · batch B06.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T08:37:39Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B06-20261221-0834-20246r.json](vault/CHE-VAULT-B06-20261221-0834-20246r.json) · 20246 rows in all
+- Newest vault: [CHE-VAULT-B06-20261221-0837-20267r.json](vault/CHE-VAULT-B06-20261221-0837-20267r.json) · 20267 rows in all
 - Checks: 16/16 pass
 
 Status - batch 6 · 6478 question rows saved · years closed: none yet
@@ -12,18 +12,18 @@ Done
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 20 file(s) fully mined
-- 2023: 11 file(s) fully mined
+- 2023: 12 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S5 scheme 56/4/3 (043_56_4_3Chemistry (Main paper)new.pdf)
 - Y2023 S5 scheme 56/5/1 (043_56_5_1 Final Chemistry (Main paper) (1).pdf)
 - Y2023 S5 scheme 56/5/2 (043_56_5_2 Chemistry (Main paper) (1).pdf)
 - Y2023 S5 scheme 56/5/3 (043_56_5_3 Chemistry (Main paper) (1).pdf)
-- 76 received file(s) waiting to be mined.
+- Y2023 S5 scheme 56/B (043_56_(B)Chemistry (Main paper)new.pdf)
+- 75 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -42,7 +42,7 @@ Optional (yours)
 | 2023-5633 | 56/3/3 | MAIN | 81 | 19 | 62 | 3 | 9 | 25 |
 | 2023-5641 | 56/4/1 | MAIN | 79 | 79 | 0 | 9 | 17 | 107 |
 | 2023-5642 | 56/4/2 | MAIN | 79 | 18 | 61 | 12 | 11 | 19 |
-| 2023-5643 | 56/4/3 | MAIN | 79 | 18 | 61 | 11 | 11 | 0 |
+| 2023-5643 | 56/4/3 | MAIN | 79 | 18 | 61 | 11 | 11 | 20 |
 | 2023-5651 | 56/5/1 | MAIN | 74 | 74 | 0 | 4 | 11 | 0 |
 | 2023-5652 | 56/5/2 | MAIN | 77 | 20 | 57 | 3 | 11 | 0 |
 | 2023-5653 | 56/5/3 | MAIN | 76 | 19 | 57 | 3 | 11 | 0 |
