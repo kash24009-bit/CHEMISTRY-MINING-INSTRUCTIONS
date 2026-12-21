@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T09:12:07Z · batch B06.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-21T09:19:00Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B06-20261221-0912-20717r.json](vault/CHE-VAULT-B06-20261221-0912-20717r.json) · 20717 rows in all
+- Newest vault: [CHE-VAULT-B06-20261221-0918-20824r.json](vault/CHE-VAULT-B06-20261221-0918-20824r.json) · 20824 rows in all
 - Checks: 16/16 pass
 
 Status - batch 6 · 6478 question rows saved · years closed: none yet
@@ -12,18 +12,18 @@ Done
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 20 file(s) fully mined
-- 2023: 19 file(s) fully mined
+- 2023: 20 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S5 scheme 56/B (043_MS_56_(B).pdf)
 - Y2023 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (CHE-08 Y§11)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 68 received file(s) waiting to be mined.
+- Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 67 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -47,7 +47,7 @@ Optional (yours)
 | 2023-5652 | 56/5/2 | MAIN | 77 | 20 | 57 | 3 | 11 | 22 |
 | 2023-5653 | 56/5/3 | MAIN | 76 | 19 | 57 | 3 | 11 | 22 |
 | 2023-56B | 56/B | MAIN | 77 | 77 | 0 | 0 | 13 | 108 |
-| 2023C-56B | 56/B | COMPT | 79 | 79 | 0 | 2 | 12 | 0 |
+| 2023C-56B | 56/B | COMPT | 79 | 79 | 0 | 2 | 15 | 103 |
 | 2023C-56C1 | 56/C/1 | COMPT | 78 | 78 | 0 | 3 | 20 | 111 |
 | 2023C-56C2 | 56/C/2 | COMPT | 78 | 21 | 57 | 2 | 15 | 23 |
 | 2023C-56C3 | 56/C/3 | COMPT | 78 | 21 | 57 | 2 | 14 | 24 |
