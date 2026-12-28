@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5611-Q07A-iii,CH-09-003,H,"illustrate the Hoffmann bromamide degradation: one equation, amide with Br2 and KOH to the amine with one carbon fewer"
+T2-2022-5611-Q07B-i,CH-09-078,H,"structures of A, B, C from an alkyl halide: nitrile with KCN, amine with LiAlH4, alcohol with HNO2 (1/2 each); not 061, whose C is the isocyanide"
+T2-2022-5631-Q10-ii,CH-09-036,H,reason aniline gives no Friedel-Crafts reaction: salt formation with the Lewis acid AlCl3
+T2-2022-5651-Q09A-i,CH-09-005,H,"reason pKb of aniline is more than that of methylamine: lone pair delocalised over the ring by resonance, less available for protonation"
+T2-2022-56B5-Q01-i,CH-09-007,M,equation for the acetylation of aniline in pyridine to acetanilide; only the acylating agent differs (CH3COCl for the anhydride); CH-09-059 (acid chloride) is the other candidate but is for an alkyl amine
+T2-2022-56B5-Q01-ii,CH-09-042,H,"equation aniline with bromine water to 2,4,6-tribromoaniline; the product is asked, not the reason (084)"
+T2-2022C-5661-Q11-a,CH-09-014,H,reason Gabriel synthesis cannot give aromatic primary amines: aryl halides do not undergo nucleophilic substitution with the phthalimide anion
+T2-2022C-56B6-Q01-i,CH-09-058,H,"order of basic strength of aniline, p-nitroaniline and methylamine, decided by the ring substituent and resonance; CH-09-004 orders alkyl amines, ammonia and aniline with no substituted aniline"

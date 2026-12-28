@@ -26,3 +26,6 @@
 - T2-2022-5631-Q11B-i is typed CON; its scheme pays only the compound named (queue).
 - Aldehyde against methyl ketone, moved to 009 in S6-CH08-2022P where the scheme accepts other tests. Still on 078 because their schemes print iodoform and accept no other test: 2026-56B-Q31B-ii-I, 2025C-56BS-Q33A-ii-I, 2023C-56C1-Q34A-d2. Decide by the question asked: the same question carries one code whatever its scheme prints.
 - 2024-5621-Q32A-iii (ethanoic acid against ethanal, 078, other tests accepted) and its siblings may belong on 079, where 2023-5652-Q33B-i and 2023-5611-Q35B-i-2 sit.
+## Chapter 09
+- M-confidence rows of the sort: T2-2022-5621-Q12A-iv-II and T2-2022C-56B6-Q10A-iii (026); T2-2022-5621-Q12-iii (111, else 006); T2-2022C-56B6-Q01-i (058, else 004); T2-2022C-56B6-Q01-ii (004); T2-2022-5641-Q09A-i (059, else 007).
+- Many "identify A, B, C" chains each hold their own code (026, 041, 045, 061, 078, 090, 091, 097, 101, 105 to 108, 112 to 114): check that each chain really differs by a reaction.
