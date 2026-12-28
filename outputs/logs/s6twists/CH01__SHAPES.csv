@@ -19,12 +19,12 @@ CH-01-011,degree of dissociation of a solute in water,"the freezing point drop w
 CH-01-011,boiling point from the percentage associated or ionised,"the percentage dimerised or ionised, the molality or masses, and K_b",the boiling point of the solution,reversed,2026-5611-Q24 ; 2024-5611-Q31A-iii
 CH-01-011,van 't Hoff factor alone from the boiling point,"the molality, the boiling point of the solution and K_b",the van 't Hoff factor,straight,2026-5651-Q17A
 CH-01-014,why aquatic animals prefer cold water,that aquatic animals are more comfortable in cold water than in warm water,the reason,straight,2026C-56B7-Q17B-ii ; 2025-5661-Q17-d2 ; 2024-5641-Q32A-ii ; 2023-5612-Q26-b ; 2023-5631-Q25-a
-CH-01-015,statement of Henry's law,nothing but the name of the law,the statement of the law,straight,2026-5651-Q17B-d1 ; 2025-5661-Q17-d1 ; 2024-5651-Q32B-ii-d1 ; 2024C-56BS-Q17-d1 ; 2023-5611-Q19-d1
+CH-01-015,statement of Henry's law,only the name of the law,the statement of the law,straight,2026-5651-Q17B-d1 ; 2025-5661-Q17-d1 ; 2024-5651-Q32B-ii-d1 ; 2024C-56BS-Q17-d1 ; 2023-5611-Q19-d1
 CH-01-017,how temperature changes the Henry's law constant,the constant K_H and four statements on temperature,how K_H changes with temperature,straight,2026C-56B7-Q01 ; 2023-5621-Q07
 CH-01-017,which rise makes a gas less soluble,that the solubility of a gas in a liquid falls,"the factor whose increase causes it: pressure, volume, temperature or solute particles",reversed,2025-56B-Q11 ; 2023-5623-Q07
 CH-01-019,gas pressed into a smaller volume over its solution,"a gas and its solution in balance, in two figures; the pressure is raised by compressing the gas","whether the solubility rises or falls, and until which kind of equilibrium",straight,SQP2627-043-Q05
 CH-01-019,low oxygen in the blood at high altitude,that people living at high altitude have low oxygen in blood and tissues; no law is named,"the cause, from low or high pressure and temperature",disguised,2024-56B-Q01 ; 2023-5611-Q02
-CH-01-020,statement of Raoult's law for volatile components,nothing but the name of the law and volatile components,the statement of the law,straight,2026-56B-Q17-d1 ; 2025-5641-Q29A-b-i ; 2025-5662-Q17-d1 ; 2025-56B-Q33A-b-d1
+CH-01-020,statement of Raoult's law for volatile components,only the name of the law and volatile components,the statement of the law,straight,2026-56B-Q17-d1 ; 2025-5641-Q29A-b-i ; 2025-5662-Q17-d1 ; 2025-56B-Q33A-b-d1
 CH-01-025,why an azeotrope is not separated by distillation,"the word azeotrope, and that distillation does not separate or change it",the reason,straight,2026C-56B7-Q17B-i ; 2025-5673-Q17-b
 CH-01-025,"named mixture that will not separate, azeotrope not named","ethanol with water, or nitric acid with 32% water, not separated by fractional distillation",why it cannot be separated,disguised,SQP2627-043-Q28-II ; 2024C-56S1-Q30-a
 CH-01-027,deviation from the azeotrope's boiling point,that the azeotrope boils higher or lower than both its liquids,which deviation from Raoult's law it shows,straight,2026-5631-Q08 ; 2026-5632-Q10 ; 2025-56B-Q06 ; 2024-5621-Q08 ; 2024-5622-Q08 ; 2023-5622-Q07 ; 2023-5631-Q09
@@ -32,8 +32,8 @@ CH-01-028,behaviour of a named pair of liquids,the names of the two liquids,whic
 CH-01-028,total volume when acetone and chloroform are mixed,the volumes of acetone and chloroform mixed; the word deviation is not used,"whether the total volume is less than, equal to or more than the sum",disguised,2025-5663-Q08 ; 2024-5623-Q08
 CH-01-028,pair to be picked for a stated behaviour,"the behaviour: a maximum boiling azeotrope, or not an ideal solution",which of four pairs of liquids shows it,reversed,2024-5613-Q04 ; 2023-5633-Q10
 CH-01-029,measured total pressure against the Raoult's law value,"moles of the two liquids, their pure vapour pressures and the total vapour pressure",whether the solution is ideal or shows positive or negative deviation,straight,2026-5633-Q12 ; 2023-5651-Q07
-CH-01-030,two characteristics of an ideal solution,nothing but the name ideal solution,two characteristics,straight,2025-5641-Q29-c
-CH-01-030,definition of an ideal solution,nothing but the name ideal solution,the definition,straight,2025-56B-Q33B-b-i ; 2024-5641-Q32B-ii
+CH-01-030,two characteristics of an ideal solution,only the name ideal solution,two characteristics,straight,2025-5641-Q29-c
+CH-01-030,definition of an ideal solution,only the name ideal solution,the definition,straight,2025-56B-Q33B-b-i ; 2024-5641-Q32B-ii
 CH-01-030,characteristics asked without the word ideal,a solution that obeys Raoult's law at all concentrations; the word ideal is not used,two characteristics of it,disguised,2026-56B-Q17-d2
 CH-01-031,differences between ideal and non-ideal solutions,the two names,two differences between them,straight,2026-5651-Q31A-ii ; 2023-5611-Q26-a
 CH-01-032,both statements on ideal solutions true,a true assertion on zero heat and volume of mixing and a true reason on Raoult's law,whether both are true and the reason explains the assertion,straight,2024-5633-Q13
@@ -44,9 +44,9 @@ CH-01-034,why a raw mango shrivels in salt solution,that an unripe mango shrivel
 CH-01-035,"salt raises, methanol lowers the boiling point",that 1 mol of KCl or NaCl raises the boiling point of 1 litre of water and 1 mol of methanol lowers it,the explanation of both changes,straight,2026-5631-Q19 ; 2023C-56C1-Q32B-c
 CH-01-036,how salt clears snow from roads,that salt sprinkled on snow covered roads helps to clear them,"how it works, sometimes also the colligative property involved",straight,2026-5641-Q18B ; 2025-5651-Q22B-i ; 2023-5631-Q25-b
 CH-01-037,why a property is colligative,the name of the property: osmotic pressure or elevation of boiling point,why it is a colligative property,straight,2025-5621-Q29-c ; 2025C-56S1-Q32A-i-d2 ; 2024-56B-Q17-d2
-CH-01-039,definition of osmotic pressure,nothing but the name,the definition,straight,2026C-56B7-Q17A-d1 ; 2025-5663-Q17-d1 ; 2025-56B-Q33B-b-ii ; 2025C-56S1-Q32A-i-d1
+CH-01-039,definition of osmotic pressure,only the name,the definition,straight,2026C-56B7-Q17A-d1 ; 2025-5663-Q17-d1 ; 2025-56B-Q33B-b-ii ; 2025C-56S1-Q32A-i-d1
 CH-01-043,both true and the reason explains the change,glucose raises the boiling point or NaCl lowers the freezing point; reason: vapour pressure is lowered,whether both are true and the reason explains the assertion,straight,2025C-56BS-Q13 ; 2024-56B-Q15 ; 2023-5641-Q15 ; 2023-5642-Q15
-CH-01-043,"both true, but the reason does not explain",the assertion that boiling point elevation is colligative; reason: vapour pressure is lowered,whether the true reason is the explanation of the assertion,other,2023-5622-Q15
+CH-01-043,"both true, but the reason does not explain",the assertion that boiling point elevation is colligative; reason: vapour pressure is lowered,whether the true reason explains the assertion,other,2023-5622-Q15
 CH-01-043,reason says the vapour pressure is increased,NaCl lowers the freezing point; reason: the vapour pressure of the solution is increased,which of the two statements is false,find-the-error,2023-5643-Q15
 CH-01-046,vapour pressure of a solution of known strength,"the pure water vapour pressure and the masses, or the mass percentage, of urea or glucose",the vapour pressure of the solution,straight,2025-5621-Q22 ; 2024-5641-Q32A-iii ; 2023-5611-Q26-b
 CH-01-046,mole fraction of solute from the two vapour pressures,the vapour pressures of the solution and of pure water,the mole fraction of the solute,reversed,2023C-56C1-Q32A-c
@@ -70,13 +70,13 @@ CH-01-056,value of the factor for a fully dissociated salt,the formula of KCl or
 CH-01-056,hydrated salt: crystal water is not counted,"the formula with its water of crystallisation (CaCl2.6H2O or Na2SO4.10H2O), complete dissociation",the value of the van 't Hoff factor,condition-changed,2025C-56S1-Q08 ; 2024-5651-Q12 ; 2023-5643-Q01
 CH-01-056,value for complete joining into dimers or tetramers,that the compound fully dimerises or tetramerises in an organic solvent,the value of the van 't Hoff factor,condition-changed,2023-5641-Q01 ; 2023-5642-Q01
 CH-01-056,"factor above or below one, no value asked",only that the electrolyte dissociates or associates,whether the factor is greater or less than one,straight,2026-56B-Q02 ; 2024-5611-Q04 ; 2023-56B-Q01
-CH-01-058,definition of an azeotrope,nothing but the name,the definition,straight,2025-5611-Q17B-d1 ; 2025C-56BS-Q17-d1 ; 2023-5641-Q20B-d1
+CH-01-058,definition of an azeotrope,only the name,the definition,straight,2025-5611-Q17B-d1 ; 2025C-56BS-Q17-d1 ; 2023-5641-Q20B-d1
 CH-01-059,azeotrope type from the type of deviation,positive or negative deviation from Raoult's law,"the type of azeotrope, sometimes with an example",straight,2025-5611-Q17B-d2 ; 2025-5671-Q17-d2 ; 2025-5672-Q17-d2 ; 2025C-56BS-Q17-d2 ; 2023-5641-Q20B-d2
 CH-01-059,azeotrope type from a named pair of liquids,the names of the two liquids; the deviation has to be found first,"the type of azeotrope, sometimes with the reason",extra-step,2026-5651-Q31B-ii ; 2024-5631-Q17B-d2
-CH-01-060,definition of reverse osmosis,nothing but the name,the definition,straight,2025-5621-Q29-a-d1 ; 2024-5641-Q32A-i
-CH-01-061,a use of reverse osmosis,nothing but the name reverse osmosis,one application,straight,2025-5651-Q22B-iii
+CH-01-060,definition of reverse osmosis,only the name,the definition,straight,2025-5621-Q29-a-d1 ; 2024-5641-Q32A-i
+CH-01-061,a use of reverse osmosis,only the name reverse osmosis,one application,straight,2025-5651-Q22B-iii
 CH-01-061,phenomenon behind desalination,the use: desalination of sea water,the name of the phenomenon,reversed,2026-5621-Q29-c
-CH-01-063,applications of Henry's law,nothing but the name of the law,one or two applications,straight,2024-5651-Q32B-ii-d2 ; 2024C-56BS-Q17-d2 ; 2023-5611-Q19-d2
+CH-01-063,applications of Henry's law,only the name of the law,one or two applications,straight,2024-5651-Q32B-ii-d2 ; 2024C-56BS-Q17-d2 ; 2023-5611-Q19-d2
 CH-01-072,what isotonic solutions share,the word isotonic and four properties,which property is the same,straight,2024-5651-Q06 ; 2023-5632-Q10
 CH-01-077,factor above or below one for a named acid in benzene,ethanoic acid dissolved in benzene,whether the van 't Hoff factor is less or greater than one,straight,2024-5641-Q32B-i
 CH-01-077,why the factor is close to 0.5,"ethanoic acid in benzene and its van 't Hoff factor, close to 0.5",the reason for this value,reason-asked,2023-5651-Q33B-i

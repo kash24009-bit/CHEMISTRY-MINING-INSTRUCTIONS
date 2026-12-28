@@ -1,0 +1,13 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-02-002,2026-5611-Q23A-ii,straight,"gives two standard electrode potentials and asks which metal reacts with dilute acid; a direct comparison, here against hydrogen at zero, which the question leaves unsaid"
+2,CH-02-003,2026-5621-Q23 ; 2025-5611-Q31A-a ; 2025-5671-Q33A-i ; 2025C-56BS-Q32A-i ; 2024-5641-Q23 ; 2023-5631-Q35-a ; 2023-5651-Q19B ; T2-2022-5631-Q05B ; T2-2022-5642-Q10,condition-changed,"one half-cell is a hydrogen gas electrode in place of the usual second metal, so E0 is zero there and the squared H+ concentration and gas pressure enter the quotient"
+3,CH-02-024,2025-5641-Q01 ; 2025-5642-Q09,straight,"gives a running cell reaction and asks how the voltage changes as product ions build up, as the demand says; the comparison item gives the rise in EMF and asks the change"
+4,CH-02-026,2026C-56B7-Q33A-ii ; 2025-5671-Q33B-ii ; 2024C-56S1-Q32B-ii ; 2023-5613-Q20A ; T2-2022C-56B6-Q12A-iv,straight,"gives the cell or its E0 values and asks the standard Gibbs energy from -nFE0, the usual direction"
+5,CH-02-026,T2-2022-5611-Q11-a,reversed,gives the standard Gibbs energy and asks E0 of the cell; the usual form gives E0 and asks the Gibbs energy
+6,CH-02-060,2026-5631-Q10,condition-changed,"the sodium chloride solution is very dilute, a changed condition that bears on the anode product; the usual items take an ordinary or concentrated solution"
+7,CH-02-077,2025-5643-Q19-d2,disguised,"the fuel cell is not named, only described as the cell used in the Apollo programme; the student must see which cell it is before giving its advantage"
+8,CH-02-078,2025-5621-Q32B-a-ii ; 2025-5641-Q19-d1 ; 2025C-56BS-Q32A-ii-d1 ; 2025C-56S1-Q19A-d1 ; 2024-5653-Q18-b ; 2023-5621-Q20B-d1 ; 2023-5631-Q21A-d1 ; 2023-56B-Q20B-d1,straight,"asks for the definition of a fuel cell by name, the usual and commonest form"
+9,CH-02-080,2023C-56C3-Q23-b,straight,"asks for two fuels used in fuel cells with no exclusion, the plain form of the skeleton"
+10,CH-02-091,2024C-56BS-Q30-a,straight,gives a positive E0 and asks whether the reaction is spontaneous; the comparison item gives spontaneity and asks the signs
+11,CH-02-094,2023C-56B-Q03,reversed,"asks for the cell that is not rechargeable, the opposite of the usual pick of the secondary cell"
+12,CH-02-123,2025-5671-Q33B-iii-d2 ; 2023C-56C2-Q23-a,straight,only shape of the pattern: why a mercury cell is better than a dry cell

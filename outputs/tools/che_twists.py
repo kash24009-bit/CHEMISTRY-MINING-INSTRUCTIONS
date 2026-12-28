@@ -76,6 +76,21 @@ def ref(r):
     return f"{r['year']}{' compartment' if r['exam'] == 'COMPT' else ''} {r['paper_code']} Q{int(r['q_no'])}"
 
 
+def places(R, keep):
+    """The newest `keep` questions, grouped by year: 2026 56/1/1 Q3, 56/2/1 Q4; 2025C 56/S/1 Q2; +3 more (a shared passage counts once)."""
+    seen = []
+    for r in R:
+        y = f"{r['year']} sample paper" if r["exam"] == "SQP" else f"{r['year']}{'C' if r['exam'] == 'COMPT' else ''}"
+        x = (y, f"Q{int(r['q_no'])}" if r["exam"] == "SQP" else f"{r['paper_code']} Q{int(r['q_no'])}")
+        if x not in seen:
+            seen.append(x)
+    g = defaultdict(list)
+    for y, q in seen[:keep]:
+        g[y].append(q)
+    out = [f"{y} {', '.join(q)}" for y, q in g.items()]
+    return "; ".join(out + ([f"+{len(seen) - keep}"] if len(seen) > keep else []))
+
+
 def marks(r):
     return r["marks_part"] or (f"in {r['q_marks_printed']}" if r["q_marks_printed"] else "")
 
@@ -214,29 +229,22 @@ def build():
         for c in sorted(by):
             by[c].sort(key=lambda d: okey(inst[d["_ids"][0]]))
             rows += by[c]
-        for keep in (6, 4, 3, 2, 1):
+        for turned, plain in ((99, 99), (99, 8), (99, 6), (99, 4), (99, 3), (99, 2), (99, 1), (8, 1), (5, 1), (3, 1), (2, 1), (1, 1)):
             o = [f"# Chemistry 2027 · Chapter {cc} {names.get(cc, '')} · how the board has reshaped each pattern", "",
                  f"{len(by)} patterns asked in two or more board years, {sum(len(v) for v in by.values())} shapes, newest first. "
-                 "Each line: twist; what is given; what is asked; where (year, paper, question; compartment named). "
-                 "It shows what the board has done, not what it will do.", ""]
+                 "Each line: twist: what is given → what is asked (where: year, paper, question; C = compartment; +n = n more, all in CHE-TWISTS.csv). "
+                 "It shows what the board has done, not what it will do."]
             for c in sorted(by):
-                o.append(f"**{reg[c]['name']}** [{c}]")
+                o += ["", f"**{reg[c]['name']}** [{c}]"]
                 for d in by[c]:
-                    seen, refs = set(), []
-                    for i in d["_ids"]:
-                        x = ref(inst[i])
-                        if x not in seen:
-                            seen.add(x)
-                            refs.append(x)
-                    more = f"; {len(refs) - keep} more" if len(refs) > keep else ""
-                    o.append(f"- {d['twist']}: {d['what is given']} → {d['what is asked']} ({'; '.join(refs[:keep])}{more})")
-                o.append("")
-            t = "\n".join(o)
+                    w = places([inst[i] for i in d["_ids"]], plain if d["twist"] == "straight" else turned)
+                    o.append(f"- {d['twist']}: {d['what is given']} → {d['what is asked']} ({w})")
+            t = "\n".join(o) + "\n"
             if len(t.encode("utf-8")) < CAP:
                 break
         os.makedirs(PAGES, exist_ok=True)
         open(os.path.join(PAGES, f"CH{cc}-TWISTS.md"), "w", encoding="utf-8").write(t)
-        print(f"CH{cc}-TWISTS.md {len(t.encode('utf-8'))} bytes · {len(by)} patterns · {sum(len(v) for v in by.values())} shapes · up to {keep} references a line")
+        print(f"CH{cc}-TWISTS.md {len(t.encode('utf-8'))} bytes · {len(by)} patterns · {sum(len(v) for v in by.values())} shapes · up to {plain} places on a straight line, {turned} on a turned one")
     with open(REPORT, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, FULL, lineterminator="\n", extrasaction="ignore")
         w.writeheader()

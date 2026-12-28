@@ -1,0 +1,12 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-03-003,2023-5632-Q24,condition-changed,"no pair of experiments changes F2 alone: from 2 to 3 both concentrations double, so the usual one-at-a-time comparison does not hold for F2"
+2,CH-03-005,2026-5621-Q17A ; 2025-5641-Q33A-i ; 2024-5653-Q21,straight,"gives two concentrations or a percentage with the time and asks k straight from the skeleton's formula line, with no second stage"
+3,CH-03-008,2025-5661-Q18-b ; T2-2022-5651-Q04-b,condition-changed,"the slope is asked for a plot of log([R]0/[R]) against time, so it is k/2.303 and positive, not the usual -k of a concentration or ln plot"
+4,CH-03-023,2024-56B-Q29B-c ; 2023-5611-Q31A-iii-1 ; 2023-5613-Q31A-iii-1,straight,"names zero order and asks its meaning, or what happens to the rate, the commonest form of the pattern"
+5,CH-03-023,2026-5641-Q17-a,reversed,gives the property (rate independent of concentration) and asks which order shows it; the commonest form names zero order and asks the property
+6,CH-03-026,2026C-56B7-Q04 ; 2024C-56S1-Q09,condition-changed,"the rate factor is not a whole-number power of the concentration factor (8 for 4 times, 2 for 4 times), so the order is fractional"
+7,CH-03-033,2025-5611-Q29-a-i,straight,"asks for the definition itself, as the title and skeleton say; the comparison item gives a mechanism and asks which step it is"
+8,CH-03-045,2026-5611-Q22 ; 2023-5641-Q30,straight,"total pressure data for a gas giving two moles of products from one, the simplest and commonest pressure table"
+9,CH-03-051,2026-56B-Q14 ; 2024-5633-Q14,find-the-error,one of the two statements has its direction turned false (increase and decrease swapped); spotting the false one decides the key
+10,CH-03-070,2024-56B-Q29-a ; 2023-5611-Q31B-iii-1 ; 2023-5613-Q31B-iii-1 ; T2-2022-5631-Q12-b ; T2-2022-5641-Q12-i,straight,only shape of the pattern: add the powers in a given rate law
+11,CH-03-073,2023-5642-Q10,extra-step,"does not ask the expression but what happens to the half-life when the initial concentration is cut to one-fourth, so the expression is recalled and then used as a proportion"

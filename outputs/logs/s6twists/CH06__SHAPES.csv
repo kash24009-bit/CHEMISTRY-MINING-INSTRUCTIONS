@@ -18,8 +18,8 @@ CH-06-010,a second reason wanted as well,"the same low reactivity of haloarenes,
 CH-06-010,the short C-Cl bond to be explained,that the C-Cl bond is shorter in chlorobenzene than in methyl chloride; no reaction is named,"the reason, by the same resonance and sp2 carbon",disguised,2025-5651-Q25-a
 CH-06-011,products of chlorobenzene with an electrophile,"chlorobenzene with CH3Cl or CH3COCl and anhydrous AlCl3, or with hot conc. H2SO4",the products or the equation,straight,2026-56B-Q20-b ; 2026C-5671-Q26-b ; 2026C-5672-Q26-b ; 2025-5663-Q19-b ; 2023-5631-Q31B-iii-2 ; 2023-5652-Q22-b
 CH-06-012,product with NaI in dry acetone or with AgF,"a methyl or ethyl halide with NaI in acetone, or with silver fluoride",what is formed,straight,2025C-56S1-Q25B-ii ; 2025C-56S1-Q25B-iii ; 2025C-56S3-Q26B-ii ; 2025C-56S3-Q26B-iii ; 2023-5611-Q27-a
-CH-06-012,Finkelstein reaction explained from its name,nothing but the name of the reaction,"the reaction, with its reagents and product",straight,2026C-5673-Q26-b
-CH-06-012,iodide to be made from the chloride,1-chlorobutane as the start and 1-iodobutane as the product,"the equation, with the reagent",reversed,2023-5631-Q31A-iii-1
+CH-06-012,Finkelstein reaction explained from its name,only the name of the reaction,"the reaction, with its reagents and product",straight,2026C-5673-Q26-b
+CH-06-012,iodide to be made from the chloride,1-chlorobutane to 1-iodobutane,"the equation, with the reagent",reversed,2023-5631-Q31A-iii-1
 CH-06-013,why chloroform is kept in closed dark bottles,that chloroform is stored in closed or airtight dark coloured bottles,the reason,straight,2026-5631-Q26-c ; 2026-5651-Q33A-i-III ; 2024-5631-Q20-b ; 2023-5641-Q27-c ; 2023-56B-Q29-c ; 2023C-56C1-Q30A-iii
 CH-06-014,terminal alkene to the 1-iodoalkane,"propene or but-1-ene as the start, the 1-iodoalkane as the target",the steps with their reagents,straight,2025-5611-Q26B-b ; 2023-5631-Q31A-iii-2
 CH-06-015,name of a printed or drawn structure from four,"a para ring drawn, or the formula of a branched bromide, with four names",the correct IUPAC name,straight,2025-5621-Q07 ; 2024C-56S1-Q07
@@ -36,7 +36,7 @@ CH-06-024,"equation given, both products to be found",the equation CH3Cl + NaI i
 CH-06-024,equation that is a halogen exchange,"the kind of reaction, halogen exchange, and four equations",the equation of that kind,reversed,2023C-56C1-Q02
 CH-06-025,product of halides with sodium in dry ether,"an alkyl chloride, chlorobenzene or both, with Na in dry ether",the coupled product,straight,2026-5623-Q21-a ; 2026-5642-Q21-a ; 2026-5651-Q33B-ii-I ; 2026C-5671-Q21-a ; 2024-5631-Q25-b ; 2024-56B-Q26-c ; 2023-56B-Q23-b ; 2023C-56B-Q23-a
 CH-06-025,halide found from its coupled product,"the formula C4H9Br and the product 2,5-dimethylhexane",the isomer that gives this product,reversed,2026-5631-Q17-b
-CH-06-025,reagent found for chlorobenzene to biphenyl,chlorobenzene as the start and biphenyl as the product,how it is done,reversed,2025-5611-Q26B-a
+CH-06-025,reagent found for chlorobenzene to biphenyl,chlorobenzene to biphenyl,how it is done,reversed,2025-5611-Q26B-a
 CH-06-026,product from the halides and sodium,chlorobenzene and methyl chloride with Na in dry ether,the major product,straight,2025C-56BS-Q10
 CH-06-026,name of the reaction,that an alkyl halide and sodium form an alkane,the name of the reaction,straight,2026C-56B7-Q11
 CH-06-026,reagents for a one step conversion,"chlorobenzene as the start, toluene or diphenyl as the product",the reagents,reversed,2025-5662-Q02 ; 2025-5663-Q02
@@ -65,13 +65,13 @@ CH-06-037,mechanism told from the signs of rotation,(-)-2-bromohexane with NaOH 
 CH-06-039,type of reaction from the medium and the product,"an alkyl halide to an alcohol by aqueous NaOH, or to an alkene by alcoholic KOH",the type of reaction,straight,2025-56B-Q04 ; 2023-5621-Q01
 CH-06-040,only one alkene can form,"a halide that can lose HX in one way only, with alcoholic KOH",the alkene,straight,2026-5643-Q21-a ; 2026-56B-Q20-a ; 2024-5641-Q27-c ; 2024-56B-Q26-d ; 2023-5611-Q27-c ; 2023-5613-Q22-a ; 2023-5631-Q31B-iii-1 ; 2023-56B-Q23-a
 CH-06-040,"two alkenes can form, the major one chosen","2-bromobutane, 2-bromopentane or 1-bromo-1-methylcyclohexane with alcoholic KOH or ""dehydrohalogenation""",the major alkene,extra-step,2026-5623-Q21-b ; 2026-5641-Q28-b ; 2026-5651-Q33B-i-II ; 2023-56B-Q29-d ; 2023C-56C1-Q30B-i
-CH-06-040,reagent found for bromide to alkene,2-bromobutane as the start and but-2-ene as the product,how it is done,reversed,2025-5611-Q26B-c
+CH-06-040,reagent found for bromide to alkene,2-bromobutane to but-2-ene,how it is done,reversed,2025-5611-Q26B-c
 CH-06-041,"why alcohol in water, alkene in alcohol",that aqueous KOH gives alcohols and alcoholic KOH gives alkenes,the reason for both,straight,2026C-5672-Q26-a ; 2024-5611-Q20B-ii
 CH-06-042,why KCN and AgCN give different products,"both reagents and both products, a cyanide with KCN and an isocyanide with AgCN",the reason for both,straight,2026-5633-Q28-a ; 2026C-5671-Q26-a ; 2025-5623-Q21-b
 CH-06-042,why AgCN gives an isocyanide,"only silver cyanide and its product, the isocyanide",the reason,straight,2025-5641-Q22A-ii ; 2024-5651-Q26-a
 CH-06-042,"products X and Y to be found, then the reason",1-chloropropane with AgCN and with KCN; the products are only X and Y,"X and Y, with the reason",extra-step,SQP2627-043-Q27A-II
 CH-06-042,one cyanide that gives both products,that NaCN gives both a cyanide and an isocyanide,"the reason, that the cyanide ion has two attacking ends",condition-changed,2024-5652-Q28-a
-CH-06-043,definition of an ambident nucleophile,nothing but the term,"the definition, mostly with an example",straight,2026-5651-Q33A-ii-I ; 2023C-56B-Q29-d ; 2023C-56C1-Q21B-ii-d1 ; 2023C-56C1-Q21B-ii-d2
+CH-06-043,definition of an ambident nucleophile,only the term,"the definition, mostly with an example",straight,2026-5651-Q33A-ii-I ; 2023C-56B-Q29-d ; 2023C-56C1-Q21B-ii-d1 ; 2023C-56C1-Q21B-ii-d2
 CH-06-046,why Grignard reagents are kept dry,that Grignard reagents are prepared under anhydrous conditions,the reason,straight,2026-5633-Q28-c ; 2025-5651-Q25-b ; 2024-5611-Q20B-i
 CH-06-047,bromobenzene with magnesium in dry ether,"bromobenzene, Mg and dry ether",what is formed,straight,2025C-56BS-Q26-a ; 2023-5631-Q31-i
 CH-06-048,A and B worked forward from the start,the starting compound and the reagents of two steps,A and B,straight,2025-5641-Q22B-ii ; 2023-5611-Q22-a ; 2023-5611-Q22-b ; 2023-5612-Q27-a ; 2023-5621-Q27-d
@@ -84,7 +84,7 @@ CH-06-051,"wedge drawings, some with deuterium","four molecules drawn with wedge
 CH-06-051,starred carbon in printed formulas,"four formulas, each with one carbon starred",the one whose starred carbon is a chiral centre,data-form,2023-5651-Q01
 CH-06-052,property that enantiomers do not share,four statements that enantiomers have the same property,the one that is not true,straight,2026-5611-Q09 ; 2023-5631-Q01
 CH-06-053,"nucleophilic attack, one statement turned false",an assertion or a reason that misstates how easily chlorobenzene reacts or how strong its C-Cl bond is,"the code, by finding the false statement",find-the-error,2025-56B-Q16 ; 2023-5623-Q18
-CH-06-053,"electrophilic attack, the reason does not explain",chlorobenzene resists electrophiles as assertion; double bond character of C-Cl as reason,whether the true reason is the explanation of the assertion,condition-changed,2023-5622-Q16
+CH-06-053,"electrophilic attack, the reason does not explain",chlorobenzene resists electrophiles as assertion; double bond character of C-Cl as reason,whether the true reason explains the assertion,condition-changed,2023-5622-Q16
 CH-06-054,least reactive of four halides,"four chlorides, one of them with Cl on the benzene ring",the least reactive with nucleophiles,straight,2026-5631-Q01
 CH-06-054,"two chlorines in one molecule, only one reacts","a ring with Cl on it and CH2Cl para to it, with KCN; nothing says that the ring Cl resists",the major product,disguised,2024-5631-Q04
 CH-06-055,why nitro groups raise the reactivity,that ortho or para nitro groups make a haloarene react faster with nucleophiles,the reason,straight,2025-5671-Q20-d2 ; 2024-5633-Q21-b ; 2024-5641-Q27-b ; 2023-56B-Q29-a
@@ -94,11 +94,11 @@ CH-06-055,"nitro or methoxy, which one helps","chlorobenzene to phenol at 623 K 
 CH-06-056,product of a nitro chlorobenzene with NaOH or water,"p-nitro-, 2,4-dinitro- or 2,4,6-trinitrochlorobenzene with NaOH then acid, or with warm water",the phenol formed,straight,2026-5641-Q21-a ; 2025C-56BS-Q26-c ; 2024-5623-Q17-b ; 2024-56B-Q19-b ; 2024-56B-Q26-b ; 2023-5611-Q27-b ; 2023-5613-Q22-b
 CH-06-059,why chlorine directs to ortho and para,that chlorine withdraws electrons yet directs electrophiles to ortho and para,the reason,straight,2026-5631-Q26-a ; 2026-5641-Q28-c ; 2026-5651-Q33B-i-III ; 2024-5621-Q25-a
 CH-06-060,poisonous gas from chloroform,"chloroform with air and sunlight, and four gases",the gas formed,straight,2026-5641-Q01 ; 2026-56B-Q08 ; 2024-5651-Q04 ; 2023-5623-Q01
-CH-06-062,definition of a racemic mixture,nothing but the term,the definition,straight,2026-5621-Q26-b ; 2026-5651-Q33A-ii-II ; 2026C-56B7-Q26-a-ii ; 2025-5621-Q26-a-ii ; 2024C-56BS-Q26-a
+CH-06-062,definition of a racemic mixture,only the term,the definition,straight,2026-5621-Q26-b ; 2026-5651-Q33A-ii-II ; 2026C-56B7-Q26-a-ii ; 2025-5621-Q26-a-ii ; 2024C-56BS-Q26-a
 CH-06-062,why a racemic mixture is optically inactive,"the term, and that it is optically inactive",the reason,reason-asked,2024-5621-Q25-b
 CH-06-062,racemic mixture known only by the sign (+/-),(+/-)-butan-2-ol with its chiral carbon; the word racemic is not used,why it is optically inactive,disguised,2023-5641-Q27-b ; 2023-56B-Q29-b
-CH-06-065,definition of racemisation,nothing but the term,the definition,straight,2026-5623-Q26-b ; 2025-56B-Q28-d1
-CH-06-066,definition of enantiomers,nothing but the term,the definition,straight,2026C-56B7-Q26-a-i ; 2025-5621-Q26-a-i ; 2024C-56BS-Q26-c ; 2023C-56C1-Q30A-ii
-CH-06-073,inversion with the transition state as reason,inversion in the hydrolysis of 1-bromobutane; reason: SN2 through a transition state,the code for the assertion and the reason,straight,2024-5653-Q16
+CH-06-065,definition of racemisation,only the term,the definition,straight,2026-5623-Q26-b ; 2025-56B-Q28-d1
+CH-06-066,definition of enantiomers,only the term,the definition,straight,2026C-56B7-Q26-a-i ; 2025-5621-Q26-a-i ; 2024C-56BS-Q26-c ; 2023C-56C1-Q30A-ii
+CH-06-073,inversion with the transition state as reason,inversion in the hydrolysis of 1-bromobutane; reason: SN2 through a transition state,the assertion-reason code,straight,2024-5653-Q16
 CH-06-073,inversion with a carbocation as false reason,inversion in SN2 as a true assertion; reason: a carbocation is formed,"the code, by finding the false reason",find-the-error,2024-5651-Q15
-CH-06-073,"both true, but the reason does not explain",a mixture of enantiomers from an optically active halide; reason: SN2 goes with inversion,whether the true reason is the explanation of the assertion,other,2023-56B-Q17
+CH-06-073,"both true, but the reason does not explain",a mixture of enantiomers from an optically active halide; reason: SN2 goes with inversion,whether the true reason explains the assertion,other,2023-56B-Q17

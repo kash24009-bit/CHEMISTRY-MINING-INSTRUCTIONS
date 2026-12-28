@@ -1,0 +1,16 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-08-005,2026-5611-Q31B-ii ; 2026-5621-Q31A-b-i ; 2026-5631-Q32B-iii ; 2026C-5671-Q30A-b-i ; 2025-56B-Q32A-b-ii ; 2025C-56BS-Q33B-ii-II ; 2024-5621-Q32B-ii ; 2023-5621-Q31A-c-i ; 2023-5631-Q34B-ii-2 ; T2-2022-5623-Q04B-i ; T2-2022-5632-Q01-i ; T2-2022-5651-Q02-a ; T2-2022C-56B6-Q11-a,straight,Aliphatic aldehydes and ketones to be ordered: the commonest form
+2,CH-08-005,2024-5651-Q33B-ii-1 ; T2-2022-5611-Q12-a ; T2-2022-5641-Q01-i ; T2-2022-5643-Q08-i ; T2-2022-56B5-Q12-ii,condition-changed,"An aryl carbonyl compound (benzaldehyde or acetophenone) is put in the list, so resonance must be weighed as well as alkyl groups"
+3,CH-08-008,2026-5631-Q32B-v ; 2025C-56BS-Q33A-i-II ; 2024-5611-Q21-a ; 2024-5613-Q20-b ; 2024C-56BS-Q20-b ; 2024C-56S1-Q33A-i-III ; 2023-5613-Q29B-ii ; T2-2022-5623-Q01-ii ; T2-2022-5631-Q09B-ii,straight,"Carbonyl compound and Zn(Hg)/conc. HCl given, hydrocarbon or equation asked: the commonest form"
+4,CH-08-010,2026-5641-Q32A-iii ; 2025C-56BS-Q33B-ii-I ; 2024-5631-Q32B-ii-1 ; 2023-5631-Q34B-ii-1 ; T2-2022-5623-Q04B-ii ; T2-2022-5632-Q01-ii ; T2-2022-5653-Q02-a ; T2-2022C-5661-Q03-a ; T2-2022C-5662-Q03-a,straight,"Acids with different groups on the alpha carbon, or none, to be ordered: the commonest form"
+5,CH-08-010,2026-5651-Q28A-i ; 2024C-56S1-Q33A-ii-I ; T2-2022-5641-Q01-ii ; T2-2022-5643-Q08-ii,condition-changed,"The substituent stays the same (Br) and its distance from COOH changes, instead of the kind of substituent"
+6,CH-08-016,2026-5631-Q32B-iv ; 2025-5621-Q27A-b ; 2025-5671-Q32A-ii-II ; T2-2022-5621-Q10A-ii,straight,"Named reaction given, its equation asked: the commonest form"
+7,CH-08-034,2026-5621-Q31A-a-i ; 2024C-56S1-Q33B-ii-I,straight,"Only shape: ketone and alkene given, the two-step conversion asked"
+8,CH-08-038,2026C-56B7-Q27-c,data-form,"Only the name of the reaction is given and it is to be explained in words, instead of the usual conversion of a methyl ketone to an acid"
+9,CH-08-038,2025-56B-Q32A-a-iii ; T2-2022-5611-Q09-iii,extra-step,"The ketone is not given; it must first be worked out from its formula and tests, then its iodoform products written"
+10,CH-08-040,2026C-5671-Q30-a,straight,"List given, aldol and Cannizzaro compounds both to be picked, as the demand describes"
+11,CH-08-046,2026-56B-Q31A-ii ; 2025-5671-Q32B-ii ; 2025C-56S1-Q28-c ; 2024-5631-Q32B-i-1 ; T2-2022-56B5-Q10A-i,straight,"Only shape: fact on semicarbazide given, reason asked, which is the pattern itself"
+12,CH-08-047,T2-2022-5642-Q03-i,reason-asked,"That benzaldehyde is less reactive is given and only the reason is asked, where the usual form asks which way it goes and why"
+13,CH-08-056,2025-5671-Q32A-i-II ; 2023-5631-Q34A-i-3,combined,The Tollens' test clue is joined to optical activity: the aldehyde must also have a chiral carbon
+14,CH-08-059,2025-5641-Q31B-i-I ; 2024-5631-Q32A-i-1 ; T2-2022-5611-Q12B-d-i,reversed,"KMnO4-KOH then acid, usually the answer, is given and the benzoic acid, usually given in the conversion, is asked"
+15,CH-08-077,2026-5651-Q27-c ; 2026-56B-Q28-c ; 2025-5611-Q33A-a-ii ; 2023-5621-Q24-b,disguised,Only acid or salt and hydrocarbon are given as a conversion; decarboxylation is not named and must be seen from the lost carbon

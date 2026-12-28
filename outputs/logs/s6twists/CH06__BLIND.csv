@@ -1,0 +1,12 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-06-002,2026-5642-Q21-b ; 2026C-5673-Q21-b ; 2025-5611-Q26A-c ; 2025-5662-Q21-a,straight,"Only shape: alcohol with a phenolic OH plus HX or SOCl2 given, halide drawn, as the skeleton says"
+2,CH-06-004,2026-5611-Q28-c,disguised,"X and Y are told apart only by their rate laws; SN1/SN2 is not named and must be seen before inversion is judged, where the usual form lists two halides"
+3,CH-06-007,2026-5621-Q21-b ; 2025C-56BS-Q26-b ; 2025C-56S1-Q25B-i ; 2025C-56S3-Q26B-i ; 2024-5642-Q27-c ; 2024-5643-Q27-c ; 2024-56B-Q26-a,straight,"Halide and nucleophile given, product asked: the usual and commonest form"
+4,CH-06-016,2026-5651-Q33A-i-II,straight,"Compound given, type of its halogen asked, as the skeleton says (the other question names the type and asks the compound)"
+5,CH-06-024,2025-5672-Q07 ; 2025-56B-Q09 ; 2025C-56BS-Q09 ; 2023-5611-Q09,straight,"Halide to be made is given, name of the reaction asked: the commonest form"
+6,CH-06-024,2023C-56C1-Q02,reversed,"The class of reaction (halogen exchange) is given and its equation is asked, where the usual form gives the product and asks the reaction"
+7,CH-06-026,2026C-56B7-Q11,straight,"Reactants and product given in words, name Wurtz reaction asked: plain recall of the coupling"
+8,CH-06-041,2026C-5672-Q26-a ; 2024-5611-Q20B-ii,straight,"Only shape: the two products are stated and the explanation is asked, which is the pattern itself"
+9,CH-06-043,2026-5651-Q33A-ii-I ; 2023C-56B-Q29-d ; 2023C-56C1-Q21B-ii-d1 ; 2023C-56C1-Q21B-ii-d2,straight,"Only shape: definition asked, with an example in some"
+10,CH-06-050,2023-5641-Q19,straight,"Formula, elimination and hydrogenation clues given, structures of A, B, C asked, as the skeleton says"
+11,CH-06-054,2024-5631-Q04,disguised,Asks the product of 4-chlorobenzyl chloride with KCN; that the ring halogen does not react is not named and the student must see it

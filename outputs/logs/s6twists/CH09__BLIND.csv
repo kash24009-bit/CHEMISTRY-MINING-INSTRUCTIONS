@@ -1,0 +1,13 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-09-003,2026C-5671-Q33B-i-III ; 2026C-56B7-Q28-b ; 2025-56B-Q20B-ii ; 2023-56B-Q31A-iii-1,straight,"Amide with Br2 and alkali (or NaOBr) given, amine asked: the equation the skeleton describes, without the reaction name"
+2,CH-09-005,2023-56B-Q31-i,extra-step,Which amine is the stronger base must be decided first and then the reason given; the usual form states the order and asks only the reason
+3,CH-09-007,2026C-5671-Q33B-i-I ; 2023C-56B-Q30-c ; T2-2022-5641-Q09A-i ; T2-2022-56B5-Q01-i,straight,"Amine and acid chloride given, equation or product asked, as the skeleton says and the commonest form"
+4,CH-09-009,2026C-56B7-Q28-c ; 2024-5651-Q19B-ii ; 2024C-56S2-Q22-c ; 2023-5651-Q24B-i ; 2023-56B-Q31A-iii-2,reversed,"The reagent, usually the answer, is given and the product of the diazonium salt, usually given, is asked"
+5,CH-09-020,2026-56B-Q11 ; 2023-5611-Q11,reversed,"The amide, usually the answer for the named reaction, is given with the reagents and the amine formed is asked"
+6,CH-09-020,2026-5641-Q12,extra-step,"Asks the form in which the carbonyl carbon is lost (carbonate), so the equation must be completed beyond the amine"
+7,CH-09-034,2023-5641-Q18,combined,"The effect of acetylation is joined to the monobromination of aniline, instead of the usual comparison of basicity"
+8,CH-09-041,2026-5633-Q25-a ; 2025-5651-Q32B-iii-II ; 2025-5661-Q28-a,straight,Only shape: aniline to sulphanilic acid with the equation
+9,CH-09-052,2026-5651-Q06 ; 2025-5661-Q06,straight,Only shape: formula of Hinsberg reagent asked
+10,CH-09-054,2025-5662-Q07,extra-step,"Asks the gas given off (N2) and not the usual alcohol, so the reaction must be completed to its other product"
+11,CH-09-069,2025-56B-Q10 ; 2023-5632-Q04,reversed,"The reagent (water, hydrolysis) is given and the product phenol is asked, where the usual form gives the product and asks the reagent"
+12,CH-09-078,2024-5631-Q28-a ; 2023-5631-Q27A-ii ; T2-2022-5611-Q07B-i,straight,"Only shape: halide, KCN, LiAlH4, HNO2 chain given, A, B, C asked"

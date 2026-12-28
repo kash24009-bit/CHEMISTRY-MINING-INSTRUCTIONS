@@ -1,0 +1,2 @@
+n,code,instance_ids,first,blind,blind_reason,ruling,reason
+11,CH-03-073,2023-5642-Q10,condition-changed,extra-step,"does not ask the expression but what happens to the half-life when the initial concentration is cut to one-fourth, so the expression is recalled and then used as a proportion",condition-changed,the change in the starting concentration is the changed condition; the half-life expression is still the only step
