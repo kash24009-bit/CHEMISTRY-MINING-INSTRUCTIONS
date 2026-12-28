@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T06:56:17Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T07:02:08Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-0656-22708r.json](vault/CHE-VAULT-B07-20261228-0656-22708r.json) · 22708 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-0702-22794r.json](vault/CHE-VAULT-B07-20261228-0702-22794r.json) · 22794 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 6478 question rows saved · years closed: 2023
@@ -18,11 +18,11 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S2a constants saved for every paper that prints them (instructions pages)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2022 S3 T2-2022-5611 ledger (origin of series 56/1)
 - Y2022 S3 T2-2022-5621 ledger (origin of series 56/2)
 - Y2022 S3 T2-2022-5631 ledger (origin of series 56/3)
+- Y2022 S3 T2-2022-5641 ledger (origin of series 56/4)
 - 107 received file(s) waiting to be mined.
 
 Optional (yours)
