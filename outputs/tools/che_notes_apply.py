@@ -16,7 +16,12 @@ for line in open(a.draft, encoding='utf-8'):
     if s.strip().lower().startswith('## qqueue'): sec = 'q'; continue
     if s.startswith('## '): sec = None; continue
     if sec == 'n' and s.startswith('- '): notes.append(s)
-    if sec == 'q' and s.startswith('- ') and '|' in s: qq.append([x.strip() for x in s[2:].split('|')])
+    if sec == 'q' and s.startswith('- ') and '|' in s:   # B07: a cell "Zn | Zn^2+" inside the text is text: kind = before the first bar, short line = after the last
+        k, rest = s[2:].split('|', 1)
+        if rest.count('|') > 1 and ' | ' in rest: t, sh = rest.rsplit(' | ', 1)
+        elif '|' in rest: t, sh = rest.split('|', 1)
+        else: t, sh = rest, ''
+        qq.append([k.strip(), t.strip()] + ([sh.strip()] if sh.strip() else []))
 if notes:
     p = f'{V}/notes/Y{a.year}.md'; os.makedirs(os.path.dirname(p), exist_ok=True)
     # the port: a new year's first note starts its file
