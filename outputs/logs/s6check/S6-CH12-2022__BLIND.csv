@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5611-Q10B-ii,CH-12-017,H,"Definition of a macromolecular colloid (macromolecules dissolved in a suitable solvent, 1/2) with an example such as starch (1/2)"
+T2-2022-5621-Q08A,CH-12-002,H,"Differences between lyophobic and lyophilic sols (solvent affinity, reversibility, stability, ease of coagulation), 1 mark each"
+T2-2022-5631-Q07A-iii,CH-12-004,H,"One difference: atoms or small molecules aggregate to colloidal size, against macromolecules already of colloidal size in a suitable solvent"
+T2-2022-5641-Q08-ii,CH-12-026,H,Reads the slope of the log(x/m) against log p line as 1/n or b/a from the Freundlich isotherm
+T2-2022-5643-Q02-i,CH-12-010,H,"Sign of the charge on AgI from the order of mixing: AgNO3 added to KI, iodide adsorbed, negative; CH-12-009 is near but asks for the reason, not the sign"
+T2-2022-5651-Q06A-iii,CH-12-021,H,Definition of electrophoresis: movement of colloidal particles under an applied electric potential
+T2-2022C-5661-Q06B-b,CH-12-013,H,Definition of a lyophobic sol: dispersed phase has little or no affinity for the dispersion medium
+T2-2022C-56B6-Q06B-i-I,CH-12-025,H,"Freundlich isotherm at low pressure, x/m = k p (1/2): the low-pressure half of the low and high pressure pattern"
