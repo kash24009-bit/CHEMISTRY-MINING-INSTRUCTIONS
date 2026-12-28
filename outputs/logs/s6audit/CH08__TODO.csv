@@ -1,0 +1,247 @@
+kind,codes,rows
+identical,CH-08-009 / CH-08-078 / CH-08-009 / CH-08-009 / CH-08-009,2026-5621-Q31B-a-ii ; 2026-56B-Q31B-ii-I ; 2025-5641-Q31A-ii-II ; 2024-5641-Q25-a-ii ; 2024C-56S1-Q20B-i
+identical,CH-08-038 / CH-08-038 / CH-08-059,2026-5651-Q27-a ; 2025C-56S1-Q33B-i-II ; 2024-5631-Q27-c
+identical,CH-08-017 / CH-08-016,2026-5652-Q23-a ; 2023C-56B-Q35B-i-1
+close,CH-08-003 | CH-08-007,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-003 | CH-08-008,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-003 | CH-08-015,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-003 | CH-08-016,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-003 | CH-08-077,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-005 | CH-08-010,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-005 | CH-08-031,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-007,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-008,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-011,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-020,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-023,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-024,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-025,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-033,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-037,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-038,"5 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-054,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-059,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-077,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-089,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-006 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-008,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-011,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-015,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-016,"5 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-038,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-053,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-007 | CH-08-077,"7 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-011,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-015,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-016,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-017,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-019,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-020,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-023,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-024,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-025,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-033,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-037,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-056,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-059,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-060,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-077,"5 row pairs, PAIRS-CH08.csv"
+close,CH-08-008 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-009 | CH-08-078,"79 row pairs, PAIRS-CH08.csv"
+close,CH-08-009 | CH-08-079,"52 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-015,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-016,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-023,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-024,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-025,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-033,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-038,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-060,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-062,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-077,"5 row pairs, PAIRS-CH08.csv"
+close,CH-08-011 | CH-08-101,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-014 | CH-08-068,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-015 | CH-08-016,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-015 | CH-08-077,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-017,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-019,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-020,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-024,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-025,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-033,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-037,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-059,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-060,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-016 | CH-08-077,"8 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-019,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-024,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-025,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-033,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-037,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-059,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-077,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-017 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-020,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-024,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-025,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-033,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-037,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-059,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-060,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-077,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-019 | CH-08-113,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-024,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-033,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-037,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-038,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-054,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-059,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-077,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-091,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-020 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-021 | CH-08-052,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-023 | CH-08-026,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-023 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-023 | CH-08-055,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-023 | CH-08-059,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-023 | CH-08-077,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-025,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-033,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-034,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-037,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-059,"5 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-060,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-077,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-089,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-024 | CH-08-112,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-033,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-034,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-037,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-038,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-059,"9 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-060,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-077,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-089,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-025 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-026 | CH-08-027,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-026 | CH-08-053,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-026 | CH-08-054,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-026 | CH-08-075,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-027 | CH-08-055,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-027 | CH-08-059,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-034,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-037,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-038,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-059,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-060,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-077,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-033 | CH-08-112,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-037,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-059,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-060,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-077,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-089,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-034 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-038,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-053,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-059,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-060,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-077,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-089,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-112,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-037 | CH-08-113,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-038 | CH-08-056,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-038 | CH-08-059,"14 row pairs, PAIRS-CH08.csv"
+close,CH-08-038 | CH-08-060,"8 row pairs, PAIRS-CH08.csv"
+close,CH-08-038 | CH-08-077,"5 row pairs, PAIRS-CH08.csv"
+close,CH-08-041 | CH-08-066,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-049 | CH-08-069,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-053 | CH-08-055,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-053 | CH-08-059,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-053 | CH-08-063,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-054 | CH-08-055,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-054 | CH-08-059,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-054 | CH-08-091,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-055 | CH-08-075,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-059 | CH-08-060,"12 row pairs, PAIRS-CH08.csv"
+close,CH-08-059 | CH-08-075,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-059 | CH-08-077,"7 row pairs, PAIRS-CH08.csv"
+close,CH-08-059 | CH-08-112,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-059 | CH-08-113,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-060 | CH-08-077,"4 row pairs, PAIRS-CH08.csv"
+close,CH-08-062 | CH-08-077,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-066 | CH-08-069,"2 row pairs, PAIRS-CH08.csv"
+close,CH-08-067 | CH-08-068,"3 row pairs, PAIRS-CH08.csv"
+close,CH-08-077 | CH-08-113,"1 row pairs, PAIRS-CH08.csv"
+close,CH-08-078 | CH-08-079,"66 row pairs, PAIRS-CH08.csv"
+once,CH-08-022,2025-5651-Q03
+once,CH-08-026,2025-5641-Q31B-i-II
+once,CH-08-030,2025-5651-Q15
+once,CH-08-032,2026-5651-Q16
+once,CH-08-044,SQP2627-043-Q31A-I-b
+once,CH-08-048,2025C-56S3-Q27-c
+once,CH-08-050,2026-5651-Q01
+once,CH-08-051,SQP2627-043-Q31B-I-a
+once,CH-08-062,2025C-56S1-Q33B-i-III
+once,CH-08-070,SQP2627-043-Q31A-II
+once,CH-08-071,2025-5651-Q10
+once,CH-08-072,SQP2627-043-Q31B-I-b
+once,CH-08-075,2025-5621-Q31B-c
+once,CH-08-076,2025-5652-Q27
+once,CH-08-080,2024-5612-Q08
+once,CH-08-082,2024-5611-Q08
+once,CH-08-083,2024-5613-Q08
+once,CH-08-084,2024-5641-Q02
+once,CH-08-088,2024-5641-Q20A
+once,CH-08-089,2024-5631-Q27-b
+once,CH-08-090,2024-5611-Q28
+once,CH-08-095,2024-5611-Q07
+once,CH-08-096,2024-5612-Q07
+once,CH-08-098,2024-5613-Q09
+once,CH-08-099,2023-5633-Q05
+once,CH-08-100,2023-5642-Q13
+once,CH-08-102,2023-5653-Q17
+once,CH-08-103,2023-5622-Q11
+once,CH-08-105,2023-5632-Q03
+once,CH-08-106,2023-5641-Q13
+once,CH-08-107,2023-5643-Q13
+once,CH-08-108,2023-5651-Q17
+once,CH-08-109,2023-5611-Q29A-i
+once,CH-08-111,2023C-56B-Q12
+once,CH-08-112,2023C-56B-Q35B-i-2
+once,CH-08-113,2023-5623-Q20-a
+once,CH-08-114,T2-2022-5631-Q11B-ii
+once,CH-08-115,T2-2022-56B5-Q10B-iii
+once,CH-08-116,T2-2022-5621-Q01-iii
+look-alike,CH-08-004 | CH-08-049,11 and 9 uses
+look-alike,CH-08-008 | CH-08-015,19 and 9 uses
+look-alike,CH-08-021 | CH-08-037,6 and 10 uses
+look-alike,CH-08-025 | CH-08-113,5 and 1 uses
+look-alike,CH-08-053 | CH-08-115,22 and 1 uses
+look-alike,CH-08-081 | CH-08-111,2 and 1 uses
+look-alike,CH-08-100 | CH-08-106,1 and 1 uses
+loose-group,G0177,2024-56B-Q30-b ; 2023-5651-Q34B-ii
+loose-group,G0179,2025-5611-Q33A-b ; 2023-5611-Q35A-ii
+loose-group,G0180,2025-5641-Q27 ; 2025-5642-Q28
+loose-group,G0182,2025-5661-Q33B-ii-I ; 2024-5621-Q23-a
+loose-group,G0183,2025-5661-Q33B-ii-II ; 2024-5621-Q23-b
+loose-group,G0186,2026-5611-Q26-a ; 2026-5641-Q32B-ii-II
+loose-group,G0188,2026-5621-Q27-c ; 2024-5631-Q32B-iii
+loose-group,G0190,2026-5631-Q32B-iii ; 2024-5621-Q32B-ii
+loose-group,G0191,2026-5641-Q32B-ii-I ; 2025-5671-Q27-a
+loose-group,G0193,2026-56B-Q28-a ; 2025C-56BS-Q27-c
+loose-group,G0195,2026C-5672-Q22A-i ; 2024-5621-Q32B-iv
+loose-group,G0196,2026C-5673-Q22A-i ; 2025-5621-Q31A-b
+loose-group,G0197,2026C-56B7-Q32B-iv ; 2025-56B-Q26-c

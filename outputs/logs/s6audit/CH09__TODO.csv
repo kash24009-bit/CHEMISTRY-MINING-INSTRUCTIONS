@@ -1,0 +1,150 @@
+kind,codes,rows
+close,CH-09-002 | CH-09-003,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-002 | CH-09-010,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-002 | CH-09-022,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-002 | CH-09-023,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-002 | CH-09-042,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-002 | CH-09-043,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-002 | CH-09-065,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-003 | CH-09-042,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-003 | CH-09-044,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-003 | CH-09-066,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-004 | CH-09-031,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-004 | CH-09-032,"5 row pairs, PAIRS-CH09.csv"
+close,CH-09-004 | CH-09-057,"4 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-009,"10 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-010,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-041,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-042,"4 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-044,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-007 | CH-09-067,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-008 | CH-09-084,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-010,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-022,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-041,"10 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-042,"6 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-044,"5 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-065,"4 row pairs, PAIRS-CH09.csv"
+close,CH-09-009 | CH-09-067,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-022,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-023,"4 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-041,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-042,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-043,"4 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-044,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-010 | CH-09-065,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-011 | CH-09-064,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-011 | CH-09-099,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-019 | CH-09-074,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-022 | CH-09-023,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-022 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-023 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-023 | CH-09-065,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-023 | CH-09-097,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-027 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-029 | CH-09-064,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-029 | CH-09-099,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-030 | CH-09-048,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-031 | CH-09-032,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-031 | CH-09-057,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-032 | CH-09-057,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-035 | CH-09-084,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-041 | CH-09-042,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-041 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-041 | CH-09-044,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-041 | CH-09-067,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-042 | CH-09-043,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-042 | CH-09-044,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-042 | CH-09-067,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-042 | CH-09-101,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-042 | CH-09-102,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-043 | CH-09-044,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-043 | CH-09-065,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-043 | CH-09-070,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-043 | CH-09-071,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-044 | CH-09-066,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-044 | CH-09-067,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-044 | CH-09-076,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-049 | CH-09-089,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-051 | CH-09-052,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-053 | CH-09-054,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-061 | CH-09-078,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-065 | CH-09-067,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-066 | CH-09-076,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-070 | CH-09-071,"3 row pairs, PAIRS-CH09.csv"
+close,CH-09-070 | CH-09-093,"4 row pairs, PAIRS-CH09.csv"
+close,CH-09-070 | CH-09-097,"2 row pairs, PAIRS-CH09.csv"
+close,CH-09-071 | CH-09-093,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-071 | CH-09-097,"1 row pairs, PAIRS-CH09.csv"
+close,CH-09-097 | CH-09-104,"1 row pairs, PAIRS-CH09.csv"
+once,CH-09-012,2025-5651-Q04
+once,CH-09-021,SQP2627-043-Q04
+once,CH-09-024,SQP2627-043-Q26-I-b
+once,CH-09-025,2026-5653-Q19-b
+once,CH-09-027,2025-5651-Q32B-ii
+once,CH-09-030,2025C-56S1-Q11
+once,CH-09-033,SQP2627-043-Q13
+once,CH-09-038,2025-5611-Q27-b-ii
+once,CH-09-039,2025-5612-Q24-b-ii
+once,CH-09-040,2026C-5671-Q33A-i-III
+once,CH-09-045,2026-5651-Q19-b
+once,CH-09-046,SQP2627-043-Q01
+once,CH-09-047,2026-5611-Q10
+once,CH-09-050,2026-5613-Q10
+once,CH-09-056,2025-5673-Q10
+once,CH-09-061,2026-5642-Q23-b
+once,CH-09-066,2026-56B-Q27-c
+once,CH-09-071,2026-5642-Q23-a
+once,CH-09-072,2026-5643-Q22-b
+once,CH-09-074,2024C-56BS-Q08
+once,CH-09-076,2024-56B-Q27-c
+once,CH-09-077,2024-5621-Q22-a
+once,CH-09-079,2024-5633-Q16
+once,CH-09-083,2024-5611-Q32-a
+once,CH-09-086,2024-5611-Q32-c
+once,CH-09-087,2024C-56S1-Q12
+once,CH-09-088,2024-5633-Q12
+once,CH-09-090,2024-5641-Q33A
+once,CH-09-091,2024-5651-Q28
+once,CH-09-093,2024-5631-Q28-b
+once,CH-09-095,2023C-56C1-Q29-a
+once,CH-09-097,2023-5631-Q27A-i
+once,CH-09-098,2023-5612-Q15
+once,CH-09-100,2023C-56C3-Q29-c
+once,CH-09-102,2023C-56B-Q30-b
+once,CH-09-103,2023-5651-Q24A-i
+once,CH-09-104,2023-5621-Q34B-I-i
+once,CH-09-105,T2-2022C-5662-Q08-b
+once,CH-09-106,T2-2022-5611-Q07B-ii
+once,CH-09-107,T2-2022-56B5-Q07B-i
+once,CH-09-108,T2-2022-56B5-Q07B-ii
+once,CH-09-109,T2-2022-5641-Q04A-iii
+once,CH-09-110,T2-2022-56B5-Q01-iii
+once,CH-09-112,T2-2022-5631-Q03
+once,CH-09-113,T2-2022-5651-Q10
+once,CH-09-114,T2-2022-5652-Q10
+look-alike,CH-09-004 | CH-09-058,12 and 4 uses
+look-alike,CH-09-049 | CH-09-089,8 and 3 uses
+look-alike,CH-09-062 | CH-09-096,2 and 2 uses
+look-alike,CH-09-069 | CH-09-092,6 and 2 uses
+look-alike,CH-09-070 | CH-09-093,4 and 1 uses
+look-alike,CH-09-072 | CH-09-077,1 and 1 uses
+look-alike,CH-09-078 | CH-09-107,3 and 1 uses
+look-alike,CH-09-080 | CH-09-098,2 and 1 uses
+look-alike,CH-09-097 | CH-09-107,1 and 1 uses
+look-alike,CH-09-101 | CH-09-105,2 and 1 uses
+look-alike,CH-09-106 | CH-09-107,1 and 1 uses
+loose-group,G0201,2023-5613-Q15 ; 2023C-56B-Q15
+loose-group,G0206,2024C-56S1-Q05 ; 2024C-56S2-Q02
+loose-group,G0207,2025-5621-Q30-b ; 2025-5671-Q30-b
+loose-group,G0208,2025-5641-Q16 ; 2025-5642-Q14
+loose-group,G0209,2025-5641-Q26-a ; 2025-5642-Q23-a
+loose-group,G0210,2025-5641-Q26-b ; 2025-5642-Q23-b
+loose-group,G0211,2025-5641-Q26-c ; 2025-5642-Q23-c
+loose-group,G0212,2025-5662-Q15 ; 2025-5663-Q15
+loose-group,G0214,2025C-56S1-Q26 ; 2025C-56S2-Q28
+loose-group,G0216,2026-5621-Q15 ; 2025-5621-Q15
+loose-group,G0217,2026-5641-Q14 ; 2026-5642-Q14 ; 2026-5643-Q14 ; 2024-5621-Q15 ; 2024-5622-Q15
+loose-group,G0219,2026-56B-Q27-b ; 2024-56B-Q27-b

@@ -1,0 +1,111 @@
+kind,codes,rows
+identical,CH-10-053 / CH-10-031 + CH-10-053 + CH-10-058,2025-5621-Q28-a ; 2024-5643-Q26-a + 2024-5643-Q26-b + 2024-5643-Q26-c
+identical,CH-10-007 + CH-10-030 / CH-10-007,2025-56B-Q21-d1 + 2025-56B-Q21-d2 ; 2023-56B-Q32-ii
+identical,CH-10-049 / CH-10-006 + CH-10-049 / CH-10-006 + CH-10-049 / CH-10-049,2026-5651-Q20-b ; 2026-56B-Q21A-d1 + 2026-56B-Q21A-d2 ; 2026C-56B7-Q21-d1 + 2026C-56B7-Q21-d2 ; 2024-5631-Q30-a
+close,CH-10-006 | CH-10-049,"7 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-011,"21 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-020,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-031,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-042,"10 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-043,"6 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-046,"10 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-047,"11 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-051,"10 row pairs, PAIRS-CH10.csv"
+close,CH-10-007 | CH-10-053,"9 row pairs, PAIRS-CH10.csv"
+close,CH-10-010 | CH-10-018,"13 row pairs, PAIRS-CH10.csv"
+close,CH-10-010 | CH-10-019,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-010 | CH-10-030,"4 row pairs, PAIRS-CH10.csv"
+close,CH-10-010 | CH-10-037,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-010 | CH-10-064,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-018,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-020,"9 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-030,"7 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-042,"8 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-043,"4 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-046,"8 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-047,"16 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-049,"22 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-050,"2 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-051,"7 row pairs, PAIRS-CH10.csv"
+close,CH-10-011 | CH-10-053,"12 row pairs, PAIRS-CH10.csv"
+close,CH-10-018 | CH-10-030,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-018 | CH-10-031,"2 row pairs, PAIRS-CH10.csv"
+close,CH-10-020 | CH-10-030,"5 row pairs, PAIRS-CH10.csv"
+close,CH-10-020 | CH-10-051,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-035 | CH-10-061,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-037 | CH-10-054,"9 row pairs, PAIRS-CH10.csv"
+close,CH-10-038 | CH-10-066,"2 row pairs, PAIRS-CH10.csv"
+close,CH-10-040 | CH-10-047,"4 row pairs, PAIRS-CH10.csv"
+close,CH-10-040 | CH-10-049,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-040 | CH-10-060,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-041 | CH-10-043,"1 row pairs, PAIRS-CH10.csv"
+close,CH-10-042 | CH-10-043,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-042 | CH-10-046,"4 row pairs, PAIRS-CH10.csv"
+close,CH-10-042 | CH-10-047,"7 row pairs, PAIRS-CH10.csv"
+close,CH-10-042 | CH-10-049,"10 row pairs, PAIRS-CH10.csv"
+close,CH-10-042 | CH-10-051,"4 row pairs, PAIRS-CH10.csv"
+close,CH-10-042 | CH-10-053,"5 row pairs, PAIRS-CH10.csv"
+close,CH-10-043 | CH-10-046,"2 row pairs, PAIRS-CH10.csv"
+close,CH-10-043 | CH-10-047,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-043 | CH-10-049,"5 row pairs, PAIRS-CH10.csv"
+close,CH-10-043 | CH-10-051,"2 row pairs, PAIRS-CH10.csv"
+close,CH-10-043 | CH-10-053,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-046 | CH-10-047,"7 row pairs, PAIRS-CH10.csv"
+close,CH-10-046 | CH-10-049,"9 row pairs, PAIRS-CH10.csv"
+close,CH-10-046 | CH-10-051,"4 row pairs, PAIRS-CH10.csv"
+close,CH-10-046 | CH-10-053,"5 row pairs, PAIRS-CH10.csv"
+close,CH-10-047 | CH-10-051,"8 row pairs, PAIRS-CH10.csv"
+close,CH-10-047 | CH-10-053,"10 row pairs, PAIRS-CH10.csv"
+close,CH-10-049 | CH-10-050,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-049 | CH-10-066,"3 row pairs, PAIRS-CH10.csv"
+close,CH-10-051 | CH-10-053,"14 row pairs, PAIRS-CH10.csv"
+once,CH-10-008,2024-56B-Q31-g
+once,CH-10-012,2025C-56S1-Q30B-c-ii
+once,CH-10-026,2025-5611-Q16
+once,CH-10-033,2025-5621-Q10
+once,CH-10-036,2026-5612-Q16
+once,CH-10-045,2026-5642-Q19-d3
+once,CH-10-048,2026-5641-Q30A-c-i
+once,CH-10-052,2026-5631-Q29-a-d1
+once,CH-10-055,2026-5642-Q19-d1
+once,CH-10-057,2024-5631-Q30B-c-i
+once,CH-10-058,2024-5643-Q26-c
+once,CH-10-062,2024-5651-Q30A-c-d2
+once,CH-10-064,2024C-56S1-Q29B-c-ii
+once,CH-10-067,2023-5611-Q13
+once,CH-10-068,2023-5651-Q10
+once,CH-10-069,2023-56B-Q14
+once,CH-10-070,2023-5651-Q15
+once,CH-10-071,2023-5653-Q15
+look-alike,CH-10-040 | CH-10-047,4 and 7 uses
+look-alike,CH-10-049 | CH-10-050,19 and 3 uses
+look-alike,CH-10-051 | CH-10-053,12 and 8 uses
+loose-group,G0224,2024-5611-Q19-a ; 2024-5612-Q18-b ; 2024C-56BS-Q21-a
+loose-group,G0225,2024-5612-Q18-a ; 2024C-56BS-Q21-b
+loose-group,G0226,2024-5622-Q17-a ; 2024-5623-Q19-b
+loose-group,G0227,2024-5631-Q30B-c-ii ; 2023-5622-Q23-a ; 2023C-56B-Q32-ii
+loose-group,G0228,2024-5612-Q12 ; 2024-5651-Q01
+loose-group,G0231,2024C-56S1-Q13 ; 2024C-56S3-Q15
+loose-group,G0238,2025-5671-Q28-b ; 2024C-56S1-Q21-b
+loose-group,G0239,2025-5672-Q22-b ; 2023-5631-Q22B-i
+loose-group,G0240,2025-5673-Q16 ; 2024-5623-Q14
+loose-group,G0243,2025-56B-Q21-d2 ; 2024-5631-Q30A-c-i
+loose-group,G0244,2025-56B-Q29-a-d1 ; 2023-56B-Q32-i
+loose-group,G0245,2025C-56BS-Q21-a ; 2023-5621-Q32A-c-i
+loose-group,G0246,2026-5611-Q16 ; 2026-5613-Q15
+loose-group,G0247,2026-5611-Q20-ii ; 2025C-56BS-Q25-c
+loose-group,G0248,2026-5611-Q25-b ; 2024-5632-Q17-b
+loose-group,G0249,2026-5611-Q25-c ; 2024C-56S2-Q17-b
+loose-group,G0251,2026-5613-Q20-i ; 2025C-56BS-Q25-a
+loose-group,G0253,2026-5621-Q28B-b ; 2025-5671-Q28-c
+loose-group,G0254,2026-5622-Q28A-a-i ; 2025C-56BS-Q21-b ; 2023-5621-Q32A-c-ii
+loose-group,G0256,2026-5623-Q28B-b ; 2025-5672-Q22-a
+loose-group,G0259,2026-5641-Q20-a ; 2025-5613-Q21-b
+loose-group,G0260,2026-5651-Q20-a ; 2025-5613-Q21-a
+loose-group,G0262,2026-5622-Q28B-b ; 2026-5651-Q21-b
+loose-group,G0263,2026-5652-Q20-b ; 2024C-56BS-Q29A-c-i
+loose-group,G0264,2026-5653-Q21-a ; 2026C-5673-Q28-c
+loose-group,G0265,2026-56B-Q21B-i ; 2024-5623-Q19-a
+loose-group,G0267,2026-56B-Q30A-b-i ; 2024-5652-Q21
+loose-group,G0268,2026C-5672-Q25-b ; 2026C-5673-Q25-b
+loose-group,G0269,2026C-56B7-Q21-d2 ; 2025-56B-Q29B-b
