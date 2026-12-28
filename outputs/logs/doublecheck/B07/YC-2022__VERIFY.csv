@@ -1,0 +1,247 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+T2-2022-5611-Q01-d1,,2,,,,two unlabelled demands in one stem; only the question total 2 is printed
+T2-2022-5611-Q02-i,,2,,,,"any two of three, ""1 x 2 = 2"" printed after (iii); C2H5NH2, (C2H5)2NH, (C2H5)3N; decreasing basic strength in aqueous solution"
+T2-2022-5611-Q02-ii,,2,,,,"any two of three, ""1 x 2 = 2"" printed after (iii); (C2H5)2NH, C2H5NH2, C6H5NH2; increasing solubility in water"
+T2-2022-5611-Q03-ii,1,2,,,,"""1 x 2 = 2"" printed on this line, mapped to labelled parts (i), (ii) in order; the question also has an unlabelled first demand (Nernst equation), so the split is ambiguous; Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)"
+T2-2022-5611-Q05B-ii,1,3,6 H2O (in NiCl2.6H2O) | 2 moles AgCl,,,"""1 x 3 = 3"" after (iii); lead-in numbers of side (b)"
+T2-2022-5611-Q05B-iii,1,3,6 H2O (in NiCl2.6H2O) | 2 moles AgCl,,,"""1 x 3 = 3"" printed on this line; lead-in numbers of side (b)"
+T2-2022-5611-Q06,3,3,50 % | 40 minutes | 90 % | log 2 = 0.3010 | log 10 = 1,,,"undivided question, its mark 3 printed beside it"
+T2-2022-5611-Q07A-i,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5611-Q07B-ii,1.5,3,,,,"printed ""1 1/2 x 2 = 3""; CH3COOH -[NH3 above, Delta below]-> A -[(a) LiAlH4 above, (b) H2O below]-> B -[C6H5SO2Cl above]-> C"
+T2-2022-5611-Q08A-i,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5611-Q10B-i,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5611-Q10B-ii,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5611-Q11-a,2,3,-300 kJ mol^-1 (Delta_r G deg) | 2 Ag^+ | 2 Ag | 1 F | 96500 mol^-1,,,"printed ""2 + 1 = 3""; slip in print: ""1F = 96500 mol^-1"" (no C); Zn(s) + 2Ag^+(aq) -> Zn^2+(aq) + 2Ag(s)"
+T2-2022-5611-Q11-b,1,3,106 S cm^2 mol^-1 (Mg^2+) | 76.3 S cm^2 mol^-1 (Cl^-),,,"printed ""2 + 1 = 3"""
+T2-2022-5611-Q12-c,1,5,,,,"1 printed beside the part; question total ""1+1+1+2=5"""
+T2-2022-5611-Q12A-d-ii,1,5,2 C6H5CHO (coefficient),,2 (coefficient of C6H5CHO),"""1 + 1 = 2"" printed for (d); benzene ring (Kekule, one substituent) -CHO, coefficient 2 before it; arrow left to right, ""Conc . NaOH"" above, nothing below; no product printed"
+T2-2022-5611-Q12B-d-i,1,5,,,,"1 printed beside the part; benzene ring with one substituent CH2-CH3 (ethylbenzene); arrow left to right, above ""(a) KMnO4, KOH"", below ""(b) H+""; no product printed"
+T2-2022-5611-Q12B-d-ii,1,5,,,,"1 printed beside the part; benzene ring with one substituent C(=O)-Cl (benzoyl chloride, C=O drawn upward); arrow left to right, above ""H2, Pd-BaSO4"", nothing below; no product printed"
+T2-2022-5612-Q01-a,1,2,,,,"""1 x 2 = 2"" for (a) and (b); orders printed as words: second order in X, first order in Y, both doubled"
+T2-2022-5612-Q02-i,1,2,1 M CH3COOH | 0.1 M CH3COOH,,,"""1 x 2 = 2"" after (ii); ""on dilution"" printed at the end of the line"
+T2-2022-5612-Q08-a,1,3,3d (series) | V = 23 | Cr = 24 | Cu = 29 | Fe = 26,,,"""1 x 3 = 3"" after the last line; ions V^3+, Cr^2+, Cu^+, Fe^2+; atomic numbers"
+T2-2022-5612-Q08-c,1,3,3d (series) | V = 23 | Cr = 24 | Cu = 29 | Fe = 26,,,"""1 x 3 = 3"" after the last line; ions V^3+, Cr^2+, Cu^+, Fe^2+; atomic numbers"
+T2-2022-5612-Q11A-i,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5612-Q11B-d2,,3,,,,"unlabelled demands of side (b), only the total 3 printed; ""two consequences"" in words"
+T2-2022-5612-Q12A-d-ii,1,5,2 C6H5CHO (coefficient),,2 (coefficient of C6H5CHO),"""1 + 1 = 2"" printed for (d); benzene ring (Kekule, one substituent) -CHO, coefficient 2 before it; arrow left to right, ""Conc . NaOH"" above, nothing below; no product printed"
+T2-2022-5612-Q12B-d-i,1,5,,,,"1 printed beside the part; benzene ring with one substituent CH2-CH3 (ethylbenzene); arrow left to right, above ""(a) KMnO4, KOH"", below ""(b) H+""; no product printed"
+T2-2022-5612-Q12B-d-ii,1,5,,,,"1 printed beside the part; benzene ring with one substituent C(=O)-Cl (benzoyl chloride, C=O drawn upward); arrow left to right, above ""H2, Pd-BaSO4"", nothing below; no product printed"
+T2-2022-5613-Q02-i,1,2,,,,"""1 x 2 = 2"" after (ii); graph of Lambda_m (y, arrow up) against sqrt(C) (x, arrow right), no numbers on the axes; X a straight line falling to the right, starting away from the y axis; Y a curve falling steeply near the y axis and flattening just above the x axis, below X"
+T2-2022-5613-Q03-d2,,2,,,,unlabelled second demand; only the question total 2 printed
+T2-2022-5613-Q08A-ii,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5613-Q08A-iii,1,3,,,,"""1 x 3 = 3"" printed on this line"
+T2-2022-5613-Q08B-d2,,3,,,,"unlabelled demands of side (b), only the total 3 printed"
+T2-2022-5613-Q10-ii,1,3,3d (series) | Ti = 22 | Fe = 26 | Cu = 29 | Zn = 30 | +1 oxidation state,,,"""1 x 3 = 3"" after the last line; ions Ti^2+, Fe^2+, Cu^2+, Zn^2+; atomic numbers"
+T2-2022-5613-Q12A-d-ii,1,5,2 C6H5CHO (coefficient),,2 (coefficient of C6H5CHO),"""1 + 1 = 2"" printed for (d); benzene ring (Kekule, one substituent) -CHO, coefficient 2 before it; arrow left to right, ""Conc . NaOH"" above, nothing below; no product printed"
+T2-2022-5613-Q12B-d-i,1,5,,,,"1 printed beside the part; benzene ring with one substituent CH2-CH3 (ethylbenzene); arrow left to right, above ""(a) KMnO4, KOH"", below ""(b) H+""; no product printed"
+T2-2022-5613-Q12B-d-ii,1,5,,,,"1 printed beside the part; benzene ring with one substituent C(=O)-Cl (benzoyl chloride, C=O drawn upward); arrow left to right, above ""H2, Pd-BaSO4"", nothing below; no product printed"
+T2-2022-5621-Q02-i,1,2,3 (coefficient of H2) | 2 (coefficient of NH3) | 3.6e-4 mol L^-1 s^-1 (rate of formation of NH3),,,"Printed split 2x1=2 beside ""Calculate the"". N2 (g) + 3H2 (g) -> 2NH3 (g). Asks the rate of reaction."
+T2-2022-5621-Q02-ii,1,2,3 (coefficient of H2) | 2 (coefficient of NH3) | 3.6e-4 mol L^-1 s^-1 (rate of formation of NH3),,,Printed split 2x1=2. Asks the rate of disappearance of H2 (g).
+T2-2022-5621-Q03-ii,1,2,48 S cm^2 mol^-1 (Lambda_m) | 400 S cm^2 mol^-1 (Lambda_m^o),,,"Printed split 2x1=2 on the last line of (ii). Degree of dissociation (alpha) of CH3COOH; printed order Lambda_m, then Lambda_m^o, ""respectively""."
+T2-2022-5621-Q04A-ii,1,3,Atomic number Ni = 28 | Atomic number Co = 27 | Atomic number Fe = 26,,,Printed split 3x1=3. (ii) [Co(NH3)6]^3+; hybridisation and magnetic character.
+T2-2022-5621-Q05,3,3,0.01 M (Zn2+) | 0.001 M (Ag+) | E^o(Zn2+/Zn) = -0.76 V | E^o(Ag+/Ag) = +0.80 V | log 2 = 0.3010 | log 3 = 0.4771 | log 10 = 1,,,Zn (s)|Zn2+ (0.01 M) || (0.001 M) Ag+|Ag (s). Signs read on a 300 dpi crop.
+T2-2022-5621-Q06A-i,1,3,273 K | 283 K,,273 K | 283 K,"Benzene ring with one CHO at the top; arrow left to right, above it HNO3 + H2SO4, below it 273 - 283 K (a range; the dash is not a sign); no product printed. Printed split 3x1=3."
+T2-2022-5621-Q06A-ii,1,3,,,,"Six-membered ring with NO double bonds drawn (cyclohexane ring), one COONa at the upper right carbon; + NaOH; arrow left to right, CaO above, delta (heat) below; no product printed."
+T2-2022-5621-Q06A-iii,1,3,,,,"CH3 - C(=O) with H drawn below the C (ethanal, CH3-CHO); arrow left to right, NH2OH above, nothing below; no product printed."
+T2-2022-5621-Q06B-i,1,3,,,,"Printed split 3x1=3 beside (b)(iii). ""Oxidation of propanal is easier than propanone. Why ?"""
+T2-2022-5621-Q09-i,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. Printed split 3x1=3. (i) asks why E^o(Mn2+/Mn) is highly negative as compared to other elements."
+T2-2022-5621-Q09-ii,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,same as T2-2022-5621-Q09-i,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. (ii) asks the reason for the irregularity in the above E^o values."
+T2-2022-5621-Q09-iii,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,same as T2-2022-5621-Q09-i,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. (iii) asks why E^o(Cu2+/Cu) is exceptionally positive."
+T2-2022-5621-Q10B-i-II,,3,,,,"Printed split 2+1=3 maps to (i) = 2 and (ii) = 1; nothing is printed beside (II) alone. (II) benzene ring with one OH at the top (phenol) or CH3 - COOH. ""Which acid of each pair would you expect to be stronger ? Give reason."""
+T2-2022-5621-Q12-iii,1,5,,,,Question split 1+1+1+2=5; 1 printed beside (iii). CH3CH2NH2 and (CH3CH2)2NH by Hinsberg test.
+T2-2022-5621-Q12A-iv-I,1,5,,,,"2x1=2 beside (iv)(a). (I) benzene ring with one NO2 at the top; arrow 1 left to right, Sn + HCl above -> A; arrow 2 left to right, Br2 water above -> B; nothing below either arrow."
+T2-2022-5622-Q03,2,2,2 (coefficient of N2O5) | 4 (coefficient of NO2) | 0.5 mol L^-1 (initial [N2O5]) | 0.4 mol L^-1 (final [N2O5]) | 10 minutes,,,2N2O5 (g) -> 4NO2 (g) + O2 (g). Asks average rate of the reaction and rate of production of NO2; the 2 is printed once for the whole question.
+T2-2022-5622-Q05-i,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. Printed split 3x1=3. (i) asks why E^o(Mn2+/Mn) is highly negative as compared to other elements."
+T2-2022-5622-Q05-ii,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,same as T2-2022-5622-Q05-i,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. (ii) asks the reason for the irregularity in the above E^o values."
+T2-2022-5622-Q05-iii,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,same as T2-2022-5622-Q05-i,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. (iii) asks why E^o(Cu2+/Cu) is exceptionally positive."
+T2-2022-5622-Q07B-i-II,,3,,,,"Printed split 2+1=3 maps to (i) = 2 and (ii) = 1; nothing is printed beside (II) alone. (II) benzene ring with one COOH at the top (benzoic acid) or benzene ring with COOH at the top and NO2 at the bottom, para to it (4-nitrobenzoic acid). ""Which acid of each pair would you expect to be stronger ? Give reason."""
+T2-2022-5622-Q07B-ii,1,3,,,,"Printed split 2+1=3, second part. ""Distinguish between Propanal and Propanone."""
+T2-2022-5622-Q09A-i,1,3,273 K | 283 K,,273 K | 283 K,"Benzene ring with one CHO at the top; arrow left to right, above it HNO3 + H2SO4, below it 273 - 283 K (a range; the dash is not a sign); no product printed. Printed split 3x1=3."
+T2-2022-5622-Q09A-ii,1,3,,,,"Six-membered ring with NO double bonds drawn (cyclohexane ring), one COONa at the upper right carbon; + NaOH; arrow left to right, CaO above, delta (heat) below; no product printed."
+T2-2022-5622-Q09A-iii,1,3,,,,"CH3 - C(=O) with H drawn below the C (ethanal, CH3-CHO); arrow left to right, NH2OH above, nothing below; no product printed."
+T2-2022-5622-Q10,3,3,0.01 M (Zn2+) | 0.001 M (Ag+) | E^o(Zn2+/Zn) = -0.76 V | E^o(Ag+/Ag) = +0.80 V | log 2 = 0.3010 | log 3 = 0.4771 | log 10 = 1,,,Zn (s)|Zn2+ (0.01 M) || (0.001 M) Ag+|Ag (s). Signs read on a 300 dpi crop.
+T2-2022-5622-Q12A-iv-I,1,5,,,,"Question split 1+1+1+2=5; 2x1=2 beside (iv)(a). (I) benzene ring with one NO2 at the top; arrow 1 left to right, Sn + HCl above -> A; arrow 2 left to right, Br2 water above -> B; nothing below either arrow."
+T2-2022-5623-Q01-i,,2,,,,"""(Any two)"" question, 2x1=2, so marks_part blank (D4). CH3CHO with CH3MgBr and then H3O+."
+T2-2022-5623-Q01-ii,,2,,,,"""(Any two)"" question, 2x1=2, so marks_part blank (D4). CH3CHO with Zn(Hg)/Conc. HCl."
+T2-2022-5623-Q02,2,2,0.001 M (KCl) | 298 K | 1200 ohm (resistance) | 1.5e-4 S cm^-1 (conductivity),,,Asks cell constant and molar conductivity; the 2 is printed once for the whole question.
+T2-2022-5623-Q04A-iii,1,3,,,,"Benzene ring with one CONH2 at the upper right carbon (benzamide); arrow left to right, H3O+ above, delta (heat) below; no product printed. Printed split 3x1=3."
+T2-2022-5623-Q04B-i,1,3,,,,"CH3CHO, CH3CH2CHO, CH3-C(=O)-CH2-CH3 (O drawn below by a double bond), CH3-C(=O)-CH3 (O drawn below by a double bond); (Reactivity towards HCN); increasing order. Printed split 3x1=3."
+T2-2022-5623-Q04B-iii,1,3,,,,"Three benzene rings, each COOH at the top: first unsubstituted (benzoic acid); second NO2 at the bottom, para (4-nitrobenzoic acid); third OCH3 at the bottom, para (4-methoxybenzoic acid). (Acidic strength), increasing order."
+T2-2022-5623-Q05A-i,1,3,273 K | 283 K,,273 K | 283 K,"Benzene ring with one CHO at the top; arrow left to right, above it HNO3 + H2SO4, below it 273 - 283 K (a range; the dash is not a sign); no product printed. Printed split 3x1=3."
+T2-2022-5623-Q05A-ii,1,3,,,,"Six-membered ring with NO double bonds drawn (cyclohexane ring), one COONa at the upper right carbon; + NaOH; arrow left to right, CaO above, delta (heat) below; no product printed."
+T2-2022-5623-Q05A-iii,1,3,,,,"CH3 - C(=O) with H drawn below the C (ethanal, CH3-CHO); arrow left to right, NH2OH above, nothing below; no product printed."
+T2-2022-5623-Q06,3,3,0.01 M (Zn2+) | 0.001 M (Ag+) | E^o(Zn2+/Zn) = -0.76 V | E^o(Ag+/Ag) = +0.80 V | log 2 = 0.3010 | log 3 = 0.4771 | log 10 = 1,,,Zn (s)|Zn2+ (0.01 M) || (0.001 M) Ag+|Ag (s). Signs read on a 300 dpi crop.
+T2-2022-5623-Q11-i,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. Printed split 3x1=3. (i) asks why E^o(Mn2+/Mn) is highly negative as compared to other elements."
+T2-2022-5623-Q11-ii,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,same as T2-2022-5623-Q11-i,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. (ii) asks the reason for the irregularity in the above E^o values."
+T2-2022-5623-Q11-iii,1,3,E^o(Cr2+/Cr) = -0.91 | E^o(Mn2+/Mn) = -1.18 | E^o(Fe2+/Fe) = -0.44 | E^o(Co2+/Co) = -0.28 | E^o(Ni2+/Ni) = -0.25 | E^o(Cu2+/Cu) = +0.34 | E^o(Zn2+/Zn) = -0.76,,same as T2-2022-5623-Q11-i,"Ruled table, row head E^(circled minus) M2+/M, columns Cr, Mn, Fe, Co, Ni, Cu, Zn; no unit printed with the values. (iii) asks why E^o(Cu2+/Cu) is exceptionally positive."
+T2-2022-5623-Q12A-iv-I,1,5,,,,"Question split 1+1+1+2=5; 2x1=2 beside (iv)(a). (I) benzene ring with one NO2 at the top; arrow 1 left to right, Sn + HCl above -> A; arrow 2 left to right, Br2 water above -> B; nothing below either arrow."
+T2-2022-5631-Q02-i,1,2,,,,"""1 x 2 = 2"" after (ii); CH3COOH against CH3COONa"
+T2-2022-5631-Q04-iii,1,3,,,,"""1 x 3 = 3"" printed on this line"
+T2-2022-5631-Q06-a,1,3,Co = 27 (atomic number),,,"""1 x 3 = 3"" after (c); [CoF6]^3-"
+T2-2022-5631-Q06-b,1,3,,,,"""1 x 3 = 3"" after (c); [CoBr2(en)2]^+"
+T2-2022-5631-Q07A-ii,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5631-Q07A-iii,1,3,,,,"""1 x 3 = 3"" printed on this line"
+T2-2022-5631-Q07B-I-ii,,3,,,,"only the total 3 printed for side (b), beside (II)"
+T2-2022-5631-Q08-d2,,3,,,,unlabelled second demand; only the question total 3 printed
+T2-2022-5631-Q09A-i,1,3,,,,"""1 x 3 = 3"" after (iii); propanone with CH3MgBr, then hydrolysed"
+T2-2022-5631-Q09A-iii,1,3,,,,"""1 x 3 = 3"" printed on this line"
+T2-2022-5631-Q09B-i,1,3,2 CH3COCl (coefficient),,,"""1 x 3 = 3"" after (iii); 2CH3COCl + (CH3)2Cd ->, nothing over the arrow"
+T2-2022-5631-Q09B-iii,1,3,,,,"""1 x 3 = 3"" printed on this line; plain hexagon with no inner bonds (cyclohexane ring) with one substituent -COONa, + NaOH; arrow left to right, ""CaO"" above, ""Delta"" below; no product printed"
+T2-2022-5631-Q10-i,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5631-Q11A-i,1,3,,,,"""1 x 3 = 3"" after (iii); F-CH2-COOH or CH3-COOH"
+T2-2022-5631-Q11B-ii,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5631-Q12-a,1,5,,,,"printed ""1 + 1 + 1 + 2"" with no total, sum 5; the passage prints no numerals (rate = k[A]^x [B]^y)"
+T2-2022-5631-Q12-c,1,5,,,,"printed ""1 + 1 + 1 + 2"" with no total, sum 5"
+T2-2022-5631-Q12B-d,2,5,"14 (mass number, ^14C) | 6930 years | 75 % | 14 (mass number, ^14C) | log 4 = 0.6021 | log 3 = 0.4771 | log 2 = 0.3010 | log 10 = 1",,,"printed ""1 + 1 + 1 + 2"" with no total, sum 5; the log values are printed after this alternative"
+T2-2022-5632-Q01-ii,,2,,,,"any two of three, ""1 x 2 = 2"" printed beside (iii); CCl3-COOH, CF3-COOH, (CH3)3C-COOH (acid strength), increasing order"
+T2-2022-5632-Q01-iii,,2,,,,"any two of three, ""1 x 2 = 2"" printed beside this part; four benzene rings in order: COOH with NO2 ortho (C2) and NO2 para (C4); COOH with NO2 para; COOH with OCH3 para; COOH only (acid strength), increasing order"
+T2-2022-5632-Q03-d2,,2,,,,unlabelled second demand; only the question total 2 printed
+T2-2022-5632-Q04-i,1,3,,,,"""1 x 3 = 3"" after (iii); Cr^2+"
+T2-2022-5632-Q04-ii,1,3,,,,"""1 x 3 = 3"" after (iii); Ti^3+ and Sc^3+"
+T2-2022-5632-Q06B-iii,1,3,,,,"""1 x 3 = 3"" printed on this line; plain hexagon with no inner bonds (cyclohexane ring) with one substituent -COONa, + NaOH; arrow left to right, ""CaO"" above, ""Delta"" below; no product printed"
+T2-2022-5632-Q07-d3,,3,,,,"unlabelled third demand; only the question total 3 printed; ""two consequences"" in words"
+T2-2022-5633-Q02-i,,2,,,,"any two of three, ""1 x 2 = 2"" printed after (iii); CH3CHO in presence of dilute NaOH"
+T2-2022-5633-Q02-ii,,2,,,,"any two of three, ""1 x 2 = 2"" printed after (iii); H2N-OH in presence of weak acid"
+T2-2022-5633-Q03,2,2,0.001 M | 7.8e-5 S cm^-1 | 390 S cm^2 mol^-1 (Lambda deg m),,,"undivided question, its mark 2 printed beside it"
+T2-2022-5633-Q04-ii,1,3,,,,"""1 x 3 = 3"" after (iii)"
+T2-2022-5633-Q04-iii,1,3,,,,"""1 x 3 = 3"" printed on this line; Mn^3+/Mn^2+"
+T2-2022-5633-Q07B-iii,1,3,,,,"""1 x 3 = 3"" printed on this line; plain hexagon with no inner bonds (cyclohexane ring) with one substituent -COONa, + NaOH; arrow left to right, ""CaO"" above, ""Delta"" below; no product printed"
+T2-2022-5633-Q10-a,1,3,Ni = 28 (atomic number),,,"""1 x 3 = 3"" after (c); [Ni(CO)4]"
+T2-2022-5641-Q03-i,1,2,,,,"Printed split 2x1=2. ""Benzoic acid does not undergo Friedel-Crafts reaction."""
+T2-2022-5641-Q04B-i,1,3,,,,Printed split 3x1=3. Nitrobenzene to Aniline.
+T2-2022-5641-Q08-i,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). Printed split 3x1=3. (i) expression for adsorption of gases on solids in the form of an equation."
+T2-2022-5641-Q08-ii,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). (ii) What is the slope of the graph ?"
+T2-2022-5641-Q08-iii,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). (iii) What does the intercept of the line represent ?"
+T2-2022-5641-Q10,3,3,298 K | 0.1 M (Cr3+) | 0.01 M (Fe2+) | E^o(Cr3+/Cr) = -0.75 V | E^o(Fe2+/Fe) = -0.45 V | log 10 = 1,,,Cr|Cr3+ (0.1 M)||Fe2+ (0.01 M)|Fe. Both E^o negative on a 300 dpi crop.
+T2-2022-5641-Q11A-ii,1,3,,,,Printed split 3x1=3 beside (iii). Why are E^o(M2+/M) values of Mn and Zn more negative than expected ? No values printed.
+T2-2022-5641-Q11B-i,1,3,3 (3d series),,"y axis 0, 100, 200, 300, 400, 500, 600, 700, 800, 900 kJ mol^-1 | Series 1 | Series 2 | Series 3","Line graph: y axis Delta_a H^(circled minus)/kJ mol^-1 (arrow up), ticks 0 to 900 in steps of 100; x axis Atomic number (arrow right), no numbers and no element names on it; three labelled broken lines, Series 3 top, Series 2 middle, Series 1 bottom (each label with an arrow from its line), all falling at the right end where they cross; no point values printed. Figure on p9, sub-parts on p11; printed split 3x1=3 on p9."
+T2-2022-5641-Q11B-ii,1,3,,,same as T2-2022-5641-Q11B-i,"Same graph as (i), on p9. ""second and third series"" printed in words."
+T2-2022-5641-Q11B-iii,1,3,,,same as T2-2022-5641-Q11B-i,"Same graph as (i), on p9."
+T2-2022-5641-Q12-ii,1,5,,,,Question split 1+1+1+2=5; 1 printed beside (ii). What is the effect of temperature on rate of reaction ?
+T2-2022-5641-Q12B-iv,2,5,1e-3 per sec (rate constant) | 5 g | 3 g | log 3 = 0.4771 | log 5 = 0.6990,,,"(iv)(b), 2 printed beside it. ""How long will 5 g of this reactant take to reduce to 3 g ?"""
+T2-2022-5642-Q03-i,,2,,,,"""(Any two)"" question, 2x1=2, so marks_part blank (D4). ""Benzaldehyde is less reactive than propanal in nucleophilic addition reactions."""
+T2-2022-5642-Q04B-i,1,3,3 (3d series),,"y axis 0, 100, 200, 300, 400, 500, 600, 700, 800, 900 kJ mol^-1 | Series 1 | Series 2 | Series 3","Line graph: y axis Delta_a H^(circled minus)/kJ mol^-1 (arrow up), ticks 0 to 900 in steps of 100; x axis Atomic number (arrow right), no numbers and no element names on it; three labelled broken lines, Series 3 top, Series 2 middle, Series 1 bottom (each label with an arrow from its line), all falling at the right end where they cross; no point values printed. Printed split 3x1=3."
+T2-2022-5642-Q04B-ii,1,3,,,same as T2-2022-5642-Q04B-i,"Same graph as (i). ""second and third series"" printed in words."
+T2-2022-5642-Q04B-iii,1,3,,,same as T2-2022-5642-Q04B-i,Same graph as (i). Text runs into the lower half of p5.
+T2-2022-5642-Q05A-iii,1,3,,,,Printed split 3x1=3 beside (iii). Number of ions produced in the solution from [PtCl2(NH3)4]Cl2.
+T2-2022-5642-Q10,3,3,298 K | 0.001 M (Zn2+) | 0.01 M (H+) | 1 bar (H2) | E^o(Zn2+/Zn) = -0.76 V | E^o(H+/H2) = 0.00 V | log 10 = 1,,,Zn|Zn2+ (0.001 M)||H+ (0.01 M)|H2 (g) (1 bar)|Pt (s). Signs read on a 250 dpi crop; 0.00 V printed with no sign.
+T2-2022-5642-Q11-i,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). Printed split 3x1=3. (i) expression for adsorption of gases on solids in the form of an equation."
+T2-2022-5642-Q11-ii,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). (ii) What is the slope of the graph ?"
+T2-2022-5642-Q11-iii,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). (iii) What does the intercept of the line represent ?"
+T2-2022-5642-Q12B-iv,2,5,1e-3 per sec (rate constant) | 5 g | 3 g | log 3 = 0.4771 | log 5 = 0.6990,,,"Question split 1+1+1+2=5; (iv)(b), 2 printed beside it. ""How long will 5 g of this reactant take to reduce to 3 g ?"""
+T2-2022-5643-Q02-i,,2,,,,"Test tube drawn open at the top, filled to about two thirds with dashed liquid; arrow pointing DOWN into the tube labelled AgNO3; arrow pointing RIGHT from the liquid to the label KI (KI is in the tube, AgNO3 is added). No numbers in the figure. ""(Any two)"" question, 2x1=2, so marks_part blank (D4). (i) What is the charge on AgI colloidal particles ?"
+T2-2022-5643-Q02-ii,,2,,,,"Test tube drawn open at the top, filled to about two thirds with dashed liquid; arrow pointing DOWN into the tube labelled AgNO3; arrow pointing RIGHT from the liquid to the label KI (KI is in the tube, AgNO3 is added). No numbers in the figure. ""(Any two)"" question, 2x1=2, so marks_part blank (D4). (ii) What is the reason for the origin of the charge on AgI ?"
+T2-2022-5643-Q02-iii,,2,,,,"Test tube drawn open at the top, filled to about two thirds with dashed liquid; arrow pointing DOWN into the tube labelled AgNO3; arrow pointing RIGHT from the liquid to the label KI (KI is in the tube, AgNO3 is added). No numbers in the figure. ""(Any two)"" question, 2x1=2, so marks_part blank (D4). (iii) If KI is added to AgNO3, what will be the charge on AgI colloidal particles ?"
+T2-2022-5643-Q04-i,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). Printed split 3x1=3. (i) expression for adsorption of gases on solids in the form of an equation."
+T2-2022-5643-Q04-ii,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). (ii) What is the slope of the graph ?"
+T2-2022-5643-Q04-iii,1,3,,,,"Graph, one figure for the question: y axis labelled y, Log x/m (arrow up); x axis labelled x, Log p (arrow right); origin O; straight line rising left to right, solid at upper right, dashed back to a positive intercept on the y axis; brace on the y axis from O to the intercept, with no label beside it; slope triangle on the solid part: base a, height b (right side), angle printed Q at the lower left vertex. No numbers printed in the figure (x, m, p are letters). (iii) What does the intercept of the line represent ?"
+T2-2022-5643-Q05A-i,1,3,4 (d^4),,,Printed split 3x1=3 beside (iii). Electronic configuration of d^4 if Delta_o > P (greater-than sign read on a crop).
+T2-2022-5643-Q05B-iii,1,3,,,,Printed split 3x1=3 beside (iii). IUPAC name of [Pt(NH3)2Cl2].
+T2-2022-5643-Q10,3,3,"298 K | 0.1 M (Zn2+) | 0.01 (Cd2+, no unit printed) | E^o(Zn2+/Zn) = -0.76 V | E^o(Cd2+/Cd) = -0.40 V | log 10 = 1",,,"Slip on the page: ""Zn|Zn2+ (0.1 M)||Cd2+ (0.01)|Cd"", the unit M is missing after 0.01. Both E^o negative on a 300 dpi crop."
+T2-2022-5643-Q11B-i,1,3,3 (3d series),,"y axis 0, 100, 200, 300, 400, 500, 600, 700, 800, 900 kJ mol^-1 | Series 1 | Series 2 | Series 3","Line graph: y axis Delta_a H^(circled minus)/kJ mol^-1 (arrow up), ticks 0 to 900 in steps of 100; x axis Atomic number (arrow right), no numbers and no element names on it; three labelled broken lines, Series 3 top, Series 2 middle, Series 1 bottom (each label with an arrow from its line), all falling at the right end where they cross; no point values printed. Printed split 3x1=3."
+T2-2022-5643-Q11B-ii,1,3,,,same as T2-2022-5643-Q11B-i,"Same graph as (i). ""second and third series"" printed in words."
+T2-2022-5643-Q11B-iii,1,3,,,same as T2-2022-5643-Q11B-i,Same graph as (i).
+T2-2022-5643-Q12B-iv,2,5,1e-3 per sec (rate constant) | 5 g | 3 g | log 3 = 0.4771 | log 5 = 0.6990,,,"Question split 1+1+1+2=5; (iv)(b), 2 printed beside it. ""How long will 5 g of this reactant take to reduce to 3 g ?"""
+T2-2022-5651-Q01-a,,2,,,,"""Do any two"", 1x2=2. Rate constant unit printed ""Lmol^-1 s^-1"" (exponents -1 and -1); no other number"
+T2-2022-5651-Q03-b,1,2,,,,"printed 1x2=2; ""Cannizzaro reaction"""
+T2-2022-5651-Q04-a,1,3,,,0 (origin),"printed 1x3=3; graph: straight line rising from the origin to the upper right; y-axis log([R]_0/[R]) with an upward arrow, x-axis Time with an arrow to the right"
+T2-2022-5651-Q04-b,1,3,,,same as T2-2022-5651-Q04-a,"printed 1x3=3; the line is called ""the curve"""
+T2-2022-5651-Q05A-ii,1,3,d^5 ion,,,printed 1x3=3; condition Delta_0 > P (sign read on the crop)
+T2-2022-5651-Q05A-iii,1,3,,,,printed 1x3=3
+T2-2022-5651-Q05B-ii-d1,,3,,,,"2 is printed beside (ii) as a whole, shared by its two demands; (i) carries 1; total 1+2"
+T2-2022-5651-Q06A-ii,1,3,,,,printed 1x3=3
+T2-2022-5651-Q06A-iii,1,3,,,,printed 1x3=3
+T2-2022-5651-Q08-c,1,3,,,,"printed 1x3=3; Zn, Cd and Hg"
+T2-2022-5651-Q09B-i,1,3,,,,"printed 1x3=3; CH3NH2, (CH3)3N, (CH3)2NH in aqueous solution, increasing basic strength"
+T2-2022-5651-Q09B-iii,1,3,,,,printed 1x3=3
+T2-2022-5651-Q10,3,3,,,,"one question with no parts, 3 printed beside it; formulas C6H7N, CHCl3, KOH"
+T2-2022-5651-Q11A-i,1,3,,,,"printed 1x3=3; CH3CN -> 'A' (above the arrow ""1. AlH(i-Bu)2"", below ""2. H2O""; 1. and 2. are step labels) -> 'B' (above H2N-OH, below H^+)"
+T2-2022-5651-Q11A-ii,1,3,,,,"printed 1x3=3; benzene ring with CHO at the upper right carbon and Br at the bottom carbon, one ring carbon between them (meta, 1,3)"
+T2-2022-5651-Q12-a,1,5,,,I | II,"marks 1+1+1+2=5 on p9; 1, 1, 1 and 2 on p11; ""Is silver plate the anode or cathode?"" (p11), no number in its own text; passage p9 prints no digits: only words (""two half reactions"", ""One mole of electric charge"", ""half a mole of a divalent metal ion such as Cu^2+"", ""one mole of electrolyte""); figure p9 (galvanic cell): left beaker I, electrode label ""Zinc Plate"", solution Zn^2+(aq) with its arrow pointing left into beaker I; right beaker II, electrode label ""Silver Plate"", solution Ag^+(aq) with its arrow pointing right into beaker II; inverted U-tube labelled ""Salt bridge"" (arrow pointing up to it) dips into both beakers; coiled outer wire joins the two electrodes through a round meter whose needle arrow points straight up; no concentration, voltage, + or - sign printed; I and II are the beaker labels"
+T2-2022-5651-Q12-b,1,5,,,same as T2-2022-5651-Q12-a,"no number in its own text (p11); figure p9: Zn plate in Zn^2+(aq) = left beaker I, Ag plate in Ag^+(aq) = right beaker II, salt bridge between them"
+T2-2022-5651-Q12B-d,2,5,1.5 M | 138.9 S cm^2 mol^-1,,,OR alternative to (d)(i)/(ii); 2 printed beside it
+T2-2022-5652-Q02-b,1,2,,,,"1 printed beside (b), 1x2=2 beside the question; ""Stephen reaction"""
+T2-2022-5652-Q05A-iii,1,3,,,,"printed 1x3=3; ""Heteroleptic complexes"""
+T2-2022-5652-Q05B-i-ii,,3,,,,"printed 2+1=3: the 2 belongs to (i) as a whole, shared by (i.i) and (i.ii); ""Tetrahydroxidozincate (II)"""
+T2-2022-5652-Q05B-ii,1,3,,,,"printed 2+1=3, second amount; crystal field splitting energy"
+T2-2022-5652-Q07-a,1,3,,,0 (origin),"printed 1x3=3; graph: straight line rising from the origin to the upper right; y-axis log([R]_0/[R]) with an upward arrow, x-axis Time with an arrow to the right"
+T2-2022-5652-Q07-b,1,3,,,same as T2-2022-5652-Q07-a,"printed 1x3=3; the line is called ""the curve"""
+T2-2022-5652-Q07-c,1,3,,,same as T2-2022-5652-Q07-a,printed 1x3=3; relationship between k and t_1/2 (half life period); the 1/2 is the symbol's subscript
+T2-2022-5652-Q08-b,1,3,,,,"printed 1x3=3; slip as printed: ""[Ti (H2O)]^3+ is coloured while [Sc (H2O)6]^3+ is colourless"": the first complex lacks the subscript 6"
+T2-2022-5652-Q09A-ii,1,3,,,,"printed 1x3=3; benzene ring with CHO at the upper right carbon and Br at the bottom carbon, one ring carbon between them (meta, 1,3)"
+T2-2022-5652-Q10,3,3,,,,"one question with no parts, 3 printed beside it; A = C2H7N (primary amine), C2H5I, C6H5SO2Cl, solid C insoluble in alkali"
+T2-2022-5652-Q12-a,1,5,,,I | II,"marks 1+1+1+2=5 on p9; 1, 1, 1 and 2 on p11; ""Is silver plate the anode or cathode?"" (p11), no number in its own text; passage p9 prints no digits: only words (""two half reactions"", ""One mole of electric charge"", ""half a mole of a divalent metal ion such as Cu^2+"", ""one mole of electrolyte""); figure p9 (galvanic cell): left beaker I, electrode label ""Zinc Plate"", solution Zn^2+(aq) with its arrow pointing left into beaker I; right beaker II, electrode label ""Silver Plate"", solution Ag^+(aq) with its arrow pointing right into beaker II; inverted U-tube labelled ""Salt bridge"" (arrow pointing up to it) dips into both beakers; coiled outer wire joins the two electrodes through a round meter whose needle arrow points straight up; no concentration, voltage, + or - sign printed; I and II are the beaker labels"
+T2-2022-5652-Q12-b,1,5,,,same as T2-2022-5652-Q12-a,"no number in its own text (p11); figure p9: Zn plate in Zn^2+(aq) = left beaker I, Ag plate in Ag^+(aq) = right beaker II, salt bridge between them"
+T2-2022-5652-Q12A-d-i,1,5,E_cell = 0,,same as T2-2022-5652-Q12-a,"printed 1x2=2 for (d)(i) and (ii) (p11); Zn^2+ and Ag^+; figure p9: Zn plate in Zn^2+(aq) = left beaker I, Ag plate in Ag^+(aq) = right beaker II, salt bridge between them"
+T2-2022-5653-Q02-a,1,2,,,,"printed 1x2=2; CH3COOH, ClCH2COOH, FCH2COOH (Acid strength), increasing order"
+T2-2022-5653-Q02-b,1,2,,,,"printed 1x2=2; CH3CHO, CH3CH2OH, CH3CH2CH3 (Boiling Points), increasing order"
+T2-2022-5653-Q05-a,1,3,,,,printed 1x3=3; complex K3[Cr(C2O4)3]
+T2-2022-5653-Q05-c,1,3,,,,"printed 1x3=3; ""What are ambidentate ligands ?"""
+T2-2022-5653-Q07-a,1,3,,,0 (origin),"printed 1x3=3; graph: straight line rising from the origin to the upper right; y-axis log([R]_0/[R]) with an upward arrow, x-axis Time with an arrow to the right"
+T2-2022-5653-Q07-b,1,3,,,same as T2-2022-5653-Q07-a,"printed 1x3=3; the line is called ""the curve"""
+T2-2022-5653-Q07-c,1,3,,,same as T2-2022-5653-Q07-a,printed 1x3=3; relationship between k and t_1/2 (half life period); the 1/2 is the symbol's subscript
+T2-2022-5653-Q08-a,1,3,,,,printed 1x3=3; good catalysts
+T2-2022-5653-Q08-c,1,3,,,,printed 1x3=3; Cr^2+ is a strong reducing agent
+T2-2022-5653-Q11A-ii,1,3,,,,"printed 1x3=3; benzene ring with CHO at the upper right carbon and Br at the bottom carbon, one ring carbon between them (meta, 1,3)"
+T2-2022-5653-Q12-a,1,5,,,I | II,"marks 1+1+1+2=5 on p9; 1, 1, 1 and 2 on p11; ""Is silver plate the anode or cathode?"" (p11), no number in its own text; passage p9 prints no digits: only words (""two half reactions"", ""One mole of electric charge"", ""half a mole of a divalent metal ion such as Cu^2+"", ""one mole of electrolyte""); figure p9 (galvanic cell): left beaker I, electrode label ""Zinc Plate"", solution Zn^2+(aq) with its arrow pointing left into beaker I; right beaker II, electrode label ""Silver Plate"", solution Ag^+(aq) with its arrow pointing right into beaker II; inverted U-tube labelled ""Salt bridge"" (arrow pointing up to it) dips into both beakers; coiled outer wire joins the two electrodes through a round meter whose needle arrow points straight up; no concentration, voltage, + or - sign printed; I and II are the beaker labels"
+T2-2022-5653-Q12-b,1,5,,,same as T2-2022-5653-Q12-a,"no number in its own text (p11); figure p9: Zn plate in Zn^2+(aq) = left beaker I, Ag plate in Ag^+(aq) = right beaker II, salt bridge between them"
+T2-2022-5653-Q12A-d-i,1,5,E_cell = 0,,same as T2-2022-5653-Q12-a,"printed 1x2=2 for (d)(i) and (ii) (p11); Zn^2+ and Ag^+; figure p9: Zn plate in Zn^2+(aq) = left beaker I, Ag plate in Ag^+(aq) = right beaker II, salt bridge between them"
+T2-2022-56B5-Q02-d2,,2,,,,"2 is printed once for the whole unlabelled question (two demands); E^o_cell with superscript o, no value"
+T2-2022-56B5-Q04-i,1,3,,,,printed 3x1=3
+T2-2022-56B5-Q05B-iii,1,3,,,,printed 3x1=3
+T2-2022-56B5-Q06A-i,1,3,,,,"printed 3x1=3; ""Lyophilic sol"", with an example"
+T2-2022-56B5-Q06A-iii,1,3,,,,"printed 3x1=3; ""Multimolecular colloid"", with an example"
+T2-2022-56B5-Q07A-ii,1,3,,,,"printed 3x1=3; ""Gabriel phthalimide synthesis"""
+T2-2022-56B5-Q10A-iii,1,3,,,,printed 3x1=3; alpha-hydrogens of aldehydes and ketones
+T2-2022-56B5-Q10B-iii,1,3,,,,"printed 3x1=3; reaction of (A), molecular formula C5H10O in the lead-in, with NaHSO3; no numbers but formula subscripts"
+T2-2022-56B5-Q11-iii-II,,3,3d series,,,"printed 3x1=3 for (i), (ii), (iii): the 1 of (iii) is shared by (I) and (II); 3d stands in the lead-in of (iii)"
+T2-2022-56B5-Q12A-iv-I,,5,,,,"printed 1+1+1+2=5: the 2 of (iv) is shared by (I) and (II); drawn: saturated six-membered ring (cyclohexane, no double bonds) with -OH at its right corner; arrow to the right with CrO3 above, nothing below, no product"
+T2-2022-56B5-Q12A-iv-II,,5,,,,"printed 1+1+1+2=5: the 2 of (iv) is shared by (I) and (II); drawn: benzene ring (three double bonds) with -CHO at its right corner; arrow to the right with HCN above, nothing below, no product"
+T2-2022C-5661-Q03-a,1,2,,,,"printed 2x1=2; Cl-CH2-COOH, Cl-CH(Cl)-COOH (second Cl drawn below the CH), CCl3-COOH; increasing acidic strength"
+T2-2022C-5661-Q04A-i,1,3,,,0 (origin) | [R_0] (label at the y-intercept),"printed 3x1=3; graph: straight line falling from the point [R_0] on the y-axis to the lower right, ending above the x-axis; y-axis ""Concentration of R"" with an upward arrow, x-axis ""Time"" with an arrow to the right, 0 at the origin"
+T2-2022C-5661-Q04A-ii,1,3,,,same as T2-2022C-5661-Q04A-i,"printed 3x1=3; the line is called ""the curve"""
+T2-2022C-5661-Q04A-iii,1,3,,,same as T2-2022C-5661-Q04A-i,printed 3x1=3; units of the rate constant k
+T2-2022C-5661-Q06A-a,1,3,,,,"printed 3x1=3; figure: electrophoresis set-up, U-tube with a side tube from a reservoir (bulb) joined at the bottom through a stop cock; left arm: electrode labelled Cathode with a circled minus, right arm: electrode labelled Anode with a circled plus; labels Reservoir, Cathode, Anode, Initial level, Water (dispersion medium), Colloidal solution, Stop cock; particles drawn as circled minus signs, arrows down the cathode arm, along the bend to the right and up the anode arm; circled minus particles gathered round the anode; no numbers printed in the figure"
+T2-2022C-5661-Q06A-b,1,3,,,,"printed 3x1=3; same figure as T2-2022C-5661-Q06A-a, no numbers in it"
+T2-2022C-5661-Q06A-c,1,3,,,,"printed 3x1=3; same figure as T2-2022C-5661-Q06A-a, no numbers in it"
+T2-2022C-5661-Q07,3,3,0.001 mol L^-1 | 3.905e-5 S cm^-1 | Lambda_m^o = 390.5 S cm^2 mol^-1,,,"one question with no parts, 3 printed beside it; exponents -5, -1, 2, -1 read on the crop"
+T2-2022C-5661-Q10A-a,1,3,,,,printed 3x1=3
+T2-2022C-5661-Q11-b,1,3,,,,printed 3x1=3
+T2-2022C-5661-Q12-b,1,5,,,,printed 1+1+1+2=5 on p9; propanal and propanone; the passage number (propan-2-ol) belongs to the first sub-part
+T2-2022C-5662-Q02-a,,2,,,,"""Any two"", 2x1=2; Molar Conductivity (Lambda_m)"
+T2-2022C-5662-Q02-b,,2,,,,"""Any two"", 2x1=2; unit of Lambda_m"
+T2-2022C-5662-Q04,3,3,0.001 mol L^-1 | 3.905e-5 S cm^-1 | Lambda_m^o = 390.5 S cm^2 mol^-1,,,"one question with no parts, 3 printed beside it; exponents -5, -1, 2, -1 read on the crop"
+T2-2022C-5662-Q05A-a,1,3,,,,"printed 3x1=3; figure: electrophoresis set-up, U-tube with a side tube from a reservoir (bulb) joined at the bottom through a stop cock; left arm: electrode labelled Cathode with a circled minus, right arm: electrode labelled Anode with a circled plus; labels Reservoir, Cathode, Anode, Initial level, Water (dispersion medium), Colloidal solution, Stop cock; particles drawn as circled minus signs, arrows down the cathode arm, along the bend to the right and up the anode arm; circled minus particles gathered round the anode; no numbers printed in the figure"
+T2-2022C-5662-Q05A-b,1,3,,,,"printed 3x1=3; same figure as T2-2022C-5662-Q05A-a, no numbers in it"
+T2-2022C-5662-Q05A-c,1,3,,,,"printed 3x1=3; same figure as T2-2022C-5662-Q05A-a, no numbers in it"
+T2-2022C-5662-Q07A-i,1,3,,,0 (origin) | [R_0] (label at the y-intercept),"printed 3x1=3; graph: straight line falling from the point [R_0] on the y-axis to the lower right, ending above the x-axis; y-axis ""Concentration of R"" with an upward arrow, x-axis ""Time"" with an arrow to the right, 0 at the origin"
+T2-2022C-5662-Q07A-ii,1,3,,,same as T2-2022C-5662-Q07A-i,"printed 3x1=3; the line is called ""the curve"""
+T2-2022C-5662-Q07A-iii,1,3,,,same as T2-2022C-5662-Q07A-i,printed 3x1=3; units of the rate constant k
+T2-2022C-5662-Q08-b,2,3,,,,"2 printed beside (b), 1 beside (a); drawn: benzene ring with one NO2 at the top carbon (nitrobenzene) -> A (Sn/HCl above the arrow, nothing below) -> B ((CH3CO)2O above, Pyridine below)"
+T2-2022C-5663-Q01-b,1,2,,,,"printed 2x1=2; drawn: benzene ring with OH at the upper right carbon and CHO at the lower right carbon, neighbouring carbons (ortho, 1,2)"
+T2-2022C-5663-Q04A-a,1,3,,,,"printed 3x1=3; figure: electrophoresis set-up, U-tube with a side tube from a reservoir (bulb) joined at the bottom through a stop cock; left arm: electrode labelled Cathode with a circled minus, right arm: electrode labelled Anode with a circled plus; labels Reservoir, Cathode, Anode, Initial level, Water (dispersion medium), Colloidal solution, Stop cock; particles drawn as circled minus signs, arrows down the cathode arm, along the bend to the right and up the anode arm; circled minus particles gathered round the anode; no numbers printed in the figure"
+T2-2022C-5663-Q04A-b,1,3,,,,"printed 3x1=3; same figure as T2-2022C-5663-Q04A-a, no numbers in it"
+T2-2022C-5663-Q04A-c,1,3,,,,"printed 3x1=3; same figure as T2-2022C-5663-Q04A-a, no numbers in it"
+T2-2022C-5663-Q06A-i,1,3,,,0 (origin) | [R_0] (label at the y-intercept),"printed 3x1=3; graph: straight line falling from the point [R_0] on the y-axis to the lower right, ending above the x-axis; y-axis ""Concentration of R"" with an upward arrow, x-axis ""Time"" with an arrow to the right, 0 at the origin"
+T2-2022C-5663-Q06A-ii,1,3,,,same as T2-2022C-5663-Q06A-i,"printed 3x1=3; the line is called ""the curve"""
+T2-2022C-5663-Q06A-iii,1,3,,,same as T2-2022C-5663-Q06A-i,printed 3x1=3; units of the rate constant k
+T2-2022C-5663-Q07,3,3,2.5e-4 M | 5.25e-5 S cm^-1 | Lambda_m^o = 400 S cm^2 mol^-1,,,"one question with no parts, 3 printed beside it; exponents -4, -5, -1, 2, -1 read on the crop"
+T2-2022C-5663-Q10A-c,1,3,3d transition series,,,"printed 3x1=3; 3d stands in the lead-in, which lists the symbols Sc Ti V Cr Mn Fe Co Ni Cu Zn without numbers; ""highest third ionisation enthalpy"""
+T2-2022C-5663-Q10B-d2,,3,,,,"3 is printed once for the whole OR alternative (two demands); ""Write two characteristics of transition elements"""
+T2-2022C-56B6-Q04-ii,1,3,,,,"printed 3x1=3; Cu^2+ coloured, Cu^+ colourless in aqueous solution"
+T2-2022C-56B6-Q04-iii,1,3,,,,"printed 3x1=3; E^o for the Mn^2+/Mn couple, no value printed"
+T2-2022C-56B6-Q05A,3,3,40 s^-1 | 1/10 | log 10 = 1,,,"3 printed beside (a); printed ""its 1/10 th value ? [log 10 = 1]"""
+T2-2022C-56B6-Q06B-i-II,,3,,,,3 is printed once for the whole of (b); (II) high pressure
+T2-2022C-56B6-Q06B-ii-d1,,3,,,,"3 is printed once for the whole of (b); ""Why is adsorption exothermic in nature ?"""
+T2-2022C-56B6-Q07-d2,,3,,,,"3 is printed once for the whole unlabelled question; ""Why do transition metals have higher enthalpies of atomisation ?"""
+T2-2022C-56B6-Q08-a-ii,,3,atomic number Fe = 26 | atomic number Co = 27,,,"printed 2+1=3: the 2 of (a) is shared by (i) and (ii); complex printed ""[Co(ox)3]^-3"" (minus before the 3, while (i) prints [FeF6]^3-)"
+T2-2022C-56B6-Q08-b,1,3,,,,"printed 2+1=3, second amount; ""Hexaamminecobalt(III)chloride"""
+T2-2022C-56B6-Q09A-i,1,3,,,,printed 3x1=3; ethanal with LiAlH4
+T2-2022C-56B6-Q09A-ii,1,3,,,,printed 3x1=3; ethanal with dil NaOH
+T2-2022C-56B6-Q09B-i,1,3,2 (locant in 2-chloroethanoic acid),,,"printed 3x1=3; ""Ethanoic acid to 2-chloroethanoic acid"""
+T2-2022C-56B6-Q09B-iii,1,3,,,,printed 3x1=3; CH3-CH=CH-CH2-CN to CH3-CH=CH-CH2-CHO
+T2-2022C-56B6-Q10A-iii,1,3,,,,"printed 3x1=3; drawn: benzene ring with one CONH2 at the upper right carbon (benzamide) -> A (Br2 + KOH (aq.) above the arrow, nothing below) -> B ((CH3CO)2O above, Pyridine below)"
+T2-2022C-56B6-Q10B,3,3,,,,"one alternative with no parts, 3 printed beside it; Hinsberg method, primary, secondary and tertiary amines"
+T2-2022C-56B6-Q11-b,1,3,,,,printed 3x1=3
+T2-2022C-56B6-Q12-iii,1,5,,,,"printed 1+1+1+2=5; no number in its own text; the passage on p9 prints no digits (only ""taken as zero"" in words)"
+T2-2022C-56B6-Q12B-iv,2,5,25 deg C | 2Ag^+ (0.01 M) | Zn^2+ (0.1 M) | 2Ag | E^o_cell = 1.56 V | log 2 = 0.3010 | log 3 = 0.4771 | log 10 = 1,,,"printed 1+1+1+2=5, fourth amount; cell reaction Zn (s) + 2Ag^+ (0.01 M) -> Zn^2+ (0.1 M) + 2Ag (s); the 2s are coefficients"

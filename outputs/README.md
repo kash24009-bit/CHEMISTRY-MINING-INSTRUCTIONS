@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T10:02:24Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T10:28:05Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-1002-24718r.json](vault/CHE-VAULT-B07-20261228-1002-24718r.json) · 24718 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-1028-24718r.json](vault/CHE-VAULT-B07-20261228-1028-24718r.json) · 24718 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 7344 question rows saved · years closed: 2023
@@ -19,7 +19,6 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (CHE-08 Y§11)
 - Y2022 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; CHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -149,6 +148,7 @@ Optional (yours)
 - [CHE-YEAR-2025.xlsx](reports/CHE-YEAR-2025.xlsx)
 - [CHE-YEAR-2026.xlsx](reports/CHE-YEAR-2026.xlsx)
 - [CHE-YEAR-CLOSE-2023.md](reports/CHE-YEAR-CLOSE-2023.md)
+- [CHE-YEARCHECK-2022.md](reports/CHE-YEARCHECK-2022.md)
 - [CHE-YEARCHECK-2023.md](reports/CHE-YEARCHECK-2023.md)
 - [CHE-YEARCHECK-2024.md](reports/CHE-YEARCHECK-2024.md)
 - [CHE-YEARCHECK-2025.md](reports/CHE-YEARCHECK-2025.md)
