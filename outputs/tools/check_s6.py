@@ -216,7 +216,11 @@ def prepare(unit):
 
 def first_codes(unit):
     if rnd(unit) > 1:                             # round 2: the codes in the vault now
-        return {r["instance_id"]: r["code"] for r in rd(os.path.join(VAULT, "j", "CLASSIFY.csv"))}
+        import importlib.util
+        sp = importlib.util.spec_from_file_location("pyqkit", os.environ.get("CHE_KIT", "/home/claude/pyqkit.py"))
+        kit = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(kit)
+        return {r["instance_id"]: r["code"] for r in kit.table(VAULT, "j/CLASSIFY.csv")}   # ERRATA applied
     d = done_dir(unit)
     return {r["instance_id"]: r["code"] for r in rd(os.path.join(d, f"{unit}__DECISIONS.csv"))}
 
