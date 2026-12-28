@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T10:01:57Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T10:02:24Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-1001-24718r.json](vault/CHE-VAULT-B07-20261228-1001-24718r.json) · 24718 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-1002-24718r.json](vault/CHE-VAULT-B07-20261228-1002-24718r.json) · 24718 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 7344 question rows saved · years closed: 2023
@@ -138,6 +138,7 @@ Optional (yours)
 
 ## Reports
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
+- [CHE-2022-FIT-PROOF.md](reports/CHE-2022-FIT-PROOF.md)
 - [CHE-2023-VI-FIT-PROOF.md](reports/CHE-2023-VI-FIT-PROOF.md)
 - [CHE-FINAL-CHECK-2023.txt](reports/CHE-FINAL-CHECK-2023.txt)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
@@ -153,6 +154,7 @@ Optional (yours)
 - [CHE-YEARCHECK-2025.md](reports/CHE-YEARCHECK-2025.md)
 - [CHE-YEARCHECK-2026.md](reports/CHE-YEARCHECK-2026.md)
 - [CHE-YEARCHECK-2027.md](reports/CHE-YEARCHECK-2027.md)
+- [fit-proof-2022](reports/fit-proof-2022)
 
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
