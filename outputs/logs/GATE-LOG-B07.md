@@ -755,3 +755,7 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-28T12:49:58Z | checkpoint | Five-year audit of chapter 10: rulings and pairs
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B07-20261228-1249-25770r.json
+
+## 2026-12-28T12:52:17Z | checkpoint | Five-year audit done: all 11 chapters, summary
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B07-20261228-1252-25770r.json
