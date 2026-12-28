@@ -282,7 +282,7 @@ def sections(pid):
         if b['paper_id'] == pid:
             out = []
             for s in b['sections'].split(';'):
-                name, rng, *_ = s.split(':'); lo, hi = rng.split('-'); out.append((name, int(lo), int(hi)))
+                name, rng, *_ = s.split(':'); lo, hi = (rng.split('-') + [rng])[:2]; out.append((name, int(lo), int(hi)))
             return out
     return []
 
