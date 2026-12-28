@@ -767,3 +767,10 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-28T13:15:12Z | checkpoint | Twist map chapters 02 to 05
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B07-20261228-1315-25770r.json
+
+## 2026-12-28T13:24:15Z | S8-FILES-2022 | OTHER | GATE PASS
+- part files: ERRATA 20
+- merged 20 row(s) into l1/ERRATA.csv · now 1392
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B07-20261228-1324-25790r.json

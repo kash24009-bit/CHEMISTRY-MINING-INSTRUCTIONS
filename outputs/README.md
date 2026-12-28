@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T13:15:13Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T13:24:16Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-1315-25770r.json](vault/CHE-VAULT-B07-20261228-1315-25770r.json) · 25770 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-1324-25790r.json](vault/CHE-VAULT-B07-20261228-1324-25790r.json) · 25790 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 7344 question rows saved · years closed: 2023
@@ -13,7 +13,7 @@ Done
 - 2025: 23 file(s) fully mined
 - 2024: 20 file(s) fully mined
 - 2023: 40 file(s) fully mined
-- 2022: 20 file(s) fully mined
+- 2022: 40 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
