@@ -5,19 +5,19 @@ Each chapter was read by a fresh reader; the rulings with their reasons are in C
 
 | Chapter | Same question, other codes | Close code pairs | Close row pairs on file | Codes used once | Look-alike names | Loose repeat groups read (no 2022 row) | Rows that changed code in the audit | of them by year | New codes | Codes merged |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 01 | 2 different | 13 different | 58 | 29 keep | 5 keep | 8 right | 4 | 2023: 1, 2025: 3 | none | none |
+| 01 | 2 different | 13 different | 58 | 29 keep | 5 keep | 8 right | 4 | 2023: 1, 2025: 3 | CH-01-086 | none |
 | 02 | 4 different | 63 different | 389 | 45 keep | 22 keep | 9 right | 11 | 2023: 8, 2025: 3 | CH-02-123 | none |
 | 03 | none | 38 different | 107 | 29 keep | 20 keep | 10 right | 2 | 2023: 1, 2024: 1 | CH-03-088 | none |
-| 04 | 1 different | 62 different, 1 same | 552 | 30 keep, 1 merge | 11 keep | 16 right | 20 | 2023: 4, 2025: 12, 2026: 4 | CH-04-107, CH-04-108, CH-04-109, CH-04-110, CH-04-111 | none |
-| 05 | 1 different | 34 different | 159 | 33 keep, 1 merge | 18 keep | 13 right | 2 | 2025: 2 | none | none |
+| 04 | 1 different | 62 different, 1 same | 552 | 30 keep, 1 merge | 11 keep | 16 right | 23 | 2023: 7, 2025: 12, 2026: 4 | CH-04-107, CH-04-108, CH-04-109, CH-04-110, CH-04-111 | CH-04-091, CH-04-093 |
+| 05 | 1 different | 34 different | 159 | 33 keep, 1 merge | 18 keep | 13 right | 5 | 2024: 3, 2025: 2 | none | CH-05-077 |
 | 06 | 2 different | 52 different | 190 | 25 keep | 1 keep | 7 right | 0 | none | none | none |
 | 07 | none | 70 different | 180 | 37 keep | none | 12 right | 4 | 2023: 3, sample paper: 1 | CH-07-094, CH-07-095 | none |
 | 08 | 3 same | 184 different | 928 | 39 keep | 7 keep | 13 right | 15 | 2023: 6, 2024: 6, 2025: 1, 2026: 2 | none | none |
-| 09 | none | 80 different | 220 | 46 keep | 11 keep | 12 right | 8 | 2023: 5, 2025: 3 | CH-09-115, CH-09-116, CH-09-117 | none |
-| 10 | 3 different | 57 different | 348 | 18 keep | 3 keep | 27 right, 2 split | 3 | 2024: 1, 2025: 2 | none | none |
+| 09 | none | 80 different | 220 | 46 keep | 11 keep | 12 right | 14 | 2022: 3, 2023: 5, 2025: 3, 2026: 3 | CH-09-115, CH-09-116, CH-09-117 | CH-09-059 |
+| 10 | 3 different | 57 different | 348 | 18 keep | 3 keep | 27 right, 2 split | 3 | 2024: 1, 2025: 2 | CH-10-072 | none |
 | 12 | none | none | 37 | 15 keep | 5 keep | none | 0 | none | none | none |
 
-Totals: 1436 rulings, 3168 close row pairs on file, 129 loose groups read, 69 rows changed code, 12 new codes, 0 codes merged.
+Totals: 1436 rulings, 3168 close row pairs on file, 129 loose groups read, 81 rows changed code, 14 new codes, 4 codes merged.
 
 ## Every row that changed code in the audit
 - CH-01-061 → CH-01-086 (Name a semipermeable membrane for reverse osmosis): 2025-5621-Q29-a-d2, 2025-5622-Q30-a-d2, 2025-5623-Q29-a-d2
@@ -32,7 +32,10 @@ Totals: 1436 rulings, 3168 close row pairs on file, 129 loose groups read, 69 ro
 - CH-04-041 → CH-04-111 (Value of the spin-only magnetic moment of a 3d ion (MCQ)): 2025-5611-Q03, 2025-5612-Q14, 2025-5613-Q02
 - CH-04-052 → CH-04-107 (Name an oxoanion whose metal shows its group number state): 2023-5641-Q34B-i, 2023-5642-Q35B-i, 2023-5643-Q33B-i, 2025-5661-Q32B-ii, 2025-5662-Q33B-ii, 2025-5663-Q31B-ii
 - CH-04-065 → CH-04-110 (Common oxidation states of cerium (MCQ)): 2026C-56B7-Q07
+- CH-04-091 → CH-04-012 (Transition or non-transition metal judged from its d orbitals (A-R)): 2023-5621-Q17
+- CH-04-093 → CH-04-017 (Electrode potential or reducing power from an ion's stable configuration (A-R)): 2023-5633-Q18, 2023-56B-Q16
 - CH-05-037 → CH-05-005 (Explain hybridisation, shape and magnetic nature using valence bond theory): 2025-5623-Q25-a-i, 2025-5623-Q25-a-ii
+- CH-05-077 → CH-05-037 (State the hybridisation, shape, spin or magnetic nature of a complex): 2024-5631-Q33-e-ii, 2024-5632-Q31-e-ii, 2024-5633-Q32-e-ii
 - CH-07-043 → CH-07-095 (Compare the acidity of two phenols from pKa values): SQP2627-043-Q29B-III
 - CH-07-074 → CH-07-094 (Write the alkene formed from a tertiary alcohol and copper): 2023-5621-Q26B-iii, 2023-5622-Q30B-iii, 2023-5623-Q27B-iii
 - CH-08-017 → CH-08-016 (Write the Etard reaction of toluene with chromyl chloride): 2026-5652-Q23-a
@@ -41,6 +44,7 @@ Totals: 1436 rulings, 3168 close row pairs on file, 129 loose groups read, 69 ro
 - CH-08-078 → CH-08-079 (Distinguish a carboxylic acid from another compound with sodium bicarbonate): 2024-5621-Q32A-iii, 2024-5622-Q33A-iii, 2024-5623-Q31A-iii
 - CH-09-048 → CH-09-116 (Basic strength of substituted anilines (MCQ)): 2023-5623-Q03
 - CH-09-049 → CH-09-116 (Basic strength of substituted anilines (MCQ)): 2023C-56C1-Q07
+- CH-09-059 → CH-09-007 (Write the acylation of an amine with an acid chloride or anhydride): 2026C-5671-Q33B-i-I, 2026C-5672-Q32B-i-I, 2026C-5673-Q31B-i-I, T2-2022-5641-Q09A-i, T2-2022-5642-Q06A-i, T2-2022-5643-Q06A-i
 - CH-09-063 → CH-09-115 (Storage and decomposition of benzenediazonium chloride (A-R)): 2023C-56C1-Q18, 2023C-56C2-Q15, 2023C-56C3-Q17
 - CH-09-067 → CH-09-117 (Identify the diazonium salt and azo dye made from aniline): 2025-5611-Q20-b, 2025-5612-Q17-b, 2025-5613-Q20-b
 - CH-10-031 → CH-10-072 (Define primary structure or tell it from secondary structure): 2024-5643-Q26-b, 2025C-56S1-Q17-b, 2025C-56S3-Q19-b
