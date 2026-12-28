@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5611-Q01-d2,CH-03-014,H,"demand is to name two factors changing the rate (concentration, temperature), 1/2 each; no reason or definition in this part"
+T2-2022-5612-Q01-b-ii,CH-03-004,H,"unit of k from the given order (first order: s^-1), written answer, so not the MCQ code CH-03-028"
+T2-2022-5613-Q03-d1,CH-03-032,H,definition of a complex reaction: products formed through a sequence of elementary reactions; the order/molecularity demand is the other part
+T2-2022-5641-Q12-i,CH-03-070,H,"overall order as the sum of the powers in the given rate law (1/2 + 3/2 = 2); no judgement whether elementary, so not CH-03-017"
+T2-2022-5641-Q12-iii,CH-03-065,H,definition of rate: change in concentration of reactants or products per unit time
+T2-2022-5651-Q01-b,CH-03-020,H,"changed concentration put into rate = k[A]^2 gives the factor 9; written answer, so not the MCQ code CH-03-078"
+T2-2022-5651-Q04-a,CH-03-008,H,"order read from the straight-line plot of log([R]0/[R]) against time; the unit of k is not asked in this part, so not CH-03-071"
+T2-2022-56B5-Q09,CH-03-005,H,"first order integrated rate equation with one extent (25% in 30 min) for k, then t1/2 = 0.693/k from it; no ratio of two extents, so not CH-03-040"
