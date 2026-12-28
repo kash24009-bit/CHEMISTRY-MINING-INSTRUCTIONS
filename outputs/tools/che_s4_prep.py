@@ -324,6 +324,8 @@ def prepare(a):
         ofid[p] = f[0]['file_id'] if f else None
     # text layers
     kinds = classify_pages(pdf)
+    for _p in [int(x) for x in (getattr(a, 'english', '') or '').split(',') if x.strip()]:   # B07: English pages settled on the images at S1
+        kinds[_p] = 'en'
     s_q = segment(pdf, sorted(kinds), kinds)
     o_q, o_pdf = {}, {}
     for p in opids:
@@ -629,7 +631,7 @@ def add_repeat(a):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--pid', required=True); ap.add_argument('--fid', default=''); ap.add_argument('--pdf', default='')
-    ap.add_argument('--series', default=''); ap.add_argument('--compare', default=''); ap.add_argument('--exclude', default='')
+    ap.add_argument('--english', default='', help='English pages settled on the images, e.g. 3,5,7,9,11 (B07)'); ap.add_argument('--series', default=''); ap.add_argument('--compare', default=''); ap.add_argument('--exclude', default='')
     ap.add_argument('--out', default=''); ap.add_argument('--write-repeats', action='store_true'); ap.add_argument('--repeats', default='')
     ap.add_argument('--add-repeat', action='store_true'); ap.add_argument('--q', default=''); ap.add_argument('--origin-q', default='')
     ap.add_argument('--page', default=''); ap.add_argument('--only', default='')
