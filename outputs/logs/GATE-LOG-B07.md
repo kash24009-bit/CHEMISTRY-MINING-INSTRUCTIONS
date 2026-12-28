@@ -763,3 +763,7 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-28T12:56:47Z | checkpoint | Twist map chapter 01; teacher edition tool for five years (preview)
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B07-20261228-1256-25770r.json
+
+## 2026-12-28T13:15:12Z | checkpoint | Twist map chapters 02 to 05
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B07-20261228-1315-25770r.json
