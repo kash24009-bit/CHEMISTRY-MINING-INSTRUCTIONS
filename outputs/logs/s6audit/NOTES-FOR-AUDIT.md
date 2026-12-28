@@ -19,3 +19,8 @@
 - T2-2022-5611-Q05B-i, -ii, -iii on 018, 013, 001 as split parts; 092 holds the one-row version of such a question.
 ## Coordinator's point (2026-12-28)
 - In C2 read the loose (not word-for-word) repeat groups with no 2022 row too, chapter by chapter; give the number read and what changed in each chapter's audit line.
+## Chapter 08
+- Propanal against propanone: 5622-Q07B-ii prints iodoform, so 078; but 2025-5621-Q31A-b, 2025-5653-Q21-b and 2025C-56S1-Q33B-ii-II also print iodoform and sit on 009.
+- Parts of the "identify X" questions (T2-2022-5611-Q09-ii/-iii, T2-2022-56B5-Q10B-ii/-iii) are coded by their own demand (053, 038, 001, 115), as 2025-56B-Q32A-a-ii/-iii were; 2024-5651-Q33A-ii-1, -ii-2 and -iii stay on 057, whose skeleton pays each reaction asked.
+- M-confidence rows of the sort: T2-2022-5623-Q04A-ii, -Q04A-iii, -Q01-iii; T2-2022-5631-Q11B-i; T2-2022-5622-Q07B-ii; T2-2022-5611-Q09-ii, -iii; T2-2022-5633-Q02-iii; T2-2022-56B5-Q10B-ii, -iii; T2-2022-5641-Q07.
+- T2-2022-5631-Q11B-i is typed CON; its scheme pays only the compound named (queue).

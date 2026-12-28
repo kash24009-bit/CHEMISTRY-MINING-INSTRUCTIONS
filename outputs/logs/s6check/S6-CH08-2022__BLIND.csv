@@ -1,0 +1,13 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5621-Q06A-ii,CH-08-077,H,"Decarboxylation: sodium salt with NaOH and CaO, heat, gives the hydrocarbon with one carbon fewer (cyclohexane)"
+T2-2022-5621-Q06B-iii,CH-08-053,H,"Condensation of a ketone with an ammonia derivative: structure of the 2,4-dinitrophenylhydrazone of propanone"
+T2-2022-5623-Q01-iii,CH-08-055,H,"Tollens' reagent oxidises the aldehyde to the carboxylate; the product asked, not a test to tell compounds apart"
+T2-2022-5623-Q04B-i,CH-08-005,H,Order of aldehydes and ketones by reactivity towards HCN (steric and +I effects); only the order is paid
+T2-2022-5631-Q09A-i,CH-08-037,H,"Grignard reagent adds to a ketone, then hydrolysis, to the tertiary alcohol; product asked"
+T2-2022-5631-Q09B-i,CH-08-020,H,Acyl chloride with dialkylcadmium gives the ketone (propanone)
+T2-2022-5631-Q11B-i,CH-08-004,H,"Aldehyde against ketone in nucleophilic addition; only the more reactive compound is named, as the skeleton allows"
+T2-2022-5632-Q01-iii,CH-08-010,H,Order of substituted benzoic acids by acid strength from the effect of NO2 and OCH3 groups; only the order is paid
+T2-2022-5652-Q02-b,CH-08-101,H,"Stephen reaction by name: nitrile with SnCl2 and HCl to the imine, then H3O+ to the aldehyde; CH-08-018 is only the reagent or product"
+T2-2022-56B5-Q12-ii,CH-08-005,H,Order of aldehydes and ketones by reactivity towards nucleophilic addition; only the order is paid
+T2-2022-56B5-Q12B-iv-II,CH-08-021,H,Oxidation of a secondary alcohol to a ketone with a chromium reagent (CrO3)
+T2-2022C-5661-Q03-b,CH-08-001,H,"IUPAC name of a diketone from its formula (pentane-2,4-dione)"
