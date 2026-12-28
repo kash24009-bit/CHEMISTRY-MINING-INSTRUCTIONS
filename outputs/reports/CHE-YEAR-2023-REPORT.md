@@ -1,33 +1,33 @@
 # YEAR REPORT 2023 (computed)
-pyqkit 2026-12-12 · 2026-12-21T11:15:07Z
+pyqkit 2026-12-12 · 2026-12-28T14:00:54Z
 
 - files: 43 · papers with rows: 20 · rows: 1572 · classified: 1572
 - scoring lines: PRINTED 1141
-- archetypes first seen this year: 393 · repeats of older questions: 0
+- archetypes first seen this year: 315 · repeats of older questions: 0
 
 ## Files
 | file_id | kind | exam | paper_code | status | name |
 |---|---|---|---|---|---|
-| FL-00d0074184 | QP | MAIN | 56/B | IN-PROGRESS | 56 B Chemistry for Visually Impaired.pdf |
-| FL-da73bc16bb | QP | MAIN | 56/1/1 | IN-PROGRESS | 56_1_1_Chemistry.pdf |
-| FL-dc975a3e78 | QP | MAIN | 56/1/2 | IN-PROGRESS | 56_1_2_Chemistry.pdf |
-| FL-2f019d8377 | QP | MAIN | 56/1/3 | IN-PROGRESS | 56_1_3_Chemistry.pdf |
-| FL-2c9c22c61c | QP | MAIN | 56/2/1 | IN-PROGRESS | 56_2_1_Chemistry.pdf |
-| FL-3649d0723c | QP | MAIN | 56/2/2 | IN-PROGRESS | 56_2_2_Chemistry.pdf |
-| FL-96814afca4 | QP | MAIN | 56/2/3 | IN-PROGRESS | 56_2_3_Chemistry.pdf |
-| FL-6d2a8eb36d | QP | MAIN | 56/3/1 | IN-PROGRESS | 56_3_1_Chemistry.pdf |
-| FL-23902fc794 | QP | MAIN | 56/3/2 | IN-PROGRESS | 56_3_2_Chemistry.pdf |
-| FL-db87bc835a | QP | MAIN | 56/3/3 | IN-PROGRESS | 56_3_3_Chemistry.pdf |
-| FL-b3ffd1d51e | QP | MAIN | 56/4/1 | IN-PROGRESS | 56_4_1_Chemistry.pdf |
-| FL-d4379c5820 | QP | MAIN | 56/4/2 | IN-PROGRESS | 56_4_2_Chemistry.pdf |
-| FL-89b50f6aa4 | QP | MAIN | 56/4/3 | IN-PROGRESS | 56_4_3_Chemistry.pdf |
-| FL-60a6a48311 | QP | MAIN | 56/5/1 | IN-PROGRESS | 56_5_1_Chemistry.pdf |
-| FL-8a2f9c360e | QP | MAIN | 56/5/2 | IN-PROGRESS | 56_5_2_Chemistry.pdf |
-| FL-0b276c417a | QP | MAIN | 56/5/3 | IN-PROGRESS | 56_5_3_Chemistry.pdf |
-| FL-72e5ba7889 | QP | COMPT | 56/C/1 | IN-PROGRESS | 56_C_1 Chemistry.pdf |
-| FL-473b2f9949 | QP | COMPT | 56/C/2 | IN-PROGRESS | 56_C_2 Chemistry.pdf |
-| FL-d425dce4a3 | QP | COMPT | 56/C/3 | IN-PROGRESS | 56_C_3 Chemistry.pdf |
-| FL-a308cf4e3f | QP | COMPT | 56/B | IN-PROGRESS | 56_C_B Chemistry.pdf |
+| FL-00d0074184 | QP | MAIN | 56/B | DONE | 56 B Chemistry for Visually Impaired.pdf |
+| FL-da73bc16bb | QP | MAIN | 56/1/1 | DONE | 56_1_1_Chemistry.pdf |
+| FL-dc975a3e78 | QP | MAIN | 56/1/2 | DONE | 56_1_2_Chemistry.pdf |
+| FL-2f019d8377 | QP | MAIN | 56/1/3 | DONE | 56_1_3_Chemistry.pdf |
+| FL-2c9c22c61c | QP | MAIN | 56/2/1 | DONE | 56_2_1_Chemistry.pdf |
+| FL-3649d0723c | QP | MAIN | 56/2/2 | DONE | 56_2_2_Chemistry.pdf |
+| FL-96814afca4 | QP | MAIN | 56/2/3 | DONE | 56_2_3_Chemistry.pdf |
+| FL-6d2a8eb36d | QP | MAIN | 56/3/1 | DONE | 56_3_1_Chemistry.pdf |
+| FL-23902fc794 | QP | MAIN | 56/3/2 | DONE | 56_3_2_Chemistry.pdf |
+| FL-db87bc835a | QP | MAIN | 56/3/3 | DONE | 56_3_3_Chemistry.pdf |
+| FL-b3ffd1d51e | QP | MAIN | 56/4/1 | DONE | 56_4_1_Chemistry.pdf |
+| FL-d4379c5820 | QP | MAIN | 56/4/2 | DONE | 56_4_2_Chemistry.pdf |
+| FL-89b50f6aa4 | QP | MAIN | 56/4/3 | DONE | 56_4_3_Chemistry.pdf |
+| FL-60a6a48311 | QP | MAIN | 56/5/1 | DONE | 56_5_1_Chemistry.pdf |
+| FL-8a2f9c360e | QP | MAIN | 56/5/2 | DONE | 56_5_2_Chemistry.pdf |
+| FL-0b276c417a | QP | MAIN | 56/5/3 | DONE | 56_5_3_Chemistry.pdf |
+| FL-72e5ba7889 | QP | COMPT | 56/C/1 | DONE | 56_C_1 Chemistry.pdf |
+| FL-473b2f9949 | QP | COMPT | 56/C/2 | DONE | 56_C_2 Chemistry.pdf |
+| FL-d425dce4a3 | QP | COMPT | 56/C/3 | DONE | 56_C_3 Chemistry.pdf |
+| FL-a308cf4e3f | QP | COMPT | 56/B | DONE | 56_C_B Chemistry.pdf |
 | FL-4003115bac | OTHER | MAIN |  | NEW | 58_C_1 Economics.pdf |
 | FL-f2b97da66c | OTHER | MAIN |  | NEW | 58_C_2 Economics.pdf |
 | FL-7e82277e00 | OTHER | MAIN |  | NEW | 58_C_3 Economics.pdf |
@@ -259,382 +259,308 @@ pyqkit 2026-12-12 · 2026-12-21T11:15:07Z
 ## Archetypes first seen
 | code | name | q_type | chapter |
 |---|---|---|---|
-| CH-05-001 | Write the IUPAC name or formula of a coordination compound | STR | 05 |
-| CH-04-008 | Write reactions showing oxidising action of dichromate or permanganate | RXN | 04 |
-| CH-02-003 | Calculate cell EMF using the Nernst equation | NUM | 02 |
-| CH-05-045 | Write the crystal field configuration of a d ion | CON | 05 |
 | CH-01-005 | Explain positive and negative deviations from Raoult's law | CON | 01 |
-| CH-10-007 | Describe protein structures and explain denaturation | CON | 10 |
-| CH-04-023 | Compare melting points or atomisation enthalpies of metals from unpaired electrons | CON | 04 |
-| CH-04-007 | Explain why transition metals and their compounds act as catalysts | CON | 04 |
-| CH-08-006 | Write aldol and cross aldol condensation products | NRX | 08 |
+| CH-10-007 | Define a native protein and explain denaturation | CON | 10 |
+| CH-06-055 | Explain how nitro groups raise haloarene reactivity towards nucleophiles | CON | 06 |
+| CH-04-008 | Write reactions showing oxidising action of dichromate or permanganate | RXN | 04 |
 | CH-02-065 | Faradays needed to reduce or oxidise one mole (MCQ) | MCQ | 02 |
-| CH-08-005 | Arrange carbonyl compounds by reactivity towards nucleophiles | ORD | 08 |
-| CH-05-039 | Explain inner or outer orbital type or shape from pairing | CON | 05 |
 | CH-05-007 | Explain colour of complexes using crystal field theory | CON | 05 |
 | CH-08-056 | Draw a carbonyl isomer of a given formula that fits stated tests | STR | 08 |
-| CH-06-055 | Explain how nitro groups raise haloarene reactivity towards nucleophiles | CON | 06 |
 | CH-06-032 | Explain SN1 reactivity by the stability of the carbocation | CON | 06 |
-| CH-08-015 | Write the Wolff-Kishner reduction of a carbonyl group | NRX | 08 |
 | CH-10-038 | Explain complementary DNA strands and complete a base sequence | CON | 10 |
-| CH-05-013 | Find the primary and secondary valency of the metal in a compound | CON | 05 |
 | CH-06-037 | Kinetics and stereochemistry of SN1 and SN2 (MCQ) | MCQ | 06 |
-| CH-07-043 | Compare the acidity of substituted phenols with a reason | CON | 07 |
 | CH-10-023 | Classify a carbohydrate as reducing or a polysaccharide (MCQ) | MCQ | 10 |
 | CH-10-024 | Hydrolysis units and sources of di and polysaccharides (MCQ) | MCQ | 10 |
-| CH-03-023 | Recognise zero order reactions whose rate does not depend on concentration | CON | 03 |
 | CH-10-029 | Functional groups, type and linkage of amino acids (MCQ) | MCQ | 10 |
 | CH-10-013 | Write the reaction of glucose with a given reagent | RXN | 10 |
-| CH-04-028 | Explain the oxidising or reducing power of 3d ions from their configurations | CON | 04 |
-| CH-05-037 | State the hybridisation, shape or magnetic nature of a complex | CON | 05 |
 | CH-10-049 | Define or tell apart essential and non essential amino acids | DEF | 10 |
 | CH-10-035 | Vitamin solubility and deficiency diseases (MCQ) | MCQ | 10 |
 | CH-10-002 | Write reactions of glucose that show its open chain structure | RXN | 10 |
 | CH-07-008 | Write bromination or nitration products of phenol under given conditions | RXN | 07 |
 | CH-10-009 | Classify vitamins and name deficiency diseases | CON | 10 |
 | CH-07-065 | Write the Reimer Tiemann reaction of phenol | NRX | 07 |
-| CH-05-029 | Name the type of isomerism a complex shows | STR | 05 |
 | CH-06-040 | Write the alkene formed by dehydrohalogenation with alcoholic KOH | RXN | 06 |
-| CH-08-053 | Write the product of a carbonyl compound with an ammonia derivative | RXN | 08 |
-| CH-08-079 | Distinguish a carboxylic acid from another compound with sodium bicarbonate | DST | 08 |
 | CH-01-011 | Use the van 't Hoff factor for dissociation or association | NUM | 01 |
-| CH-03-010 | Use the Arrhenius equation to find activation energy | NUM | 03 |
-| CH-04-037 | Oxidation states shown by 3d metals (MCQ) | MCQ | 04 |
-| CH-08-007 | Write the Cannizzaro reaction and predict its products | NRX | 08 |
 | CH-10-011 | Identify nucleosides and nucleotides and their parts | STR | 10 |
 | CH-10-032 | Levels of protein structure and their stabilising bonds (MCQ) | MCQ | 10 |
-| CH-09-048 | Strongest or weakest base among given amines (MCQ) | MCQ | 09 |
-| CH-08-039 | Explain why alpha hydrogens of aldehydes and ketones are acidic | CON | 08 |
 | CH-07-064 | Write electrophilic substitution products of anisole | RXN | 07 |
-| CH-05-038 | Explain the different magnetic nature of two complexes from ligand strength | CON | 05 |
-| CH-04-058 | Write the steps of preparing dichromate from chromite ore | RXN | 04 |
-| CH-02-052 | State Kohlrausch's law of independent migration of ions | DEF | 02 |
-| CH-02-064 | Find the charge needed to reduce or oxidise one mole | NUM | 02 |
-| CH-10-006 | Explain amino acids, zwitterions and peptide bonds | DEF | 10 |
+| CH-10-006 | Explain the zwitter ionic form and amphoteric behaviour of amino acids | DEF | 10 |
 | CH-10-051 | Define or name the peptide linkage | DEF | 10 |
-| CH-02-062 | State Faraday's first law of electrolysis | DEF | 02 |
 | CH-06-010 | Explain why haloarenes resist nucleophilic substitution | CON | 06 |
-| CH-02-077 | Write advantages of fuel cells | CON | 02 |
-| CH-03-009 | Explain a pseudo first order reaction with an example | CON | 03 |
 | CH-10-016 | Ring formation and anomeric carbon of glucose or fructose (MCQ) | MCQ | 10 |
-| CH-08-059 | Oxidise an alkylbenzene side chain to benzoic acid | CNV | 08 |
-| CH-03-005 | Use the first order integrated rate equation to find time or amount | NUM | 03 |
-| CH-04-054 | Write the products of heating potassium permanganate | RXN | 04 |
-| CH-08-078 | Distinguish compounds by the iodoform test | DST | 08 |
-| CH-08-009 | Distinguish an aldehyde from a ketone or phenol by Tollens test | DST | 08 |
 | CH-07-017 | Give hydroboration oxidation of an alkene to a primary alcohol | RXN | 07 |
 | CH-06-025 | Write the product of a Wurtz, Fittig or Wurtz Fittig reaction | RXN | 06 |
-| CH-09-009 | Write replacement reactions of benzenediazonium chloride | NRX | 09 |
-| CH-04-042 | Decide whether a given ion is coloured from its d electrons | CON | 04 |
-| CH-08-008 | Write the Clemmensen reduction of a carbonyl group to methylene | NRX | 08 |
 | CH-10-018 | Distinguish amylose, amylopectin, starch, cellulose and glycogen | CMP | 10 |
-| CH-09-044 | Write the carbylamine reaction of a primary amine | RXN | 09 |
-| CH-02-060 | Products at the electrodes in electrolysis (MCQ) | MCQ | 02 |
 | CH-01-027 | Azeotrope type from its boiling point (MCQ) | MCQ | 01 |
-| CH-04-031 | Explain the stability of copper's oxidation states in water | CON | 04 |
-| CH-02-010 | Write the electrode reactions of a lead storage battery | RXN | 02 |
-| CH-08-011 | Write the Hell-Volhard-Zelinsky reaction of a carboxylic acid | NRX | 08 |
-| CH-02-069 | Explain why a mercury cell gives a constant voltage | CON | 02 |
 | CH-10-010 | Distinguish DNA and RNA in structure and function | CMP | 10 |
-| CH-03-020 | Predict how the rate changes when concentrations change | PRD | 03 |
-| CH-08-004 | Explain why aldehydes are more reactive than ketones in nucleophilic addition | CON | 08 |
-| CH-02-004 | Find Gibbs energy change and equilibrium constant from cell EMF | NUM | 02 |
 | CH-06-005 | Explain why SN1 reactions of optically active halides give racemisation | CON | 06 |
-| CH-04-025 | Explain why copper has a positive electrode potential | CON | 04 |
 | CH-06-051 | Identify the chiral molecule (MCQ) | MCQ | 06 |
-| CH-09-019 | Amine formed by reducing a nitro compound, nitrile or amide (MCQ) | MCQ | 09 |
-| CH-06-062 | Define a racemic mixture | DEF | 06 |
-| CH-02-007 | Apply Kohlrausch's law to find degree of dissociation | NUM | 02 |
-| CH-02-022 | Calculate a single electrode potential with the Nernst equation | NUM | 02 |
+| CH-06-062 | Define a racemic mixture or explain why it is optically inactive | DEF | 06 |
 | CH-07-006 | Write the mechanism of acid dehydration of ethanol to ethene | MEC | 07 |
-| CH-08-077 | Write the decarboxylation of a carboxylic acid salt with soda lime | NRX | 08 |
 | CH-01-050 | Find boiling or freezing point of a fully dissociated electrolyte | NUM | 01 |
 | CH-01-059 | Name the azeotrope type from the deviation or the liquid pair | CON | 01 |
-| CH-10-046 | Define anomers | DEF | 10 |
+| CH-10-046 | Define or name anomers | DEF | 10 |
 | CH-10-053 | Define or name the glycosidic linkage | DEF | 10 |
+| CH-07-022 | Boiling points of alcohols against ethers (A-R) | AR | 07 |
+| CH-10-003 | Explain facts the open chain structure of glucose cannot explain | CON | 10 |
+| CH-01-015 | State Henry's law | DEF | 01 |
+| CH-01-047 | Find molar mass from relative lowering of vapour pressure | NUM | 01 |
+| CH-01-019 | Pressure and gas solubility at equilibrium (MCQ) | MCQ | 01 |
+| CH-03-023 | Recognise zero order reactions whose rate does not depend on concentration | CON | 03 |
+| CH-08-045 | Explain why sodium hydrogen sulphite is used to purify aldehydes | CON | 08 |
+| CH-05-029 | Name the type of isomerism a complex shows | STR | 05 |
+| CH-03-010 | Use the Arrhenius equation to find activation energy | NUM | 03 |
+| CH-03-016 | Order of elementary and complex reactions (A-R) | AR | 03 |
+| CH-04-058 | Write the steps of preparing dichromate from chromite ore | RXN | 04 |
+| CH-02-077 | Write advantages of fuel cells | CON | 02 |
+| CH-03-009 | Explain a pseudo first order reaction with an example | CON | 03 |
+| CH-02-064 | Find the charge needed to reduce or oxidise one mole | NUM | 02 |
+| CH-02-062 | State Faraday's first law of electrolysis | DEF | 02 |
+| CH-09-048 | Strongest or weakest base among given amines (MCQ) | MCQ | 09 |
+| CH-04-054 | Write the products of heating potassium permanganate | RXN | 04 |
+| CH-09-009 | Write replacement reactions of benzenediazonium chloride | NRX | 09 |
+| CH-02-060 | Products at the electrodes in electrolysis (MCQ) | MCQ | 02 |
+| CH-02-010 | Write the electrode reactions of a lead storage battery | RXN | 02 |
+| CH-09-019 | Amine formed by reducing a nitro compound, nitrile or amide (MCQ) | MCQ | 09 |
+| CH-02-007 | Apply Kohlrausch's law to find degree of dissociation | NUM | 02 |
+| CH-02-069 | Explain why a mercury cell gives a constant voltage | CON | 02 |
+| CH-02-022 | Calculate a single electrode potential with the Nernst equation | NUM | 02 |
 | CH-04-036 | Melting points and atomisation enthalpies of 3d metals (MCQ) | MCQ | 04 |
 | CH-09-034 | Effect of acetylation on the amino group (A-R) | AR | 09 |
 | CH-05-034 | Geometrical and optical isomerism of complexes (MCQ) | MCQ | 05 |
-| CH-08-067 | Explain how a substituent changes the strength of a carboxylic acid | CON | 08 |
-| CH-02-051 | Find degree of dissociation from molar conductivity | NUM | 02 |
 | CH-02-063 | State Faraday's second law of electrolysis | DEF | 02 |
-| CH-07-022 | Boiling points of alcohols against ethers (A-R) | AR | 07 |
-| CH-10-031 | Describe levels of protein structure and the bonds holding them | CON | 10 |
-| CH-10-003 | Explain facts the open chain structure of glucose cannot explain | CON | 10 |
-| CH-09-002 | Prepare amines by reducing nitro compounds, nitriles or amides | RXN | 09 |
-| CH-09-043 | Convert aniline to a para derivative by protecting the amino group | CNV | 09 |
-| CH-03-015 | Molecularity of an elementary reaction (A-R) | AR | 03 |
 | CH-04-055 | Describe the disproportionation of manganate in acid | RXN | 04 |
 | CH-09-053 | Carbylamine reaction product and the amines that give it (MCQ) | MCQ | 09 |
-| CH-01-015 | State Henry's law | DEF | 01 |
 | CH-05-025 | Coordination number of the central metal (MCQ) | MCQ | 05 |
-| CH-03-002 | Distinguish order from molecularity of a reaction | CMP | 03 |
-| CH-09-003 | Write the Hoffmann bromamide degradation of an amide | NRX | 09 |
-| CH-01-047 | Find molar mass from relative lowering of vapour pressure | NUM | 01 |
-| CH-01-019 | Pressure and gas solubility at equilibrium (MCQ) | MCQ | 01 |
-| CH-08-045 | Explain why sodium hydrogen sulphite is used to purify aldehydes | CON | 08 |
-| CH-05-004 | Identify and draw isomers of a coordination compound | STR | 05 |
-| CH-05-035 | Structural isomerism of complexes (MCQ) | MCQ | 05 |
 | CH-07-002 | Write the alcohol formed from a Grignard reagent and a carbonyl compound | RXN | 07 |
-| CH-03-041 | Order or slope from an integrated rate plot (MCQ) | MCQ | 03 |
-| CH-02-075 | Identify a cell from its use or working (MCQ) | MCQ | 02 |
 | CH-07-063 | Write Williamson synthesis with an equation | NRX | 07 |
 | CH-10-034 | Solubility and storage of vitamins in the body (A-R) | AR | 10 |
 | CH-01-028 | Deviation shown by a given pair of liquids (MCQ) | MCQ | 01 |
-| CH-03-003 | Find order and rate law from initial rate data | NUM | 03 |
-| CH-09-054 | Reaction of primary aliphatic amines with nitrous acid (MCQ) | MCQ | 09 |
-| CH-05-005 | Explain hybridisation, shape and magnetic nature using valence bond theory | CON | 05 |
-| CH-04-053 | Product of an oxidation by permanganate (MCQ) | MCQ | 04 |
-| CH-02-031 | Find conductivity and molar conductivity of a column of solution | NUM | 02 |
-| CH-01-053 | Compare osmotic pressure of electrolyte and non-electrolyte solutions | CON | 01 |
-| CH-09-005 | Explain why aniline is a weaker base than aliphatic amines | CON | 09 |
+| CH-01-053 | Compare colligative effect of electrolyte and non-electrolyte solutions | CON | 01 |
 | CH-07-055 | Write the product of distilling phenol with zinc dust | RXN | 07 |
 | CH-01-014 | Explain why aquatic life prefers cold water | CON | 01 |
-| CH-09-023 | Convert an acid or ammonium salt to a lower amine by Hoffmann | CNV | 09 |
-| CH-08-055 | Write the product of Tollens reagent with a keto aldehyde | RXN | 08 |
 | CH-01-046 | Find vapour pressure of a solution of a non-volatile solute | NUM | 01 |
 | CH-07-013 | Convert one compound into another in two or more steps | CNV | 07 |
-| CH-03-057 | What a catalyst changes in a reaction (MCQ) | MCQ | 03 |
-| CH-02-046 | Explain opposite trends of conductivity and molar conductivity | CON | 02 |
-| CH-09-036 | Explain why aniline does not undergo Friedel-Crafts reaction | CON | 09 |
+| CH-05-004 | Identify and draw isomers of a coordination compound | STR | 05 |
+| CH-05-035 | Structural isomerism of complexes (MCQ) | MCQ | 05 |
+| CH-04-037 | Oxidation states shown by 3d metals (MCQ) | MCQ | 04 |
+| CH-03-041 | Order or slope from an integrated rate plot (MCQ) | MCQ | 03 |
+| CH-02-075 | Identify a cell from its use or working (MCQ) | MCQ | 02 |
+| CH-02-078 | Define a fuel cell | DEF | 02 |
+| CH-05-005 | Explain hybridisation, shape and magnetic nature using valence bond theory | CON | 05 |
 | CH-03-048 | Order when one reactant is in large excess (MCQ) | MCQ | 03 |
 | CH-07-005 | Explain why phenol is more acidic than an alcohol | CON | 07 |
-| CH-09-008 | Explain why aniline is acetylated before electrophilic substitution | CON | 09 |
-| CH-03-016 | Order of elementary and complex reactions (A-R) | AR | 03 |
-| CH-03-004 | Find units of the rate constant for a given order | DEF | 03 |
-| CH-09-020 | Substrate, reagents or products of Hoffmann bromamide degradation (MCQ) | MCQ | 09 |
+| CH-03-003 | Find order and rate law from initial rate data | NUM | 03 |
+| CH-09-054 | Reaction of primary aliphatic amines with nitrous acid (MCQ) | MCQ | 09 |
+| CH-04-053 | Product of an oxidation by permanganate (MCQ) | MCQ | 04 |
+| CH-03-057 | What a catalyst changes in a reaction (MCQ) | MCQ | 03 |
+| CH-02-046 | Explain opposite trends of conductivity and molar conductivity | CON | 02 |
 | CH-10-054 | Give the hydrolysis products of a disaccharide | RXN | 10 |
 | CH-07-012 | Write the products of cleaving an ether with a hydrogen halide | RXN | 07 |
 | CH-10-020 | Distinguish glycosidic, peptide and phosphodiester linkages | CMP | 10 |
-| CH-08-003 | Write the Rosenmund reduction of an acyl chloride to an aldehyde | NRX | 08 |
 | CH-06-006 | Pick or arrange halides by SN1 or SN2 reactivity | ORD | 06 |
-| CH-05-018 | Write a complex's structural formula from its silver chloride test | STR | 05 |
-| CH-04-057 | Write the preparation of potassium manganate or permanganate from pyrolusite | RXN | 04 |
-| CH-05-046 | Explain why low spin tetrahedral complexes are rare | CON | 05 |
-| CH-05-014 | Primary or secondary valency of the metal in a complex (MCQ) | MCQ | 05 |
 | CH-10-037 | Name hydrolysis products and components of nucleic acids | CON | 10 |
-| CH-09-069 | Reagent or product of a diazonium replacement reaction (MCQ) | MCQ | 09 |
 | CH-01-054 | Compare colligative effects of equimolar solutions by van 't Hoff factor (MCQ) | MCQ | 01 |
-| CH-02-045 | Explain why conductivity decreases on dilution | CON | 02 |
-| CH-09-037 | Explain the basic strength of methylamines in water | CON | 09 |
-| CH-05-027 | IUPAC name of a complex (MCQ) | MCQ | 05 |
 | CH-10-015 | Reactions of glucose and what its structure explains (MCQ) | MCQ | 10 |
 | CH-06-030 | Explain why para dichlorobenzene melts higher than its isomers | CON | 06 |
 | CH-07-019 | Write the mechanism of acid catalysed hydration of an alkene | MEC | 07 |
-| CH-04-041 | Magnetic moment from unpaired electrons (MCQ) | MCQ | 04 |
-| CH-02-034 | Explain why direct current is not used for ionic resistance | CON | 02 |
+| CH-07-043 | Compare the acidity of substituted phenols with a reason | CON | 07 |
 | CH-06-024 | Halogen exchange by the Finkelstein and Swarts reactions (MCQ) | MCQ | 06 |
-| CH-04-063 | Explain why tetravalent cerium is a good oxidising agent | CON | 04 |
-| CH-04-018 | Electrode potentials of copper and manganese (A-R) | AR | 04 |
-| CH-09-018 | Product of ammonolysis with excess ammonia or alkyl halide (MCQ) | MCQ | 09 |
+| CH-10-031 | Describe secondary structures of proteins and bonds holding protein chains | CON | 10 |
 | CH-06-011 | Write electrophilic substitution products of chlorobenzene | RXN | 06 |
-| CH-04-073 | Explain why actinoids show a wide range of oxidation states | CON | 04 |
-| CH-03-045 | Find a first order rate constant from total pressure data | NUM | 03 |
-| CH-03-027 | Meaning and properties of molecularity (MCQ) | MCQ | 03 |
-| CH-04-012 | Zinc, cadmium and mercury as non-transition elements (A-R) | AR | 04 |
+| CH-09-008 | Explain why aniline is acetylated before electrophilic substitution | CON | 09 |
 | CH-01-048 | Explain why osmotic pressure suits molar masses of macromolecules | CON | 01 |
-| CH-08-052 | Write the hemiacetal or acetal formed from a carbonyl and an alcohol | RXN | 08 |
 | CH-01-036 | Explain clearing snow with salt by freezing point depression | CON | 01 |
-| CH-04-052 | Identify a chromium oxoanion from its medium or oxidation state | STR | 04 |
-| CH-09-042 | Convert aniline to tribromoaniline with bromine water | CNV | 09 |
-| CH-09-007 | Write the acetylation of aniline to acetanilide | RXN | 09 |
 | CH-01-056 | Value of the van 't Hoff factor (MCQ) | MCQ | 01 |
-| CH-03-013 | Express the rate of reaction through one species (MCQ) | MCQ | 03 |
 | CH-07-061 | Products of cleavage of an ether by hydrogen iodide (MCQ) | MCQ | 07 |
 | CH-07-066 | Write Kolbe's reaction of phenol | NRX | 07 |
-| CH-04-061 | Lanthanoid contraction and zirconium-hafnium similarity (A-R) | AR | 04 |
 | CH-06-034 | Pick or explain the faster halide by the leaving group | CON | 06 |
 | CH-06-013 | Explain why chloroform is stored in closed dark bottles | CON | 06 |
 | CH-06-056 | Write the product of nucleophilic substitution of a nitro chlorobenzene | RXN | 06 |
-| CH-05-021 | Chelating ligands and the chelate effect (MCQ) | MCQ | 05 |
 | CH-06-017 | Classify a halide by the carbon bearing the halogen (MCQ) | MCQ | 06 |
-| CH-03-026 | Order from how the rate changes with concentration (MCQ) | MCQ | 03 |
-| CH-08-049 | Explain why aldehydes are oxidised more easily than ketones | CON | 08 |
-| CH-03-043 | Order from how half-life depends on initial concentration (MCQ) | MCQ | 03 |
 | CH-07-048 | Acetylation of salicylic acid to aspirin (MCQ) | MCQ | 07 |
 | CH-06-060 | Oxidation of chloroform to phosgene (MCQ) | MCQ | 06 |
-| CH-09-070 | Identify products of reducing, diazotising and replacing a nitroarene | STR | 09 |
-| CH-08-010 | Arrange carboxylic acids in order of acid strength | ORD | 08 |
-| CH-03-044 | Rate constant from the half-life of a first order reaction (MCQ) | MCQ | 03 |
-| CH-09-011 | Explain why primary amines boil higher than tertiary amines | CON | 09 |
 | CH-07-010 | Name the oxidising agent that converts an alcohol to a product | RXN | 07 |
-| CH-08-060 | Make benzoic acid from bromobenzene through a Grignard reagent | CNV | 08 |
-| CH-04-020 | Melting points of transition metals (A-R) | AR | 04 |
-| CH-01-066 | Freezing or boiling point change on adding a solute (A-R) | AR | 01 |
-| CH-09-075 | Write the Gabriel phthalimide synthesis of a primary amine | NRX | 09 |
-| CH-09-082 | Aniline and the Friedel-Crafts reaction (A-R) | AR | 09 |
-| CH-03-040 | Compare times for two extents of a first order reaction | NUM | 03 |
+| CH-09-020 | Substrate, reagents or products of Hoffmann bromamide degradation (MCQ) | MCQ | 09 |
+| CH-04-057 | Write the preparation of potassium manganate or permanganate from pyrolusite | RXN | 04 |
+| CH-05-014 | Primary or secondary valency of the metal in a complex (MCQ) | MCQ | 05 |
+| CH-09-069 | Reagent or product of a diazonium replacement reaction (MCQ) | MCQ | 09 |
+| CH-09-037 | Explain the basic strength of methylamines in water | CON | 09 |
+| CH-05-027 | IUPAC name or formula of a complex (MCQ) | MCQ | 05 |
+| CH-04-012 | Transition or non-transition metal judged from its d orbitals (A-R) | AR | 04 |
+| CH-02-034 | Explain why direct current is not used for ionic resistance | CON | 02 |
+| CH-09-018 | Product of ammonolysis with excess ammonia or alkyl halide (MCQ) | MCQ | 09 |
+| CH-04-073 | Explain why actinoids show a wide range of oxidation states | CON | 04 |
+| CH-03-045 | Find a first order rate constant from total pressure data | NUM | 03 |
+| CH-03-027 | Meaning and properties of molecularity (MCQ) | MCQ | 03 |
+| CH-03-015 | Molecularity of an elementary reaction (A-R) | AR | 03 |
+| CH-04-041 | Unpaired electrons and magnetic moment of ions compared (MCQ) | MCQ | 04 |
+| CH-01-043 | Vapour pressure lowering and boiling point elevation (A-R) | AR | 01 |
 | CH-07-070 | Write the alcohol formed by acid catalysed hydration of an alkene | CNV | 07 |
 | CH-01-032 | Volume and forces in ideal solutions (A-R) | AR | 01 |
-| CH-01-043 | Vapour pressure lowering and boiling point elevation (A-R) | AR | 01 |
+| CH-03-013 | Express the rate of reaction through one species (MCQ) | MCQ | 03 |
 | CH-07-071 | Alkene that gives a stated alcohol on acid hydration (MCQ) | MCQ | 07 |
 | CH-06-073 | Inversion of configuration in SN2 reactions (A-R) | AR | 06 |
+| CH-04-061 | Lanthanoid contraction and zirconium-hafnium similarity (A-R) | AR | 04 |
+| CH-01-077 | Predict whether the van 't Hoff factor is below or above one | PRD | 01 |
+| CH-01-072 | Property shared by isotonic solutions (MCQ) | MCQ | 01 |
+| CH-01-063 | Write applications of Henry's law | CON | 01 |
+| CH-05-021 | Chelating ligands and the chelate effect (MCQ) | MCQ | 05 |
+| CH-03-026 | Order from how the rate changes with concentration (MCQ) | MCQ | 03 |
+| CH-03-043 | Order from how half-life depends on initial concentration (MCQ) | MCQ | 03 |
+| CH-09-070 | Identify products of reducing, diazotising and replacing a nitroarene | STR | 09 |
+| CH-03-044 | Rate constant from the half-life of a first order reaction (MCQ) | MCQ | 03 |
+| CH-04-020 | Melting points of transition metals (A-R) | AR | 04 |
+| CH-09-082 | Aniline and the Friedel-Crafts reaction (A-R) | AR | 09 |
+| CH-03-040 | Compare times for two extents of a first order reaction | NUM | 03 |
+| CH-04-034 | Explain why transition metals form complex compounds | CON | 04 |
 | CH-03-073 | Half-life of a zero order reaction (MCQ) | MCQ | 03 |
 | CH-08-085 | Carbonyl compound most reactive towards nucleophilic addition (MCQ) | MCQ | 08 |
-| CH-05-069 | Define a chelate ligand | DEF | 05 |
-| CH-03-070 | Find the overall order from a given rate law | NUM | 03 |
-| CH-04-030 | Identify the 3d element with the most or fewest oxidation states | CON | 04 |
+| CH-05-069 | Define a chelate ligand or a chelate complex | DEF | 05 |
 | CH-05-070 | Denticity of a ligand (MCQ) | MCQ | 05 |
-| CH-09-078 | Identify products of cyanide, reduction and nitrous acid on a halide | STR | 09 |
 | CH-08-081 | Catalyst used in the Rosenmund reduction (MCQ) | MCQ | 08 |
-| CH-02-017 | Predict what happens when external potential exceeds cell potential | PRD | 02 |
-| CH-01-077 | Predict whether the van 't Hoff factor is below or above one | PRD | 01 |
 | CH-04-083 | Effect of interstitial compounds on the metal (MCQ) | MCQ | 04 |
-| CH-01-072 | Property shared by isotonic solutions (MCQ) | MCQ | 01 |
 | CH-03-066 | Units of the rate constant and the rate (A-R) | AR | 03 |
 | CH-04-084 | Explain why permanganate titrations are not done in hydrochloric acid | CON | 04 |
-| CH-01-063 | Write applications of Henry's law | CON | 01 |
 | CH-08-097 | Strongest of given carboxylic acids (MCQ) | MCQ | 08 |
 | CH-09-016 | Ammonolysis of alkyl halides and pure primary amines (A-R) | AR | 09 |
 | CH-05-071 | Ambidentate ligand (MCQ) | MCQ | 05 |
-| CH-04-065 | Oxidation states of lanthanoids (MCQ) | MCQ | 04 |
+| CH-04-065 | Common oxidation state of lanthanoids (MCQ) | MCQ | 04 |
 | CH-04-079 | Ion with a given 3d electronic configuration (MCQ) | MCQ | 04 |
 | CH-08-092 | Meta substitution in benzoic acid (A-R) | AR | 08 |
-| CH-04-034 | Explain why transition metals form complex compounds | CON | 04 |
-| CH-09-004 | Arrange amines by basic strength or pKb in water | ORD | 09 |
-| CH-02-021 | Standard cell potential from two electrode potentials (MCQ) | MCQ | 02 |
 | CH-06-048 | Write A and B in a two step haloalkane sequence | RXN | 06 |
-| CH-02-082 | Choose a coating metal from electrode potentials | CON | 02 |
-| CH-08-042 | Carbonyl compound with or without alpha hydrogen in aldol or Cannizzaro (MCQ) | MCQ | 08 |
-| CH-03-028 | Units of the rate constant for a given order (MCQ) | MCQ | 03 |
-| CH-08-069 | Explain why carboxylic acids do not show carbonyl group reactions | CON | 08 |
-| CH-08-068 | Explain why carboxylic acids are stronger acids than phenols and alcohols | CON | 08 |
-| CH-09-031 | Arrange amines and alcohols in order of boiling point | ORD | 09 |
-| CH-08-058 | Identify a methyl ketone from its test results and its oxidation | STR | 08 |
-| CH-08-027 | Identify the alkene that gives stated carbonyl compounds on ozonolysis | RXN | 08 |
-| CH-03-037 | Half-life of a first order reaction and initial concentration (A-R) | AR | 03 |
-| CH-03-001 | Relate rates of formation and use of different species | NUM | 03 |
-| CH-08-029 | Identify the compounds formed in a given sequence of reagents | STR | 08 |
-| CH-02-026 | Calculate standard Gibbs energy from cell potential | NUM | 02 |
 | CH-07-007 | Distinguish primary, secondary and tertiary alcohols by a test | DST | 07 |
-| CH-09-035 | Explain why nitration of aniline gives a meta product | CON | 09 |
-| CH-04-032 | Explain why oxygen stabilises the highest oxidation states | CON | 04 |
-| CH-04-045 | Property that makes transition metals catalysts (MCQ) | MCQ | 04 |
 | CH-07-035 | Write the mechanism of ether formation from ethanol at 413 K | MEC | 07 |
 | CH-07-024 | Explain the steam volatility and separation of nitrophenols | CON | 07 |
-| CH-02-048 | Molar conductivity at infinite dilution (MCQ) | MCQ | 02 |
 | CH-01-017 | Temperature and gas solubility or Henry's constant (MCQ) | MCQ | 01 |
-| CH-06-053 | Low reactivity of haloarenes towards nucleophiles (A-R) | AR | 06 |
-| CH-02-059 | Products of electrolysis of aqueous sodium chloride (A-R) | AR | 02 |
+| CH-06-053 | Low reactivity of chlorobenzene in substitution reactions (A-R) | AR | 06 |
 | CH-01-058 | Define an azeotrope | DEF | 01 |
-| CH-09-022 | Make an amine one carbon longer from a halide through the nitrile | CNV | 09 |
-| CH-03-060 | Find activation energy from half-lives at two temperatures | NUM | 03 |
 | CH-06-014 | Convert one compound into another in two steps through a halide | CNV | 06 |
-| CH-08-064 | Identify an ester from its hydrolysis products and their reactions | STR | 08 |
 | CH-07-051 | Named reaction that turns phenol into salicylic acid (MCQ) | MCQ | 07 |
-| CH-09-017 | Explain why ammonolysis of alkyl halides gives no pure amine | CON | 09 |
 | CH-01-004 | Find vapour pressure of a solution using Raoult's law | NUM | 01 |
 | CH-07-046 | Explain why phenols resist cleavage of the carbon oxygen bond | CON | 07 |
-| CH-04-050 | Explain the colour change of dichromate with alkali | CON | 04 |
-| CH-04-067 | Say what misch metal is and give a use | DEF | 04 |
-| CH-05-036 | Name the linkage isomer of a complex | STR | 05 |
 | CH-06-050 | Deduce haloalkane structures from formula and reaction clues | STR | 06 |
 | CH-07-020 | Write the preparation of phenol from cumene | RXN | 07 |
+| CH-06-039 | Type of reaction of a haloalkane with aqueous or alcoholic alkali (MCQ) | MCQ | 06 |
+| CH-02-021 | Standard cell potential from two electrode potentials (MCQ) | MCQ | 02 |
+| CH-08-042 | Carbonyl compound with or without alpha hydrogen in aldol or Cannizzaro (MCQ) | MCQ | 08 |
+| CH-09-031 | Arrange amines and alcohols in order of boiling point | ORD | 09 |
+| CH-02-082 | Choose a coating metal from electrode potentials | CON | 02 |
+| CH-03-028 | Units of the rate constant for a given order (MCQ) | MCQ | 03 |
+| CH-04-032 | Explain why oxygen stabilises the highest oxidation states | CON | 04 |
+| CH-04-045 | Property that makes transition metals catalysts (MCQ) | MCQ | 04 |
+| CH-08-027 | Identify the alkene that gives stated carbonyl compounds on ozonolysis | RXN | 08 |
+| CH-03-037 | Half-life of a first order reaction and initial concentration (A-R) | AR | 03 |
+| CH-02-048 | Molar conductivity at infinite dilution (MCQ) | MCQ | 02 |
+| CH-02-059 | Products of electrolysis of aqueous sodium chloride (A-R) | AR | 02 |
+| CH-09-022 | Make an amine one carbon longer from a halide through the nitrile | CNV | 09 |
+| CH-03-060 | Find activation energy from half-lives at two temperatures | NUM | 03 |
+| CH-08-064 | Identify an ester from its hydrolysis products and their reactions | STR | 08 |
+| CH-04-050 | Explain the colour change of dichromate with alkali | CON | 04 |
+| CH-04-067 | Say what misch metal is and give a use | DEF | 04 |
+| CH-04-107 | Name an oxoanion whose metal shows its group number state | STR | 04 |
+| CH-05-036 | Name the linkage isomer of a complex | STR | 05 |
 | CH-09-015 | Class of amines made by Gabriel phthalimide synthesis (MCQ) | MCQ | 09 |
-| CH-06-039 | Type of reaction of a haloalkane with aqueous alkali (MCQ) | MCQ | 06 |
 | CH-02-030 | Relation and signs of Gibbs energy and cell potential (MCQ) | MCQ | 02 |
 | CH-04-001 | Name the 3d elements with irregular electronic configurations | CON | 04 |
+| CH-01-049 | Colligative property preferred for macromolecule molar mass (MCQ) | MCQ | 01 |
+| CH-06-052 | Properties of enantiomers (MCQ) | MCQ | 06 |
+| CH-01-031 | Distinguish ideal from non-ideal solutions | CMP | 01 |
+| CH-01-051 | Find osmotic pressure of a fully dissociated electrolyte | NUM | 01 |
+| CH-01-029 | Ideal or non-ideal from vapour pressure data (MCQ) | MCQ | 01 |
 | CH-05-024 | Oxidation number of the central metal in a complex (MCQ) | MCQ | 05 |
-| CH-08-014 | Explain why carboxylic acids boil higher than comparable alcohols | CON | 08 |
+| CH-08-014 | Explain why carboxylic acids boil higher than comparable alcohols or carbonyl compounds | CON | 08 |
 | CH-04-064 | Name a lanthanoid showing an unusual oxidation state | CON | 04 |
-| CH-08-037 | Add a Grignard reagent to an aldehyde to make an alcohol | CNV | 08 |
-| CH-02-079 | Define a fuel cell and give its advantages | DEF | 02 |
+| CH-04-017 | Electrode potential or reducing power from an ion's stable configuration (A-R) | AR | 04 |
 | CH-04-014 | Element that is not a transition metal (MCQ) | MCQ | 04 |
 | CH-05-010 | State uses of coordination compounds in analysis, extraction and biology | CON | 05 |
 | CH-08-019 | Make a ketone from a nitrile and a Grignard reagent | RXN | 08 |
 | CH-04-072 | Explain why actinoid chemistry is more complicated than lanthanoid chemistry | CON | 04 |
 | CH-02-074 | Name the cell used for a given purpose | CON | 02 |
 | CH-09-068 | Product of coupling of benzenediazonium chloride (MCQ) | MCQ | 09 |
-| CH-01-049 | Colligative property preferred for macromolecule molar mass (MCQ) | MCQ | 01 |
-| CH-06-052 | Properties of enantiomers (MCQ) | MCQ | 06 |
-| CH-02-043 | Explain with a curve why weak electrolytes resist extrapolation | GRF | 02 |
+| CH-04-109 | Metal that shows plus one and plus two states (MCQ) | MCQ | 04 |
 | CH-04-019 | Highest and variable oxidation states of 3d metals (A-R) | AR | 04 |
-| CH-01-031 | Distinguish ideal from non-ideal solutions | CMP | 01 |
-| CH-01-051 | Find osmotic pressure of a fully dissociated electrolyte | NUM | 01 |
 | CH-08-036 | Product of borohydride reduction of a keto ester (MCQ) | MCQ | 08 |
-| CH-01-029 | Ideal or non-ideal from vapour pressure data (MCQ) | MCQ | 01 |
 | CH-04-016 | Oxygen and the highest oxidation states (A-R) | AR | 04 |
-| CH-02-105 | Change of molar conductivity with dilution (A-R) | AR | 02 |
+| CH-04-018 | Positive electrode potential of copper (A-R) | AR | 04 |
 | CH-06-012 | Write a halogen exchange reaction such as Finkelstein or Swarts | NRX | 06 |
-| CH-03-065 | Define the rate of a reaction | DEF | 03 |
-| CH-03-014 | Name factors that affect the rate of a reaction | CON | 03 |
-| CH-02-107 | Write the Kohlrausch expression for a weak acid's limiting molar conductivity | CON | 02 |
 | CH-06-086 | Leaving group and ease of nucleophilic substitution (A-R) | AR | 06 |
-| CH-07-074 | Write the product of heating an alcohol over copper | RXN | 07 |
 | CH-07-067 | Explain why a tertiary halide with an alkoxide gives an alkene | CON | 07 |
-| CH-04-093 | Reducing power of a 3d ion from a stable configuration (A-R) | AR | 04 |
-| CH-02-098 | Cell notation for a given reaction (MCQ) | MCQ | 02 |
-| CH-03-083 | Order of a known zero order reaction (MCQ) | MCQ | 03 |
+| CH-02-105 | Change of molar conductivity with dilution (A-R) | AR | 02 |
 | CH-06-081 | Order of reactivity of alcohols with a halogen acid (MCQ) | MCQ | 06 |
 | CH-10-067 | Glycosidic linkage joining glucose units in starch (MCQ) | MCQ | 10 |
-| CH-05-088 | Low spin tetrahedral complexes (A-R) | AR | 05 |
-| CH-02-006 | Identify the strong electrolyte from dilution data with a graph | GRF | 02 |
 | CH-07-082 | Explain why branching lowers the boiling point of alcohols | CON | 07 |
-| CH-08-109 | Explain why the carboxyl group is meta directing | CON | 08 |
-| CH-02-109 | Concentration with the highest molar conductivity (MCQ) | MCQ | 02 |
 | CH-07-086 | Feasible halide and alkoxide pair for Williamson synthesis (MCQ) | MCQ | 07 |
 | CH-01-081 | Osmotic pressure as a colligative property (A-R) | AR | 01 |
-| CH-02-103 | Decrease of conductivity on dilution (A-R) | AR | 02 |
-| CH-04-091 | Copper as a transition element despite its filled d orbitals (A-R) | AR | 04 |
-| CH-05-082 | Define a heteroleptic complex | DEF | 05 |
 | CH-07-090 | Write the acetylation of salicylic acid to aspirin | RXN | 07 |
 | CH-07-084 | Write the oxidation of phenol to benzoquinone | RXN | 07 |
+| CH-07-094 | Write the alkene formed from a tertiary alcohol and copper | RXN | 07 |
 | CH-06-083 | Identify the hydrocarbon isomer that gives a single monochloro product | STR | 06 |
+| CH-10-019 | State functions of carbohydrates and how they store food | CON | 10 |
+| CH-06-047 | Write the Grignard reagent formed with magnesium in dry ether | RXN | 06 |
+| CH-06-088 | Major product of a haloalkane with alcoholic potassium hydroxide (MCQ) | MCQ | 06 |
+| CH-07-087 | Alcohol that does not undergo oxidation (MCQ) | MCQ | 07 |
+| CH-01-082 | Effect of changing molality on the molal elevation constant (MCQ) | MCQ | 01 |
+| CH-10-068 | Name of the hydrolysis of sucrose (MCQ) | MCQ | 10 |
+| CH-10-070 | Peptide bonds joining amino acids in proteins and peptides (A-R) | AR | 10 |
+| CH-06-084 | Explain boiling and melting points of ortho and para dichlorobenzene | CON | 06 |
+| CH-07-085 | Distinguish phenol from an alcohol by a test | DST | 07 |
+| CH-07-092 | Arrange compounds of different classes in order of boiling point | ORD | 07 |
+| CH-07-081 | Explain why ethanol is less polar than water | CON | 07 |
+| CH-01-084 | Find the molecular formula of an element from freezing point depression | NUM | 01 |
+| CH-07-074 | Write the dehydrogenation of an alcohol over copper | RXN | 07 |
+| CH-01-079 | Conditions for faster dissolving of a solid salt (MCQ) | MCQ | 01 |
+| CH-06-082 | Electrophile in the chlorination of benzene (MCQ) | MCQ | 06 |
+| CH-10-066 | Define nucleic acids | DEF | 10 |
+| CH-06-085 | Dichlorobenzene isomer with the highest melting point (MCQ) | MCQ | 06 |
+| CH-07-091 | Reagents for hydroboration oxidation of an alkene (MCQ) | MCQ | 07 |
+| CH-07-093 | Choose the reactant pair for an aryl alkyl ether with reason | CON | 07 |
+| CH-06-089 | Write the equation for the oxidation of chloroform by air and light | RXN | 06 |
+| CH-10-071 | Backbone of nucleic acids and nucleosides against nucleotides (A-R) | AR | 10 |
+| CH-10-069 | Number of monosaccharide units an oligosaccharide gives (MCQ) | MCQ | 10 |
+| CH-01-078 | Temperature dependence of molarity (A-R) | AR | 01 |
+| CH-02-107 | Write the Kohlrausch expression for a weak acid's limiting molar conductivity | CON | 02 |
+| CH-02-098 | Cell notation for a given reaction (MCQ) | MCQ | 02 |
+| CH-03-083 | Order of a known zero order reaction (MCQ) | MCQ | 03 |
+| CH-05-088 | Low spin tetrahedral complexes (A-R) | AR | 05 |
+| CH-02-006 | Identify the strong electrolyte from dilution data with a graph | GRF | 02 |
+| CH-08-109 | Explain why the carboxyl group is meta directing | CON | 08 |
+| CH-02-109 | Concentration with the highest molar conductivity (MCQ) | MCQ | 02 |
+| CH-02-103 | Decrease of conductivity on dilution (A-R) | AR | 02 |
 | CH-05-091 | Draw geometrical isomers and explain which is optically inactive | STR | 05 |
-| CH-04-094 | Explain why transition metals form alloys | CON | 04 |
 | CH-04-101 | Give a similarity and a difference between lanthanoids and actinoids | CMP | 04 |
 | CH-04-098 | Write the conversion of dichromate into chromate by alkali | RXN | 04 |
 | CH-09-104 | Identify products of cyanation, hydrolysis and ammonia on a diazonium salt | STR | 09 |
 | CH-05-083 | Number of ions a complex gives in solution (MCQ) | MCQ | 05 |
 | CH-05-081 | Species that cannot act as a ligand (MCQ) | MCQ | 05 |
-| CH-10-019 | State functions of carbohydrates and how they store food | CON | 10 |
 | CH-09-097 | Identify products of ammonia, Hoffmann degradation and diazotisation on an acid | STR | 09 |
-| CH-06-047 | Write the Grignard reagent formed with magnesium in dry ether | RXN | 06 |
 | CH-05-092 | Write formula and secondary valency from the silver chloride test | STR | 05 |
 | CH-05-086 | Name the ionisation isomer of a complex | STR | 05 |
-| CH-06-088 | Major product of a haloalkane with alcoholic potassium hydroxide (MCQ) | MCQ | 06 |
 | CH-08-106 | Name the cross aldol condensation from its equation (MCQ) | MCQ | 08 |
 | CH-03-085 | Find activation energy from a given log k equation | NUM | 03 |
-| CH-09-096 | Identify the aromatic acid, its amide and the Hoffmann amine | STR | 09 |
-| CH-07-087 | Alcohol that does not undergo oxidation (MCQ) | MCQ | 07 |
 | CH-04-097 | Bond lengths in the dichromate ion (MCQ) | MCQ | 04 |
-| CH-01-082 | Effect of changing molality on the molal elevation constant (MCQ) | MCQ | 01 |
-| CH-10-068 | Name of the hydrolysis of sucrose (MCQ) | MCQ | 10 |
 | CH-05-087 | Spin-only magnetic moment of a complex (MCQ) | MCQ | 05 |
-| CH-10-070 | Peptide bonds joining amino acids in proteins and peptides (A-R) | AR | 10 |
 | CH-08-108 | Alpha hydrogen needed for the Hell-Volhard-Zelinsky reaction (A-R) | AR | 08 |
 | CH-05-084 | Optical isomerism of octahedral complexes (A-R) | AR | 05 |
 | CH-02-091 | Predict spontaneity from the sign of standard cell potential | PRD | 02 |
 | CH-03-084 | Predict how k and activation energy change with temperature | PRD | 03 |
 | CH-05-080 | Identify a species that cannot act as a ligand, with reason | CON | 05 |
-| CH-06-084 | Explain boiling and melting points of ortho and para dichlorobenzene | CON | 06 |
-| CH-07-085 | Distinguish phenol from an alcohol by a test | DST | 07 |
 | CH-09-103 | Draw the zwitter ion structure of sulphanilic acid | STR | 09 |
-| CH-07-092 | Arrange compounds of different classes in order of boiling point | ORD | 07 |
-| CH-07-081 | Explain why ethanol is less polar than water | CON | 07 |
 | CH-02-111 | Predict molar conductivity of an acid against a salt from ion mobility | PRD | 02 |
 | CH-02-106 | Compare dilution behaviour of a weak and a strong electrolyte | CMP | 02 |
-| CH-01-084 | Find the molecular formula of an element from freezing point depression | NUM | 01 |
 | CH-09-098 | Basic strength of alkyl amines in water (A-R) | AR | 09 |
 | CH-05-090 | Uses of coordination compounds (A-R) | AR | 05 |
-| CH-01-079 | Conditions for faster dissolving of a solid salt (MCQ) | MCQ | 01 |
 | CH-04-100 | Cause of lanthanoid contraction (MCQ) | MCQ | 04 |
-| CH-06-082 | Electrophile in the chlorination of benzene (MCQ) | MCQ | 06 |
-| CH-09-094 | Write the IUPAC name of a given amine | STR | 09 |
-| CH-09-101 | Identify products of reducing nitrobenzene and brominating the aniline formed | RXN | 09 |
 | CH-08-103 | Product of a carbonyl compound with an ammonia derivative (MCQ) | MCQ | 08 |
+| CH-09-116 | Basic strength of substituted anilines (MCQ) | MCQ | 09 |
 | CH-02-101 | Relations among resistance, conductance and conductivity (MCQ) | MCQ | 02 |
 | CH-08-086 | Compound that gives the iodoform test (MCQ) | MCQ | 08 |
-| CH-10-066 | Define nucleic acids | DEF | 10 |
 | CH-08-113 | Convert a carboxylic acid to a ketone through its acyl chloride | CNV | 08 |
-| CH-06-085 | Dichlorobenzene isomer with the highest melting point (MCQ) | MCQ | 06 |
 | CH-08-105 | Identify a carbonyl compound of given formula from its tests (MCQ) | MCQ | 08 |
-| CH-07-091 | Reagents for hydroboration oxidation of an alkene (MCQ) | MCQ | 07 |
 | CH-08-099 | Reagent that turns an acyl chloride into a ketone (MCQ) | MCQ | 08 |
 | CH-02-113 | Electrode reactions of a lead storage battery (MCQ) | MCQ | 02 |
 | CH-03-078 | Factor by which the rate changes with concentration (MCQ) | MCQ | 03 |
 | CH-08-100 | Name the Etard reaction from its equation (MCQ) | MCQ | 08 |
-| CH-07-093 | Choose the reactant pair for an aryl alkyl ether with reason | CON | 07 |
 | CH-03-080 | Integrated rate equation of a zero order reaction (MCQ) | MCQ | 03 |
 | CH-04-096 | Copper halide in the plus two state that is not known (MCQ) | MCQ | 04 |
 | CH-02-115 | Nature of corrosion of iron (MCQ) | MCQ | 02 |
@@ -642,16 +568,12 @@ pyqkit 2026-12-12 · 2026-12-21T11:15:07Z
 | CH-05-089 | Relation between tetrahedral and octahedral splitting (MCQ) | MCQ | 05 |
 | CH-02-104 | Finding limiting molar conductivity of strong and weak electrolytes (A-R) | AR | 02 |
 | CH-05-079 | Denticity of a ligand (A-R) | AR | 05 |
-| CH-06-089 | Write the equation for the oxidation of chloroform by air and light | RXN | 06 |
 | CH-04-095 | Predict the likely oxidation states of a 3d element from its configuration | CON | 04 |
 | CH-02-102 | Unit of molar conductivity (MCQ) | MCQ | 02 |
-| CH-10-071 | Backbone of nucleic acids and nucleosides against nucleotides (A-R) | AR | 10 |
 | CH-08-102 | Conjugated final product of aldol condensation (A-R) | AR | 08 |
 | CH-05-074 | Ions a complex gives and its silver nitrate test (A-R) | AR | 05 |
 | CH-04-092 | Count the unpaired electrons in a 3d ion | CON | 04 |
 | CH-02-070 | Cell with a constant voltage throughout its life (MCQ) | MCQ | 02 |
-| CH-10-069 | Number of monosaccharide units an oligosaccharide gives (MCQ) | MCQ | 10 |
-| CH-01-078 | Temperature dependence of molarity (A-R) | AR | 01 |
 
 ## Repeats
 _none yet_
@@ -817,4 +739,15 @@ _none yet_
 - predicted 327; asked 393; predicted and asked 195
 - predicted but absent (132): CH-01-002, CH-01-008, CH-01-010, CH-01-020, CH-01-030, CH-01-033, CH-01-037, CH-01-052, CH-01-055, CH-01-060, CH-01-061, CH-02-001, CH-02-002, CH-02-005, CH-02-013, CH-02-024, CH-02-047, CH-02-053, CH-02-055, CH-02-057, CH-02-068, CH-02-078, CH-02-081, CH-02-086, CH-03-008, CH-03-018, CH-03-019, CH-03-029, CH-03-031, CH-03-032, CH-03-034, CH-03-039, CH-03-051, CH-03-054, CH-03-055, CH-03-056, CH-03-064, CH-04-002, CH-04-003, CH-04-004, CH-04-006, CH-04-009, CH-04-011, CH-04-015, CH-04-022, CH-04-026, CH-04-029, CH-04-035, CH-04-040, CH-04-044, CH-04-051, CH-04-059, CH-04-062, CH-04-068, CH-04-069, CH-04-071, CH-05-012, CH-05-015, CH-05-017, CH-05-019, CH-05-032, CH-05-041, CH-05-049, CH-05-054, CH-05-055, CH-05-056, CH-06-001, CH-06-002, CH-06-004, CH-06-007, CH-06-016, CH-06-018, CH-06-019, CH-06-033, CH-06-035, CH-06-036, CH-06-042, CH-06-046, CH-06-054, CH-06-059, CH-06-065, CH-07-016, CH-07-029, CH-07-030, CH-07-031, CH-07-032, CH-07-033, CH-07-038, CH-07-040, CH-07-041, CH-07-042, CH-07-049, CH-07-050, CH-07-058, CH-07-062, CH-08-016, CH-08-018, CH-08-020, CH-08-021, CH-08-025, CH-08-028, CH-08-031, CH-08-035, CH-08-038, CH-08-041, CH-08-046, CH-08-054, CH-08-057, CH-08-061, CH-08-066, CH-08-073, CH-08-074, CH-09-006, CH-09-010, CH-09-013, CH-09-028, CH-09-029, CH-09-041, CH-09-049, CH-09-052, CH-09-055, CH-09-060, CH-09-063, CH-09-067, CH-10-017, CH-10-030, CH-10-039, CH-10-040, CH-10-042, CH-10-044, CH-10-047, CH-10-050
 - asked and never seen in another year (99): CH-01-078, CH-01-079, CH-01-081, CH-01-082, CH-01-084, CH-02-006, CH-02-070, CH-02-091, CH-02-098, CH-02-101, CH-02-102, CH-02-103, CH-02-104, CH-02-105, CH-02-106, CH-02-107, CH-02-109, CH-02-111, CH-02-113, CH-02-115, CH-03-014, CH-03-065, CH-03-078, CH-03-080, CH-03-083, CH-03-084, CH-03-085, CH-04-034, CH-04-091, CH-04-092, CH-04-093, CH-04-094, CH-04-095, CH-04-096, CH-04-097, CH-04-098, CH-04-100, CH-04-101, CH-05-074, CH-05-079, CH-05-080, CH-05-081, CH-05-082, CH-05-083, CH-05-084, CH-05-086, CH-05-087, CH-05-088, CH-05-089, CH-05-090, CH-05-091, CH-05-092, CH-06-012, CH-06-047, CH-06-081, CH-06-082, CH-06-083, CH-06-084, CH-06-085, CH-06-086, CH-06-088, CH-06-089, CH-07-067, CH-07-074, CH-07-081, CH-07-082, CH-07-084, CH-07-085, CH-07-086, CH-07-087, CH-07-090, CH-07-091, CH-07-092, CH-07-093, CH-08-086, CH-08-099, CH-08-100, CH-08-102, CH-08-103, CH-08-105, CH-08-106, CH-08-107, CH-08-108, CH-08-109, CH-08-113, CH-09-094, CH-09-096, CH-09-097, CH-09-098, CH-09-101, CH-09-103, CH-09-104, CH-10-019, CH-10-066, CH-10-067, CH-10-068, CH-10-069, CH-10-070, CH-10-071
+
+### S7 judged observations (B06, 2026-12-21; every number printed by outputs/tools/che_s7_obs4.py from INSTANCES, CLASSIFY through its 214 code ERRATA, REGISTRY and l2/CHAPTER-MARKS.csv)
+- Main papers: 16; pattern codes asked in them: 393; of these, 294 were also asked in the main papers of 2024 or 2025 or 2026, and 101 in all of 2023, 2024, 2025, 2026. The other 99 appear only this year.
+- Widest-spread patterns (number of the 16 main papers): CH-02-003 Calculate cell EMF using the Nernst equation (13); CH-04-028 Explain the oxidising or reducing power of 3d ions from their configurations (13); CH-04-008 Write reactions showing oxidising action of dichromate or permanganate (11); CH-01-011 Use the van 't Hoff factor for dissociation or association (10); CH-05-001 Write the IUPAC name or formula of a coordination compound (10).
+- Chapters carrying the most marks offered across the main papers (internal choices counted on both sides): CH02 163; CH08 138; CH04 134.
+- The leave-one-year-out prediction and its misses for this year are in the S6 block above (che_s6.py misses). No probability is shown (CI§12).
+
+### S6 prediction and misses (che_s6.py 2026-12-01, 2026-12-28)
+- predicted 359; asked 394; predicted and asked 210
+- predicted but absent (149): CH-01-002, CH-01-008, CH-01-010, CH-01-020, CH-01-030, CH-01-033, CH-01-037, CH-01-052, CH-01-055, CH-01-060, CH-01-061, CH-02-001, CH-02-002, CH-02-005, CH-02-013, CH-02-024, CH-02-042, CH-02-047, CH-02-053, CH-02-055, CH-02-057, CH-02-068, CH-02-081, CH-02-084, CH-02-085, CH-02-086, CH-02-097, CH-03-008, CH-03-011, CH-03-018, CH-03-019, CH-03-029, CH-03-031, CH-03-032, CH-03-034, CH-03-039, CH-03-051, CH-03-054, CH-03-055, CH-03-056, CH-03-064, CH-04-002, CH-04-003, CH-04-004, CH-04-006, CH-04-009, CH-04-011, CH-04-013, CH-04-015, CH-04-022, CH-04-026, CH-04-029, CH-04-035, CH-04-040, CH-04-044, CH-04-051, CH-04-059, CH-04-062, CH-04-068, CH-04-069, CH-04-071, CH-04-075, CH-04-076, CH-04-086, CH-05-012, CH-05-015, CH-05-017, CH-05-019, CH-05-032, CH-05-041, CH-05-044, CH-05-049, CH-05-050, CH-05-054, CH-05-055, CH-05-056, CH-05-068, CH-06-001, CH-06-002, CH-06-004, CH-06-007, CH-06-016, CH-06-018, CH-06-019, CH-06-033, CH-06-035, CH-06-036, CH-06-042, CH-06-046, CH-06-054, CH-06-059, CH-06-065, CH-07-016, CH-07-029, CH-07-030, CH-07-031, CH-07-032, CH-07-033, CH-07-038, CH-07-040, CH-07-041, CH-07-042, CH-07-049, CH-07-050, CH-07-058, CH-07-062, CH-08-001, CH-08-016, CH-08-018, CH-08-020, CH-08-021, CH-08-025, CH-08-028, CH-08-031, CH-08-033, CH-08-035, CH-08-041, CH-08-046, CH-08-047, CH-08-054, CH-08-057, CH-08-061, CH-08-066, CH-08-073, CH-08-074, CH-08-078, CH-08-091, CH-09-006, CH-09-010, CH-09-013, CH-09-026, CH-09-028, CH-09-029, CH-09-032, CH-09-041, CH-09-049, CH-09-052, CH-09-055, CH-09-060, CH-09-063, CH-09-085, CH-10-017, CH-10-030, CH-10-039, CH-10-040, CH-10-042, CH-10-044, CH-10-047, CH-10-050
+- asked and never seen in another year (92): CH-01-078, CH-01-079, CH-01-081, CH-01-082, CH-01-084, CH-02-006, CH-02-070, CH-02-091, CH-02-098, CH-02-101, CH-02-102, CH-02-103, CH-02-104, CH-02-105, CH-02-106, CH-02-107, CH-02-109, CH-02-111, CH-02-113, CH-02-115, CH-03-078, CH-03-080, CH-03-083, CH-03-084, CH-03-085, CH-04-034, CH-04-092, CH-04-095, CH-04-096, CH-04-097, CH-04-098, CH-04-100, CH-04-101, CH-05-074, CH-05-079, CH-05-080, CH-05-081, CH-05-083, CH-05-084, CH-05-086, CH-05-087, CH-05-088, CH-05-089, CH-05-090, CH-05-091, CH-05-092, CH-06-012, CH-06-047, CH-06-081, CH-06-082, CH-06-083, CH-06-084, CH-06-085, CH-06-086, CH-06-088, CH-06-089, CH-07-067, CH-07-074, CH-07-081, CH-07-082, CH-07-084, CH-07-085, CH-07-086, CH-07-087, CH-07-090, CH-07-091, CH-07-092, CH-07-093, CH-07-094, CH-08-086, CH-08-099, CH-08-100, CH-08-102, CH-08-103, CH-08-105, CH-08-106, CH-08-107, CH-08-108, CH-08-109, CH-08-113, CH-09-097, CH-09-098, CH-09-103, CH-09-104, CH-09-116, CH-10-019, CH-10-066, CH-10-067, CH-10-068, CH-10-069, CH-10-070, CH-10-071
 

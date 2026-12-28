@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T14:00:48Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T14:01:12Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-1400-25952r.json](vault/CHE-VAULT-B07-20261228-1400-25952r.json) · 25952 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-1401-25952r.json](vault/CHE-VAULT-B07-20261228-1401-25952r.json) · 25952 rows in all
 - Checks: 16/16 pass
 
-Status - batch 7 · 7344 question rows saved · years closed: 2023, 2022, 2025
+Status - batch 7 · 7344 question rows saved · years closed: 2023, 2022, 2025, 2024, 2026
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,7 +19,6 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 4 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -141,13 +140,21 @@ Optional (yours)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
 - [CHE-TWISTS.csv](reports/CHE-TWISTS.csv)
+- [CHE-YEAR-2022-REPORT.md](reports/CHE-YEAR-2022-REPORT.md)
 - [CHE-YEAR-2022.xlsx](reports/CHE-YEAR-2022.xlsx)
 - [CHE-YEAR-2023-REPORT.md](reports/CHE-YEAR-2023-REPORT.md)
 - [CHE-YEAR-2023.xlsx](reports/CHE-YEAR-2023.xlsx)
+- [CHE-YEAR-2024-REPORT.md](reports/CHE-YEAR-2024-REPORT.md)
 - [CHE-YEAR-2024.xlsx](reports/CHE-YEAR-2024.xlsx)
+- [CHE-YEAR-2025-REPORT.md](reports/CHE-YEAR-2025-REPORT.md)
 - [CHE-YEAR-2025.xlsx](reports/CHE-YEAR-2025.xlsx)
+- [CHE-YEAR-2026-REPORT.md](reports/CHE-YEAR-2026-REPORT.md)
 - [CHE-YEAR-2026.xlsx](reports/CHE-YEAR-2026.xlsx)
+- [CHE-YEAR-CLOSE-2022.md](reports/CHE-YEAR-CLOSE-2022.md)
 - [CHE-YEAR-CLOSE-2023.md](reports/CHE-YEAR-CLOSE-2023.md)
+- [CHE-YEAR-CLOSE-2024.md](reports/CHE-YEAR-CLOSE-2024.md)
+- [CHE-YEAR-CLOSE-2025.md](reports/CHE-YEAR-CLOSE-2025.md)
+- [CHE-YEAR-CLOSE-2026.md](reports/CHE-YEAR-CLOSE-2026.md)
 - [CHE-YEARCHECK-2022.md](reports/CHE-YEARCHECK-2022.md)
 - [CHE-YEARCHECK-2023.md](reports/CHE-YEARCHECK-2023.md)
 - [CHE-YEARCHECK-2024.md](reports/CHE-YEARCHECK-2024.md)
