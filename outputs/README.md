@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T14:05:42Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T14:07:07Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-1405-25952r.json](vault/CHE-VAULT-B07-20261228-1405-25952r.json) · 25952 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-1407-25952r.json](vault/CHE-VAULT-B07-20261228-1407-25952r.json) · 25952 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 7344 question rows saved · years closed: 2023, 2022, 2025, 2024, 2026
@@ -134,9 +134,11 @@ Optional (yours)
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
 - [CHE-2022-FIT-PROOF.md](reports/CHE-2022-FIT-PROOF.md)
 - [CHE-2023-VI-FIT-PROOF.md](reports/CHE-2023-VI-FIT-PROOF.md)
+- [CHE-FINAL-CHECK-2022.txt](reports/CHE-FINAL-CHECK-2022.txt)
 - [CHE-FINAL-CHECK-2023.txt](reports/CHE-FINAL-CHECK-2023.txt)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
+- [CHE-TEACHER-CHECK-2022.txt](reports/CHE-TEACHER-CHECK-2022.txt)
 - [CHE-TWISTS.csv](reports/CHE-TWISTS.csv)
 - [CHE-YEAR-2022-REPORT.md](reports/CHE-YEAR-2022-REPORT.md)
 - [CHE-YEAR-2022.xlsx](reports/CHE-YEAR-2022.xlsx)
