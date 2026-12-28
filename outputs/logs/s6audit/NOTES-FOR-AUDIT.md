@@ -6,3 +6,11 @@
 ## Chapter 03
 - Closest calls of the pairs: 011 against 052 (2025-5651-Q19-b also pays the Arrhenius expression, the two 2022 rows only the effect); 005 against 040 (one new time against the ratio of two times).
 - M-confidence rows of the sort: T2-2022C-5661-Q04A-iii (004, other 071), T2-2022C-56B6-Q05B (003), T2-2022-5621-Q07 and T2-2022-56B5-Q09 (005, other 006).
+## Repeat groups (script, near-repeats of 2022 read by the main session)
+- G0110 had folded "Eu^2+ is a strong reducing agent" with "Cr^2+ is a strong reducing agent": split by unit S6-CH04-2022G (CH-04-063 and CH-04-028).
+- G0270 folds "Sol" (T2-2022C-56B6-Q06A-ii) with "Lyophilic sol": decide in chapter 12.
+- The other 30 near-repeat groups with a 2022 row ask the same thing; the older years' near-repeat groups are to be read in the audit.
+## Chapter 04
+- M-confidence rows: T2-2022-5611-Q08B-d2, T2-2022-5641-Q11A-i, T2-2022C-5661-Q05B-ii (011); T2-2022-5611-Q04-i (028); T2-2022-5641-Q11B-ii (104); T2-2022-5641-Q11B-i (023); T2-2022-5651-Q08-b (105); T2-2022-56B5-Q11-i (076).
+- 026 against 028: 2023-5631-Q33A-i-2 and 2025-5671-Q31A-i-I (028, E0(Mn3+/Mn2+) highly positive) are paid by the same line, stable d5 of Mn2+, as T2-2022C-56B6-Q04-iii (026). Kept apart for now; if they move, their siblings move too (2023-5632-Q34A-i-2, 2023-5633-Q35A-i-2, 2025-5672-Q32A-i-I, 2025-5673-Q33A-i-I).
+- CH-04-046 holds one row, 2026C-56B7-Q31A-i-d2, which joins two demands (022 and 006), each with its own mark.

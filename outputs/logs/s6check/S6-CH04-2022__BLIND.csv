@@ -1,0 +1,10 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5611-Q08B-d3,CH-04-006,H,"why compounds are coloured: d-d transition of unpaired d electrons, the one scored reason"
+T2-2022-5612-Q08-b,CH-04-028,H,picks the reducing 3d ion (Cr2+) and explains by the stable half-filled t2g3 set reached on losing an electron
+T2-2022-5612-Q11A-ii,CH-04-063,H,Eu2+ reduces because it changes to the more stable common +3 lanthanoid state
+T2-2022-5613-Q10-i,CH-04-028,H,picks the reducing 3d ion (Fe2+) and explains by the half-filled d5 set reached in Fe3+
+T2-2022-5633-Q04-iii,CH-04-028,M,"positive E0 of Mn3+/Mn2+ means Mn3+ is easily reduced, explained by stable d5 Mn2+ (or the large third ionisation enthalpy); worded as E0, not oxidising power; CH-04-026 is nearest other but is on M2+/M potentials of Mn and Zn"
+T2-2022-5641-Q06-i,CH-04-042,H,"names the colourless ion (Ti4+) with the reason: d0, no unpaired electrons, no d-d transition"
+T2-2022-56B5-Q11-iii-II,CH-04-030,H,"names the 3d element with the larger number of oxidation states (Mn); the element line of this skeleton alone, reason not asked"
+T2-2022C-5661-Q05A-iii,CH-04-092,H,"counts unpaired electrons of two 3d ions, half a mark each, no magnetic moment asked"
+T2-2022C-56B6-Q07-d3,CH-04-023,H,"names the metal with lowest atomisation enthalpy (Zn) with the reason: no unpaired electrons, weak metallic bonding"
