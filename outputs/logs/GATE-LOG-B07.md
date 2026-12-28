@@ -795,3 +795,7 @@ Every line below was written by che_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: CHE-VAULT-B07-20261228-1324-25916r.json
+
+## 2026-12-28T13:35:52Z | checkpoint | Twist map chapters 06 to 09, blind samples drawn
+- validate: 16/16 checks pass
+- pack: CHE-VAULT-B07-20261228-1335-25916r.json

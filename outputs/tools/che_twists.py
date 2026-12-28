@@ -157,17 +157,15 @@ def blind(cc):
             rest = [x for x in sorted(use[r["code"]], key=okey) if x["instance_id"] not in ids]
             o += ["The pattern's other questions, for comparison:"] + ([show(x) for x in rest] or ["  - none"]) + [""]
     open(os.path.join(OUT, f"CH{cc}__BLINDSHEET.md"), "w", encoding="utf-8").write("\n".join(o))
+    with open(os.path.join(OUT, f"CH{cc}__FIRST.csv"), "w", newline="", encoding="utf-8") as f:   # the first labels as sampled
+        w = csv.DictWriter(f, COLS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(R)
     print(f"TWIST CH{cc}: blind sample {n} of {len(R)} shapes · seed {seed}")
 
 
 def compare(cc):
-    R = {(r["code"], r["instance_ids"]): r for r in rd(os.path.join(OUT, f"CH{cc}__SHAPES.csv"))}
     first = os.path.join(OUT, f"CH{cc}__FIRST.csv")          # the labels as they stood when the sample was drawn
-    if not os.path.exists(first):
-        with open(first, "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, COLS, lineterminator="\n")
-            w.writeheader()
-            w.writerows(R.values())
     R = {(r["code"], r["instance_ids"]): r for r in rd(first)}
     B = rd(os.path.join(OUT, f"CH{cc}__BLIND.csv"))
     D = []
