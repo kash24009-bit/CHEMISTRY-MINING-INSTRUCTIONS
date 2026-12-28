@@ -803,3 +803,10 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-28T13:47:47Z | checkpoint | C3 twist map: 530 patterns, 1085 shapes, blind sample ruled
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B07-20261228-1347-25916r.json
+
+## 2026-12-28T13:50:18Z | FIX-2 | OTHER | GATE PASS
+- part files: ERRATA 30
+- merged 30 row(s) into l1/ERRATA.csv · now 1548
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B07-20261228-1350-25946r.json
