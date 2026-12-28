@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T13:59:20Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T14:00:15Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-1359-25946r.json](vault/CHE-VAULT-B07-20261228-1359-25946r.json) · 25946 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-1400-25946r.json](vault/CHE-VAULT-B07-20261228-1400-25946r.json) · 25946 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 7344 question rows saved · years closed: 2023
@@ -19,7 +19,6 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 4 received file(s) waiting to be mined.
 
@@ -142,6 +141,7 @@ Optional (yours)
 - [CHE-S6-VERIFICATION.md](reports/CHE-S6-VERIFICATION.md)
 - [CHE-SYLLABUS-CHECK-B00.md](reports/CHE-SYLLABUS-CHECK-B00.md)
 - [CHE-TWISTS.csv](reports/CHE-TWISTS.csv)
+- [CHE-YEAR-2022.xlsx](reports/CHE-YEAR-2022.xlsx)
 - [CHE-YEAR-2023-REPORT.md](reports/CHE-YEAR-2023-REPORT.md)
 - [CHE-YEAR-2023.xlsx](reports/CHE-YEAR-2023.xlsx)
 - [CHE-YEAR-2024.xlsx](reports/CHE-YEAR-2024.xlsx)

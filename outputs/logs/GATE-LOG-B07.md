@@ -818,3 +818,8 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-28T13:59:19Z | checkpoint | Twist map: chapter 09 read again under the written rule, fresh blind sample 11 of 12
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B07-20261228-1359-25946r.json
+
+## 2026-12-28T14:00:15Z | checkpoint | S7 derive and workbook, 2022
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: CHE-VAULT-B07-20261228-1400-25946r.json

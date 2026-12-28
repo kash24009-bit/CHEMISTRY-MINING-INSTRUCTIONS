@@ -12,4 +12,5 @@ Then: a shape that asks for the usual answer is straight, or carries the label o
 - Start and product both given with the reagent asked is reversed only where the product is the usual answer.
 - A by-product, the opposite end of an order, or a fact outside the pattern's usual answer is not a reversal: other, unless a named twist fits.
 - Acid or base strength asked through pKa or pKb in place of strength is data-form in every chapter.
+- Another alkyl group that changes the order itself (methyl against ethyl amines in water) is condition-changed for the group asked less often in that pattern.
 - Applied to every shape of chapter 09 and to every pattern of chapters 06, 07, 08 and 10 with a reversed shape or more than one shape (REREAD-CH09.csv, REREAD-OTHERS.csv), and to every pattern of chapters 01 to 05 with a reversed shape, where it changed nothing. Changes: LABELS-CHANGED.csv.
