@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T06:47:28Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T06:56:12Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-0647-22542r.json](vault/CHE-VAULT-B07-20261228-0647-22542r.json) · 22542 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-0656-22708r.json](vault/CHE-VAULT-B07-20261228-0656-22708r.json) · 22708 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 6478 question rows saved · years closed: 2023
@@ -18,7 +18,7 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 67 received file(s) waiting to be mined.
+- 107 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
