@@ -1,4 +1,4 @@
-# The 2027 paper as the evidence predicts it · Chemistry (043) · vault batch B07 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2023 · PREVIEW (not every year is closed)
+# The 2027 paper as the evidence predicts it · Chemistry (043) · vault batch B07 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2023, 2022, 2025, 2024, 2026
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
 This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (backtested on 2024, 2025, 2026).
@@ -64,7 +64,7 @@ Asks, in earlier papers of this blueprint: CON 30%, STR 15%, RXN 12%, NUM 11%, D
 
 ## Section D · questions 29-30 · 2 x 4 marks
 
-Asks, in earlier papers of this blueprint: CON 42%, DEF 17%, RXN 9%, STR 8%, CMP 8%, NUM 4%
+Asks, in earlier papers of this blueprint: CON 43%, DEF 17%, RXN 9%, STR 8%, CMP 8%, NUM 3%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|

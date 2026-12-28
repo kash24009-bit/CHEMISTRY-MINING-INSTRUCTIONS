@@ -1,4 +1,4 @@
-# Instructor calibration · Chemistry (043) · vault batch B07 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2023 · PREVIEW (not every year is closed)
+# Instructor calibration · Chemistry (043) · vault batch B07 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2023, 2022, 2025, 2024, 2026
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
 Weights chosen (backtested on 2024, 2025, 2026): frac 1, last 0.5, sqp 0, spread 2, fam 0

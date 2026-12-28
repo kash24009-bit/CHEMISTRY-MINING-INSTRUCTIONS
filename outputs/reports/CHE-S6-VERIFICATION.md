@@ -1,4 +1,4 @@
-# Chemistry (043) · S6 verification · B04 (2025, 2026), B05 (2024) and B06 (2023)
+# Chemistry (043) · S6 verification · B04 (2025, 2026), B05 (2024), B06 (2023) and B07 (2022, the five-year audit, the twist map)
 _Written by outputs/tools/che_final_check.py from check_s6.py and the vault; every number computed._
 
 Each unit: che_s6 check and gate check re-run on a scratch copy, coverage (every row decided, every code VERIFIED in REGISTRY), and a blind sample of 10% of its rows (at least 8, fixed seed) coded again by a reader who did not see the decisions; each disagreement settled by the CHE-10 §3 test. Proof files: outputs/logs/s6check/<unit>__PROOF.md.
@@ -53,10 +53,30 @@ Each unit: che_s6 check and gate check re-run on a scratch copy, coverage (every
 
 2023 coverage: INSTANCES holds 1572 question rows for 2023 in 20 papers; 1572 of them are coded to a VERIFIED pattern (CLASSIFY read through its ERRATA). Unit S6-CH02-r1017-B06 is 2023's chapter 02 unit, renamed so its files do not overwrite 2024's S6-CH02-r1017 (CHE-03 addendum B6-8).
 
+## 2022 (B07, 2026-12-28)
+| Unit | Rows on TODO | Decided | Sample | Agreement | Disagreements | Fixes | Checks |
+|---|---|---|---|---|---|---|---|
+| S6-CH02-2022 | 47 | 47 | 8 | 8 of 8 = 100.0% | 0 | 0 | all PASS |
+| S6-CH03-2022 | 32 | 32 | 8 | 8 of 8 = 100.0% | 0 | 0 | all PASS |
+| S6-CH04-2022 | 84 | 84 | 9 | 9 of 9 = 100.0% | 0 | 0 | all PASS |
+| S6-CH05-2022 | 51 | 51 | 8 | 8 of 8 = 100.0% | 0 | 0 | all PASS |
+| S6-CH08-2022 | 118 | 118 | 12 | 12 of 12 = 100.0% | 0 | 0 | all PASS |
+| S6-CH09-2022 | 61 | 61 | 8 | 8 of 8 = 100.0% | 0 | 0 | all PASS |
+| S6-CH12-2022 | 38 | 38 | 8 | 8 of 8 = 100.0% | 0 | 0 | all PASS |
+| **2022 (B07): 7 units** | 431 | 431 | 61 | 61 of 61 = 100.0% | 0 | 0 | 7 of 7 all PASS |
+
+2022 coverage: INSTANCES holds 866 question rows for 2022 (Term 2 only) in 20 papers; 866 of them are coded to a VERIFIED pattern. Rows of a repeated question took the code of the first asking (unit S6-FOLLOW-2022); every close pair with a 2022 row was ruled.
+
+## The five-year audit (B07, step C2)
+11 chapters, 1436 rulings with their reasons (outputs/logs/s6audit/CH<nn>__RULINGS.csv, summary in SUMMARY.md there); 203 questions asked in two or more papers, 190 with one set of codes, 13 with a written ruling.
+
+## The twist map (B07, step C3)
+530 patterns asked in two or more board years, 1085 shapes (outputs/reports/CHE-TWISTS.csv); 127 shapes labelled again blind, 19 disagreements, all ruled (outputs/logs/s6twists/SUMMARY.md; chapter 09 was read again in full under a written rule and sampled twice).
+
 ## All units
 | Unit | Rows on TODO | Decided | Sample | Agreement | Disagreements | Fixes | Checks |
 |---|---|---|---|---|---|---|---|
-| **All: 31 units** | 3333 | 3333 | 356 | 350 of 356 = 98.3% | 6 | 5 | 31 of 31 all PASS |
+| **All: 38 units** | 3764 | 3764 | 417 | 411 of 417 = 98.6% | 6 | 5 | 38 of 38 all PASS |
 
 ## Units that changed decisions after the chapters (through ERRATA, gate checks PASS)
 | Unit | Batch | ERRATA rows |
@@ -71,5 +91,17 @@ Each unit: che_s6 check and gate check re-run on a scratch copy, coverage (every
 | S6-REVIEW-4 | 5 | 16 |
 | S6-REVIEW-5 | 6 | 1 |
 | S6-REVIEW-6 | 6 | 10 |
+| S6-CH04-2022G | 7 | 6 |
+| S6-CH05-2022P | 7 | 3 |
+| S6-CH08-2022P | 7 | 7 |
+| S6-CH01-AUD | 7 | 4 |
+| S6-CH02-AUD | 7 | 11 |
+| S6-CH03-AUD | 7 | 2 |
+| S6-CH04-AUD | 7 | 20 |
+| S6-CH05-AUD | 7 | 2 |
+| S6-CH07-AUD | 7 | 4 |
+| S6-CH08-AUD | 7 | 15 |
+| S6-CH09-AUD | 7 | 8 |
+| S6-CH10-AUD | 7 | 3 |
 
 Final check: every line PASS.
