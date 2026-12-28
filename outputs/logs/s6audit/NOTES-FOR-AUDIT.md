@@ -14,3 +14,8 @@
 - M-confidence rows: T2-2022-5611-Q08B-d2, T2-2022-5641-Q11A-i, T2-2022C-5661-Q05B-ii (011); T2-2022-5611-Q04-i (028); T2-2022-5641-Q11B-ii (104); T2-2022-5641-Q11B-i (023); T2-2022-5651-Q08-b (105); T2-2022-56B5-Q11-i (076).
 - 026 against 028: 2023-5631-Q33A-i-2 and 2025-5671-Q31A-i-I (028, E0(Mn3+/Mn2+) highly positive) are paid by the same line, stable d5 of Mn2+, as T2-2022C-56B6-Q04-iii (026). Kept apart for now; if they move, their siblings move too (2023-5632-Q34A-i-2, 2023-5633-Q35A-i-2, 2025-5672-Q32A-i-I, 2025-5673-Q33A-i-I).
 - CH-04-046 holds one row, 2026C-56B7-Q31A-i-d2, which joins two demands (022 and 006), each with its own mark.
+## Chapter 05
+- 2022 rows T2-2022-5621-Q04B-iii, T2-2022-5641-Q05B-iii, T2-2022-5643-Q05B-ii (which of two complexes is more stable and why) on 019, widened; 076 kept for picking with no reason. T2-2022-5641-Q05A-ii on 038 (M).
+- T2-2022-5611-Q05B-i, -ii, -iii on 018, 013, 001 as split parts; 092 holds the one-row version of such a question.
+## Coordinator's point (2026-12-28)
+- In C2 read the loose (not word-for-word) repeat groups with no 2022 row too, chapter by chapter; give the number read and what changed in each chapter's audit line.

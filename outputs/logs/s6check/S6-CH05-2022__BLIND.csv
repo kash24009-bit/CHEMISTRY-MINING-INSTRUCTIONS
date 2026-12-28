@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5611-Q05B-iii,CH-05-001,M,"only scored line is the IUPAC name by the naming rules; the AgCl deduction of the formula carries no mark here; CH-05-042 and CH-05-028 need extra scored lines (formula, hybridisation, magnetism)"
+T2-2022-5621-Q04A-iii,CH-05-037,H,"writes hybridisation (1/2) and magnetic character (1/2) with no orbital box diagram or shape scored, so not CH-05-005"
+T2-2022-5641-Q05B-ii,CH-05-001,H,IUPAC name from the given formula by the naming rules
+T2-2022-5642-Q05B-ii,CH-05-001,H,IUPAC name from the given formula by the naming rules
+T2-2022-5651-Q05A-iii,CH-05-068,H,definition of a homoleptic complex alone: one kind of donor group; no comparison with heteroleptic (CH-05-060)
+T2-2022-5652-Q05B-i-ii,CH-05-001,H,formula in square brackets with its charge written from the IUPAC name
+T2-2022-5653-Q05-c,CH-05-054,H,"definition of an ambidentate ligand alone: two different donor atoms, either of which binds"
+T2-2022C-5661-Q09-b,CH-05-001,H,formula with counter ions written from the IUPAC name
