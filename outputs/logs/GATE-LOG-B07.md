@@ -684,3 +684,11 @@ Every line below was written by che_gate.py from the data, never typed.
 ## 2026-12-28T11:52:32Z | checkpoint | Five-year audit of chapter 04: rulings and pairs
 - validate: 16/16 checks pass
 - pack: CHE-VAULT-B07-20261228-1152-25710r.json
+
+## 2026-12-28T11:59:38Z | S6-CH05-AUD | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 8
+- merged 0 row(s) into j/CLASSIFY.csv · now 7336
+- merged 8 row(s) into l1/ERRATA.csv · now 1326
+- validate after merge: 16/16 checks pass (already failing before: V14)
+- PROGRESS: not touched (stage OTHER)
+- pack: CHE-VAULT-B07-20261228-1159-25718r.json
