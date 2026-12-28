@@ -151,13 +151,17 @@ def check(cc, quiet=False):
     return not bad
 
 
-def blind(cc):
+def blind(cc, sfx=""):
+    """sfx "-2": a second, fresh sample from the shapes the first sample did not hold (files CH<cc>-2__BLINDSHEET.md and so on)."""
     L = load()
     inst, _, reg, _, use, byears = L
     R = rd(os.path.join(OUT, f"CH{cc}__SHAPES.csv"))
     n = min(len(R), max(8, math.ceil(0.10 * len(R))))
-    seed = SEED * 100 + int(cc)
-    pick = sorted(random.Random(seed).sample(range(len(R)), n))
+    seed = SEED * 100 + int(cc) + (50 if sfx else 0)
+    before = {(r["code"], r["instance_ids"]) for r in rd(os.path.join(OUT, f"CH{cc}__BLIND-TEMPLATE.csv"))} if sfx else set()
+    pool = [i for i, r in enumerate(R) if (r["code"], r["instance_ids"]) not in before]
+    pick = sorted(random.Random(seed).sample(pool, n))
+    cc = cc + sfx
     o = [f"# Blind twist sample · chapter {cc} · seed {seed} · {n} of {len(R)} shapes · first labels hidden", ""]
     with open(os.path.join(OUT, f"CH{cc}__BLIND-TEMPLATE.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -176,10 +180,11 @@ def blind(cc):
         w = csv.DictWriter(f, COLS, lineterminator="\n")
         w.writeheader()
         w.writerows(R)
-    print(f"TWIST CH{cc}: blind sample {n} of {len(R)} shapes · seed {seed}")
+    print(f"TWIST CH{cc}: blind sample {n} of {len(pool)} shapes{' not sampled before' if sfx else ''} · seed {seed}")
 
 
-def compare(cc):
+def compare(cc, sfx=""):
+    cc = cc + sfx
     first = os.path.join(OUT, f"CH{cc}__FIRST.csv")          # the labels as they stood when the sample was drawn
     R = {(r["code"], r["instance_ids"]): r for r in rd(first)}
     B = rd(os.path.join(OUT, f"CH{cc}__BLIND.csv"))
@@ -291,12 +296,13 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["sheet", "check", "blind", "compare", "build", "verify"])
     ap.add_argument("--chapter")
+    ap.add_argument("--again", action="store_true", help="blind and compare: the second, fresh sample")
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     if a.cmd in ("build", "verify"):
         r = build() if a.cmd == "build" else verify()
         sys.exit(0 if a.cmd == "build" or r else 1)
     for cc in ([a.chapter.zfill(2)] if a.chapter else ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "12"]):
-        r = globals()[a.cmd](cc)
+        r = globals()[a.cmd](cc, "-2") if a.again else globals()[a.cmd](cc)
         if r is False:
             sys.exit(1)

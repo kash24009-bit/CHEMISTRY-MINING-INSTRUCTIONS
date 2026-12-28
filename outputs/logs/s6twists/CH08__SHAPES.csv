@@ -43,8 +43,8 @@ CH-08-016,reagent found for toluene to benzaldehyde,"toluene to benzaldehyde, on
 CH-08-018,reagent for nitrile to aldehyde,the names ethanenitrile and ethanal,the reagent,straight,2026-5611-Q31B-iv
 CH-08-018,"unsaturated nitrile, the double bond must stay","CH3-CH=CH-CH2-CN and its aldehyde, with the double bond still in place","the reagent, or how it is done",condition-changed,2024-5631-Q32B-ii-2 ; T2-2022C-56B6-Q09B-iii
 CH-08-018,aldehyde found when the reagent is given,"CH3CN with DIBAL-H, then water",the product,reversed,T2-2022-5623-Q04A-ii
-CH-08-019,ketone from a given nitrile and Grignard reagent,"propanenitrile with phenyl magnesium bromide, then hydrolysis","what happens, with the reaction",straight,2026-5641-Q23-a
-CH-08-019,"acetonitrile to acetone, reagent to be found",acetonitrile to acetone; no reagent is named,"the conversion, with the Grignard reagent",reversed,2026-5651-Q27-b ; 2023-5621-Q24-a
+CH-08-019,ketone from a given nitrile and Grignard reagent,"propanenitrile with phenyl magnesium bromide, then hydrolysis","what happens, with the reaction",reversed,2026-5641-Q23-a
+CH-08-019,"acetonitrile to acetone, reagent to be found",acetonitrile to acetone; no reagent is named,"the conversion, with the Grignard reagent",straight,2026-5651-Q27-b ; 2023-5621-Q24-a
 CH-08-020,ketone from a given acyl chloride and (CH3)2Cd,acetyl or benzoyl chloride with dimethylcadmium,the ketone formed,straight,2025-5641-Q31A-i-II ; 2025-5661-Q33B-i-II ; 2024-5621-Q32A-ii-2 ; 2024C-56BS-Q33B-i-1 ; T2-2022-5631-Q09B-i
 CH-08-020,reagent found for acyl chloride to ketone,benzoyl chloride to acetophenone,"the conversion, with its reagent",reversed,2026-5652-Q23-b
 CH-08-021,ketone from cyclohexanol with CrO3,"cyclohexanol, drawn, with CrO3",the structure of the product,straight,2026-5611-Q31B-v ; 2025-5671-Q32B-iv ; T2-2022-56B5-Q12A-iv-I
@@ -76,7 +76,7 @@ CH-08-040,compounds that undergo aldol picked from a list,"three or four aldehyd
 CH-08-040,whole list sorted between the two reactions,"four compounds and both names, aldol condensation and Cannizzaro reaction",which compounds undergo which reaction,straight,2026C-5671-Q30-a
 CH-08-041,why an aldehyde gives no aldol,"that methanal, benzaldehyde or (CH3)3C-CHO does not undergo aldol condensation",the reason,straight,2026-56B-Q31A-iii ; 2026C-56B7-Q32A-i-III ; 2024-56B-Q30-a ; T2-2022-5643-Q03-i ; T2-2022C-56B6-Q11-b
 CH-08-042,compound without an alpha hydrogen,"that it undergoes Cannizzaro reaction or gives no aldol condensation, and four compounds",the compound that fits,straight,2025-5651-Q08 ; 2024C-56S1-Q06 ; 2024C-56S3-Q04 ; 2023-5621-Q11
-CH-08-042,compound that does have an alpha hydrogen,"that it gives no Cannizzaro reaction, or condenses with itself in dilute NaOH, and four aldehydes",the compound that fits,reversed,2023-5622-Q09 ; 2023-5623-Q11
+CH-08-042,compound that does have an alpha hydrogen,"that it gives no Cannizzaro reaction, or condenses with itself in dilute NaOH, and four aldehydes",the compound that fits,other,2023-5622-Q09 ; 2023-5623-Q11
 CH-08-045,why NaHSO3 purifies aldehydes,"that sodium hydrogen sulphite is used to separate or purify aldehydes, once ketones too",the reason,straight,SQP2627-043-Q31A-I-c ; 2025C-56S1-Q28-a ; 2024-56B-Q30A-c-ii ; 2023-5611-Q29A-ii
 CH-08-046,why only one NH2 of semicarbazide reacts,that semicarbazide has two NH2 groups and only one takes part in forming semicarbazones,the reason,straight,2026-56B-Q31A-ii ; 2025-5671-Q32B-ii ; 2025C-56S1-Q28-c ; 2024-5631-Q32B-i-1 ; T2-2022-56B5-Q10A-i
 CH-08-047,"more or less reactive to be judged, then the reason","benzaldehyde and propanal, and nucleophilic addition","which is more reactive, with the reason",straight,2025-5611-Q19
@@ -94,7 +94,7 @@ CH-08-055,"keto aldehyde, only the CHO group reacts","a drawn ring with both C=O
 CH-08-056,one isomer of C5H10O for each test result,"the formula C5H10O and what X gives or fails: Tollens', iodoform, aldol or Cannizzaro",the structure of X that fits,straight,2026-5611-Q31A-i-I ; 2026-5611-Q31A-i-II ; 2026-5611-Q31A-i-III ; 2025-5671-Q32A-i-I ; 2025-5671-Q32A-i-III ; 2023-5631-Q34A-i-1 ; 2023-5631-Q34A-i-2
 CH-08-056,aldehyde that must also have a chiral carbon,"the formula C5H10O, that X reduces Tollens' reagent, and that it has a chiral carbon",the structure of X that fits both,combined,2025-5671-Q32A-i-II ; 2023-5631-Q34A-i-3
 CH-08-056,pair of isomers told apart by iodoform,"the formula C3H6O or C4H8O; B gives iodoform with NaOH and I2, A does not",both A and B,straight,2025-56B-Q32A-a-i ; 2024-56B-Q21 ; 2023-56B-Q33-a
-CH-08-056,"two isomers written first, the test applied after",only the formula C3H6O; no test result is given,"any two isomers, and which of them gives Tollens' test, with the reason",reversed,SQP2627-043-Q31B-II
+CH-08-056,"two isomers written first, the test applied after",only the formula C3H6O; no test result is given,"any two isomers, and which of them gives Tollens' test, with the reason",extra-step,SQP2627-043-Q31B-II
 CH-08-056,two carbonyl groups in one compound,"C5H8O2, reduced to n-pentane, forming a dioxime and giving both iodoform and Tollens' tests","the compound, with both test reactions",condition-changed,2023-5651-Q34A-iii
 CH-08-057,ring aldehyde from its tests and phthalic acid,"C8H8O or C9H10O, its 2,4-DNP, Tollens' or Fehling's and Cannizzaro results, and phthalic acid on oxidation","the compound, with its name or reactions",straight,2026-5641-Q32A-ii ; 2026-5651-Q28B ; 2026C-5671-Q22B ; 2024-5651-Q33A-i ; 2024-5651-Q33A-ii-1 ; 2024-5651-Q33A-ii-2 ; 2024-5651-Q33A-iii
 CH-08-058,ketone from its tests and its oxidation,"a formula, iodoform positive, Tollens' negative, and the acids formed on oxidation","the ketone, mostly with iodoform and the acid",straight,2025-5641-Q27 ; 2025-5642-Q28 ; 2025-5651-Q27 ; T2-2022-5611-Q09-i ; T2-2022-56B5-Q10B-i
@@ -138,5 +138,5 @@ CH-08-091,meta product of a ring substitution,"benzaldehyde with HNO3 and H2SO4,
 CH-08-092,"meta product, with its true reason",benzoic acid giving the m-bromo acid; reason: COOH is deactivating and meta directing,the assertion-reason code,straight,2024-56B-Q14
 CH-08-092,"meta product, with a false reason",the same assertion; reason: COOH increases the electron density at the meta position,"the code, by finding the false reason",find-the-error,2023-5652-Q17
 CH-08-097,strongest of four benzoic acids,"benzoic acid and its p-chloro, p-hydroxy and p-nitro acids",the strongest acid,straight,2024-5613-Q02
-CH-08-097,"lowest pKa, acid strength not mentioned","ethanoic, nitro, chloro and methanoic acids; lowest pKa","the acid with the lowest pKa, the strongest",disguised,2023-5651-Q11
+CH-08-097,"lowest pKa, acid strength not mentioned","ethanoic, nitro, chloro and methanoic acids; lowest pKa","the acid with the lowest pKa, the strongest",data-form,2023-5651-Q11
 CH-08-101,reaction written from its name alone,"only the name, Stephen reaction","the equation or an explanation, own example",straight,2023C-56C3-Q25-b ; T2-2022-5621-Q10A-iii ; T2-2022-5652-Q02-b

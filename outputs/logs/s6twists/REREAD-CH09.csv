@@ -1,0 +1,119 @@
+code,shape,label_now,label_under_rule,step,reason
+CH-09-001,class of a drawn amine,straight,reversed,2,"scoring line paid either way: the amine of a class is asked in 3 questions, the class in 2; this shape gives the amine and asks the class"
+CH-09-001,amine of a named class picked from three,reversed,straight,2,"asks the usual answer by the count, 3 against 2"
+CH-09-002,reagent found for nitro compound or nitrile to amine,straight,straight,1,name of the pattern asks the reagents
+CH-09-002,amine found when the reagent is given,reversed,reversed,1,"reagent given, amine asked"
+CH-09-003,reaction written from its name alone,straight,straight,1,equation from the name alone
+CH-09-003,amine from a given amide and its reagents,straight,straight,1,"reagents given, name not: same equation"
+CH-09-003,reagent found for amide to the shorter amine,reversed,reversed,1,"product is the usual answer, the reagent is asked"
+CH-09-004,methyl amines by basic strength in water,straight,straight,,usual form
+CH-09-004,ethyl amines by basic strength in water,straight,straight,,"usual form, another group of amines"
+CH-09-004,"order asked by pKb, so the whole order turns round",data-form,data-form,,"same order put as pKb; not a reversal, data-form names the turn"
+CH-09-004,every amine carries a benzene ring,condition-changed,condition-changed,,substituent changed: every amine has a ring
+CH-09-005,why aniline is the weaker base,straight,straight,,usual form
+CH-09-005,"stronger base to be picked first, then the reason",straight,straight,,scoring line pays the pick inside the same reason
+CH-09-006,test that tells a primary from a secondary amine,straight,straight,,usual form
+CH-09-006,only the name of the reaction asked,straight,straight,,"same test, only its name wanted"
+CH-09-007,amide from a given amine and acid chloride,straight,straight,1,"reagents given, amide asked"
+CH-09-007,acetylation of aniline written from its name,straight,straight,1,equation from the name
+CH-09-007,reagent found for aniline to acetanilide,reversed,reversed,1,"start and product given, reagent asked; product is the usual answer"
+CH-09-008,why the amino group is acetylated first,straight,straight,2,"reason asked in 3, method in 1"
+CH-09-008,way to control the activating effect,reversed,reversed,2,"effect to be controlled is given, acetylation is asked"
+CH-09-009,product when the reagent is given,straight,straight,2,"product asked in 5, and in 2 two-step ones; reagent in 6"
+CH-09-009,Sandmeyer reaction written from its name,straight,straight,2,equation from the name alone
+CH-09-009,reagent found for a stated product,reversed,reversed,2,"product is the usual answer, 7 against 6"
+CH-09-009,"two reagents in turn: HBF4, then NaNO2 with copper",extra-step,extra-step,,one more reagent step
+CH-09-010,aniline to a named benzene derivative,straight,straight,1,Convert X to Y: reagents asked
+CH-09-010,"starts from nitrobenzene, reduced first",extra-step,extra-step,,reduction comes first
+CH-09-011,why primary amines boil higher than tertiary,straight,straight,,usual form
+CH-09-013,"both statements true, the halide as the reason",straight,straight,,"true pair, true reason"
+CH-09-013,aromatic amines wrongly said to be made this way,find-the-error,find-the-error,,the assertion is false
+CH-09-013,"both true, but the reason does not explain",other,other,,no named twist fits
+CH-09-014,why Gabriel synthesis fails for aromatic amines,straight,straight,,usual form
+CH-09-014,ammonolysis of chlorobenzene in place of Gabriel,condition-changed,condition-changed,,"another method, same reason"
+CH-09-015,class of amines the synthesis prepares,straight,straight,,usual form
+CH-09-016,one amine wrongly said to be the main product,find-the-error,find-the-error,,the reason is false
+CH-09-016,"both true, but the reason does not explain",other,other,,no named twist fits
+CH-09-017,why ammonolysis gives no pure amine,straight,straight,,usual form
+CH-09-018,"alkyl halide in large excess, the quaternary salt",straight,straight,,usual form
+CH-09-018,ammonia in large excess instead,condition-changed,condition-changed,,the excess is turned to the other reactant
+CH-09-018,"excess halide, but no quaternary salt among the options",other,other,,"options changed, no named twist fits"
+CH-09-019,product of a given reduction,straight,straight,1,"name asks the amine formed; the count agrees, 5 against 3"
+CH-09-019,reagent or reaction found for a stated amine,reversed,reversed,1,"amine given, reagent or reaction asked"
+CH-09-019,reagent that does not suit nitrobenzene to aniline,reversed,reversed,1,"start and product given, reagent asked"
+CH-09-020,compound or reagents of the named reaction,straight,straight,2,"compound or reagents asked in 5, product in 2, name in 2"
+CH-09-020,amine from ethanamide and its reagents,straight,reversed,2,usual answer by the count is the compound or reagents (5 against 2); this shape gives them and asks the product
+CH-09-020,name of the reaction from amide to amine,reversed,reversed,2,"amide given, the name usually given is asked"
+CH-09-020,what becomes of the carbon that is lost,other,other,,a by-product: other
+CH-09-022,halide to an amine with one carbon more,straight,reversed,3,"scoring line paid either way and a tie, 2 and 2: the product is then the usual answer; start and product are given here, the reagents asked"
+CH-09-022,A and B found when the reagents are given,reversed,straight,3,"tie, 2 and 2: start and reagents given, products asked, is straight"
+CH-09-023,acid to an amine with one carbon fewer,straight,straight,1,Convert X to Y: reagents asked
+CH-09-023,"starts from the ammonium salt, not the acid",condition-changed,condition-changed,,another start
+CH-09-023,A and B found when the reagents are given,reversed,reversed,1,"reagents given, products asked"
+CH-09-026,"amide to amine A, then its acyl product B",straight,straight,,only form
+CH-09-028,"primary amine boils higher, with its true reason",straight,straight,,"true pair, true reason"
+CH-09-028,boiling point or hydrogen bonding stated wrongly,find-the-error,find-the-error,,one statement is false
+CH-09-029,why a bigger hydrocarbon part lowers the solubility,straight,straight,,usual form
+CH-09-029,why the lower aliphatic amines dissolve at all,straight,straight,,"same reason, no comparison"
+CH-09-029,"amine beside an alcohol, not beside aniline",condition-changed,condition-changed,,the partner compared is changed
+CH-09-031,two amines and ethanol in order,straight,straight,,only form
+CH-09-032,"ethylamine, diethylamine and aniline in order",straight,straight,,only form
+CH-09-034,"acetanilide less basic, with its true reason",straight,straight,,"true pair, true reason"
+CH-09-034,acetanilide wrongly called more basic,find-the-error,find-the-error,,the assertion is false
+CH-09-034,"monobromination after acetylation, true reason",straight,straight,,"true pair, true reason"
+CH-09-034,acetylation wrongly said to raise the activation,find-the-error,find-the-error,,the reason is false
+CH-09-035,why nitration of aniline gives much meta product,straight,straight,,only form
+CH-09-036,why aniline gives no Friedel-Crafts reaction,straight,straight,,only form
+CH-09-037,why trimethylamine is the weaker base in water,straight,straight,,only form
+CH-09-041,aniline to sulphanilic acid,straight,straight,,only form
+CH-09-042,product of aniline with bromine water,straight,straight,2,"the name gives the reagent and the product both; product asked in 6, reagent in 2"
+CH-09-042,reagent found for aniline to tribromoaniline,reversed,reversed,2,"start and product given, reagent asked"
+CH-09-043,aniline to its para bromo or para nitro product,straight,straight,1,Convert X to Y: steps asked
+CH-09-043,"A, B and C found when the reagents are given",reversed,reversed,1,"reagents given, products asked"
+CH-09-044,reaction written from its name alone,straight,straight,1,equation from the name alone
+CH-09-044,equation when amine and reagents are given,straight,straight,1,"reagents given, name not: same equation"
+CH-09-044,reagent found for aniline to phenyl isocyanide,reversed,reversed,1,"start and product given, reagent asked"
+CH-09-048,strongest or weakest of alkyl amines and aniline,straight,straight,,usual form; the name covers strongest and weakest
+CH-09-048,strongest of four amines with a benzene ring,straight,straight,,"same pick, ring amines are in the skeleton"
+CH-09-048,"lowest pKb asked, basic strength not mentioned",data-form,data-form,,same pick put as pKb
+CH-09-049,ethyl amines in water,straight,straight,,usual form
+CH-09-049,methyl amines in water,straight,straight,,"usual form, another group of amines"
+CH-09-049,"aniline, ammonia or benzylamine in the list",condition-changed,condition-changed,,substituents changed
+CH-09-049,order asked by pKb,data-form,data-form,,same order put as pKb
+CH-09-052,formula of the reagent from its name,straight,straight,,only form
+CH-09-053,isocyanide as the product,straight,straight,3,"tie, 2 and 2: product asked"
+CH-09-053,"amine that gives, or does not give, the reaction",reversed,reversed,3,"reaction given, amine asked"
+CH-09-054,alcohol from the amine and nitrous acid,straight,straight,2,"product asked in 4, amine in 1"
+CH-09-054,"gas that is evolved, not the alcohol",other,other,,a by-product: other
+CH-09-054,amine that gives an alcohol,reversed,reversed,2,"product given, amine asked"
+CH-09-055,"amine whose product dissolves, or not, in alkali",straight,straight,,usual form
+CH-09-055,amine that does not react at all,straight,straight,,"same test, no reaction as the result"
+CH-09-057,ethyl amines in the gas phase,straight,straight,,only form
+CH-09-058,aniline and para substituted anilines in order,straight,straight,,usual form
+CH-09-058,"order asked by pKb, so it turns round",data-form,data-form,,same order put as pKb
+CH-09-058,"three drawn rings with no names, and the reason",data-form,data-form,,same order put as drawings
+CH-09-060,amine from its formula and its Hinsberg result,straight,straight,,only form
+CH-09-063,"aromatic salts more stable, with resonance as reason",straight,straight,,"true pair, true reason"
+CH-09-063,stability or resonance given to the wrong salts,find-the-error,find-the-error,,one statement is false
+CH-09-064,why aromatic diazonium salts are stable,straight,straight,,only form
+CH-09-065,nitrobenzene to benzenediazonium chloride,straight,straight,1,Convert X to Y: reagents asked
+CH-09-065,A and B found when the reagents are given,reversed,reversed,1,"reagents given, products asked"
+CH-09-068,azo product of coupling with phenol,straight,straight,1,name asks the product
+CH-09-068,name of the reaction asked,reversed,other,1,"the product is the usual answer; the name of the reaction is a fact outside it and is not what the straight form gives, so not a reversal"
+CH-09-069,product of hydrolysing the diazonium salt,straight,straight,3,"product asked in 3 with the two-step one, reagent in 3: a tie, product usual"
+CH-09-069,reagent found for a stated product,reversed,reversed,3,"product given, reagent asked"
+CH-09-069,"starts from aniline, the diazonium salt made first",extra-step,extra-step,,diazotisation comes first
+CH-09-070,nitrobenzene itself through three steps,straight,straight,,usual form
+CH-09-070,other groups on the ring stay through all steps,condition-changed,condition-changed,,substituents changed
+CH-09-075,synthesis written from its name alone,straight,straight,,only form
+CH-09-078,ethyl halide to propanol through nitrile and amine,straight,straight,,only form
+CH-09-082,one of the two statements is false,find-the-error,find-the-error,,one statement is false
+CH-09-082,"both true, but the reason does not explain",other,other,,no named twist fits
+CH-09-084,why bromine water gives the tribromo product,straight,straight,,usual form
+CH-09-084,why the amino group activates at all,reason-asked,reason-asked,,"the effect is given, its own reason asked"
+CH-09-085,what Hinsberg's reagent is,straight,straight,,only form
+CH-09-089,order of amines in the gas phase,straight,straight,,only form
+CH-09-094,name of a tertiary amine with two kinds of group,straight,straight,,only form
+CH-09-096,"benzoic acid, benzamide and aniline from formulas",straight,straight,,only form
+CH-09-099,what pyridine does in the acylation of amines,straight,straight,,only form
+CH-09-101,"nitrobenzene to aniline, then with bromine water",straight,straight,,only form

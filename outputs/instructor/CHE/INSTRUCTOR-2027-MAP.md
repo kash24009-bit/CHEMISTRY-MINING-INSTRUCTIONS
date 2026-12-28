@@ -64,7 +64,7 @@ Asks, in earlier papers of this blueprint: CON 30%, STR 15%, RXN 12%, NUM 11%, D
 
 ## Section D · questions 29-30 · 2 x 4 marks
 
-Asks, in earlier papers of this blueprint: CON 42%, DEF 18%, RXN 9%, CMP 9%, STR 8%, NUM 3%
+Asks, in earlier papers of this blueprint: CON 42%, DEF 17%, RXN 9%, STR 8%, CMP 8%, NUM 4%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Asks, in earlier papers of this blueprint: CON 42%, DEF 18%, RXN 9%, CMP 9%, STR
 
 ## Section E · questions 31-33 · 3 x 5 marks
 
-Asks, in earlier papers of this blueprint: CON 36%, RXN 16%, STR 11%, NUM 10%, DEF 9%, CNV 6%
+Asks, in earlier papers of this blueprint: CON 36%, RXN 16%, STR 10%, NUM 10%, DEF 9%, CNV 6%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|

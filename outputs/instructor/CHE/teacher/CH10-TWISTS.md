@@ -23,10 +23,10 @@
 
 **Classify vitamins and name deficiency diseases** [CH-10-009]
 - straight: the class, fat soluble or water soluble, or both classes → one or two vitamins of the class (2026 56/3/1 Q29, 56/5/1 Q21, 56/5/2 Q21; 2024 56/1/1 Q27)
-- straight: the vitamin: A, B1, B12, C or D → the deficiency disease (2026 56/5/3 Q21; 2026C 56/7/1 Q28, 56/7/2 Q28, 56/7/3 Q28; 2025C 56/S/1 Q30; 2024 56/5/1 Q30)
-- reversed: what the vitamin does, the coagulation of blood; no disease is given → the vitamin (2025 56/1/1 Q28, 56/5/3 Q28)
+- reversed: the vitamin: A, B1, B12, C or D → the deficiency disease (2026 56/5/3 Q21; 2026C 56/7/1 Q28, 56/7/2 Q28, 56/7/3 Q28; 2025C 56/S/1 Q30; 2024 56/5/1 Q30)
+- straight: what the vitamin does, the coagulation of blood; no disease is given → the vitamin (2025 56/1/1 Q28, 56/5/3 Q28)
 - reason-asked: that vitamin C cannot be stored, or that water soluble vitamins must be taken regularly → the reason (2025 56/1/2 Q28, 56/2/2 Q28; 2024 56/5/1 Q30, 56/B Q31; 2023 56/2/1 Q32, 56/5/1 Q29)
-- reversed: a disease, or only what goes wrong: slow blood clotting, bone deformities in children → the vitamin that is lacking (2025 56/5/2 Q28; 2024 56/5/1 Q30; 2023C 56/C/1 Q20)
+- straight: a disease, or only what goes wrong: slow blood clotting, bone deformities in children → the vitamin that is lacking (2025 56/5/2 Q28; 2024 56/5/1 Q30; 2023C 56/C/1 Q20)
 
 **Distinguish DNA and RNA in structure and function** [CH-10-010]
 - straight: nothing but the two names → one or two differences (2026 56/3/1 Q29; 2026C 56/7/3 Q25; 2025 56/4/1 Q30, 56/5/1 Q28, 56/7/3 Q19; 2024 56/4/3 Q21; 2024C 56/S/3 Q29; 2023 56/2/1 Q25; 2023C 56/B Q32)

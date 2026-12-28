@@ -295,12 +295,16 @@ def main():
                  f"sections {sq.get('sections')}. {bp_sentence(bps, sq)}; "
                  "the full map is INSTRUCTOR-2027-MAP.md.")
     O += ["", "## D · Case-based passages, by chapter and year",
-          "Each line: the passage, then every paper that printed it (year · paper · question)."]
+          "Each line: the passage, then every paper that printed it (year · paper · question; the sets of one year after a comma)."]
     for ch in sorted(cgroup):
         O.append(f"- **{ch} {syl.get(ch, '')}**")
         for (yr, title, _ctx), rs in sorted(cgroup[ch].items(), key=lambda kv: (-int(kv[0][0]), kv[0][1], kv[0][2])):
             rs.sort(key=order_key)
-            O.append(f"  - {title[0].upper() + title[1:]}: " + "; ".join(qref(r) for r in rs))
+            by = {}                                          # one year once, then its sets: 2026 · 56/2/1 · Q29, 56/2/2 · Q30
+            for r in rs:
+                y, rest = qref(r).split(" · ", 1)
+                by.setdefault(y, []).append(rest)
+            O.append(f"  - {title[0].upper() + title[1:]}: " + "; ".join(f"{y} · {', '.join(v)}" for y, v in by.items()))
     ov = "\n".join(O) + "\n"
     open(os.path.join(OUT, "CHEMISTRY-2027-OVERVIEW.md"), "w", encoding="utf-8").write(ov)
     sizes["CHEMISTRY-2027-OVERVIEW.md"] = len(ov.encode("utf-8"))

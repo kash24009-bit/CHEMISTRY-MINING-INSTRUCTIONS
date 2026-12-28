@@ -75,8 +75,8 @@
 - reversed: CH3CN with DIBAL-H, then water → the product (2022 56/2/3 Q4)
 
 **Make a ketone from a nitrile and a Grignard reagent** [CH-08-019]
-- straight: propanenitrile with phenyl magnesium bromide, then hydrolysis → what happens, with the reaction (2026 56/4/1 Q23)
-- reversed: acetonitrile to acetone; no reagent is named → the conversion, with the Grignard reagent (2026 56/5/1 Q27; 2023 56/2/1 Q24)
+- reversed: propanenitrile with phenyl magnesium bromide, then hydrolysis → what happens, with the reaction (2026 56/4/1 Q23)
+- straight: acetonitrile to acetone; no reagent is named → the conversion, with the Grignard reagent (2026 56/5/1 Q27; +1)
 
 **Make a ketone from an acyl chloride and a dialkylcadmium** [CH-08-020]
 - reversed: benzoyl chloride to acetophenone → the conversion, with its reagent (2026 56/5/2 Q23)
@@ -142,7 +142,7 @@
 
 **Carbonyl compound with or without alpha hydrogen in aldol or Cannizzaro (MCQ)** [CH-08-042]
 - straight: that it undergoes Cannizzaro reaction or gives no aldol condensation, and four compounds → the compound that fits (2025 56/5/1 Q8; +3)
-- reversed: that it gives no Cannizzaro reaction, or condenses with itself in dilute NaOH, and four aldehydes → the compound that fits (2023 56/2/2 Q9, 56/2/3 Q11)
+- other: that it gives no Cannizzaro reaction, or condenses with itself in dilute NaOH, and four aldehydes → the compound that fits (2023 56/2/2 Q9, 56/2/3 Q11)
 
 **Explain why sodium hydrogen sulphite is used to purify aldehydes** [CH-08-045]
 - straight: that sodium hydrogen sulphite is used to separate or purify aldehydes, once ketones too → the reason (2027 sample paper Q31; +3)
@@ -175,7 +175,7 @@
 - straight: ethanal or benzaldehyde with Tollens' reagent → the product (2022 56/2/3 Q1; +1)
 
 **Draw a carbonyl isomer of a given formula that fits stated tests** [CH-08-056]
-- reversed: only the formula C3H6O; no test result is given → any two isomers, and which of them gives Tollens' test, with the reason (2027 sample paper Q31)
+- extra-step: only the formula C3H6O; no test result is given → any two isomers, and which of them gives Tollens' test, with the reason (2027 sample paper Q31)
 - straight: the formula C5H10O and what X gives or fails: Tollens', iodoform, aldol or Cannizzaro → the structure of X that fits (2026 56/1/1 Q31; +2)
 - combined: the formula C5H10O, that X reduces Tollens' reagent, and that it has a chiral carbon → the structure of X that fits both (2025 56/7/1 Q32; 2023 56/3/1 Q34)
 - straight: the formula C3H6O or C4H8O; B gives iodoform with NaOH and I2, A does not → both A and B (2025 56/B Q32; +2)
@@ -268,7 +268,7 @@
 
 **Strongest of given carboxylic acids (MCQ)** [CH-08-097]
 - straight: benzoic acid and its p-chloro, p-hydroxy and p-nitro acids → the strongest acid (2024 56/1/3 Q2)
-- disguised: ethanoic, nitro, chloro and methanoic acids; lowest pKa → the acid with the lowest pKa, the strongest (2023 56/5/1 Q11)
+- data-form: ethanoic, nitro, chloro and methanoic acids; lowest pKa → the acid with the lowest pKa, the strongest (2023 56/5/1 Q11)
 
 **Write the Stephen reaction of a nitrile to an aldehyde** [CH-08-101]
 - straight: only the name, Stephen reaction → the equation or an explanation, own example (2023C 56/C/3 Q25; +2)

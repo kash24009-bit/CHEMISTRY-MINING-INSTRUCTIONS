@@ -3,8 +3,8 @@
 59 patterns asked in two or more board years, 118 shapes, newest first. Each line: twist: what is given → what is asked (where: year, paper, question; C = compartment; +n = n more, all in CHE-TWISTS.csv). It shows what the board has done, not what it will do.
 
 **Classify amines as primary, secondary or tertiary** [CH-09-001]
-- straight: a naphthalene ring drawn with NH2, or with N(CH3)2 → whether it is primary, secondary or tertiary (2026 56/2/1 Q30)
-- reversed: the class, and the formulas of three amines, at times with a branched chain → the amine of that class (2022C 56/6/1 Q8, 56/6/2 Q8, 56/6/3 Q8)
+- reversed: a naphthalene ring drawn with NH2, or with N(CH3)2 → whether it is primary, secondary or tertiary (2026 56/2/1 Q30)
+- straight: the class, and the formulas of three amines, at times with a branched chain → the amine of that class (2022C 56/6/1 Q8, 56/6/2 Q8, 56/6/3 Q8)
 
 **Prepare amines by reducing nitro compounds, nitriles or amides** [CH-09-002]
 - reversed: ethanamide with LiAlH4 and water, or 4-nitrotoluene, drawn, with Fe and HCl → the amine formed (2026 56/2/1 Q30)
@@ -18,7 +18,7 @@
 **Arrange amines by basic strength or pKb in water** [CH-09-004]
 - straight: the three methyl amines, once with ammonia, where the primary amine beats the tertiary → the increasing order in water (2025 56/2/1 Q30, 56/7/1 Q30; 2022 56/5/1 Q9)
 - data-form: alkyl amines, mostly beside aniline, N-methylaniline or ammonia, and the word pKb → the increasing or decreasing order of pKb (2025 56/4/1 Q26, 56/4/2 Q23, 56/5/1 Q32; 2023 56/4/1 Q32; 2022 56/1/1 Q2, 56/2/1 Q12)
-- straight: the three ethyl amines, where the tertiary amine beats the primary → the order in water (2022 56/1/1 Q2; 2022C 56/6/1 Q11)
+- condition-changed: the three ethyl amines, where the tertiary amine beats the primary → the order in water (2022 56/1/1 Q2; 2022C 56/6/1 Q11)
 - condition-changed: aniline, N-methylaniline and benzylamine; no simple alkyl amine → the increasing order of basic strength, with the effect of the ring weighed in (2022C 56/B/6 Q1)
 
 **Explain why aniline is a weaker base than aliphatic amines** [CH-09-005]
@@ -83,12 +83,12 @@
 **Substrate, reagents or products of Hoffmann bromamide degradation (MCQ)** [CH-09-020]
 - other: an amide with NaOBr, and four forms of the lost carbon: hydrogencarbonate, carbonate, CO2, CO → the form in which the carbonyl carbon leaves (2026 56/4/1 Q12)
 - straight: the name Hoffmann bromamide degradation, with four compounds, once with a list of reagents → the compound that gives it, once the set of substances it needs (2026 56/5/1 Q2; 2025 56/4/1 Q3, 56/4/2 Q11, 56/4/3 Q3; 2023C 56/C/1 Q11)
-- straight: ethanamide with Br2 and KOH or NaOH; the reaction is not named → the product, an amine with one carbon fewer (2026 56/B Q11; 2023 56/1/1 Q11)
+- reversed: ethanamide with Br2 and KOH or NaOH; the reaction is not named → the product, an amine with one carbon fewer (2026 56/B Q11; 2023 56/1/1 Q11)
 - reversed: that amides are turned into amines, and four names of reactions → the name of the reaction (2024C 56/B/S Q7; 2023 56/5/2 Q9)
 
 **Make an amine one carbon longer from a halide through the nitrile** [CH-09-022]
-- straight: the start and the product: iodomethane to ethanamine, or bromoethane to propanamine → the steps: the nitrile first, then its reduction (2026C 56/7/1 Q33; 2023 56/5/1 Q24)
-- reversed: chloroethane or bromomethane with cyanide giving A, then A reduced to B → A and B, the nitrile and the amine (2025 56/1/1 Q20; 2022C 56/6/1 Q8)
+- reversed: the start and the product: iodomethane to ethanamine, or bromoethane to propanamine → the steps: the nitrile first, then its reduction (2026C 56/7/1 Q33; 2023 56/5/1 Q24)
+- straight: chloroethane or bromomethane with cyanide giving A, then A reduced to B → A and B, the nitrile and the amine (2025 56/1/1 Q20; 2022C 56/6/1 Q8)
 
 **Convert an acid or ammonium salt to a lower amine by Hoffmann** [CH-09-023]
 - condition-changed: ammonium benzoate to aniline → the steps: the salt heated to the amide, then Hoffmann degradation (2025 56/6/3 Q22)
@@ -151,7 +151,7 @@
 
 **Order of basic strength or pKb of amines (MCQ)** [CH-09-049]
 - straight: the three ethyl amines, where the tertiary amine beats the primary → the right decreasing order of basic strength (2026 56/3/3 Q6, 56/4/1 Q6; 2023C 56/C/2 Q7)
-- straight: the three methyl amines, where the primary amine beats the tertiary → the right decreasing order of basic strength (2026 56/4/2 Q6)
+- condition-changed: the three methyl amines, where the primary amine beats the tertiary → the right decreasing order of basic strength (2026 56/4/2 Q6)
 - data-form: aniline, N-methylaniline and ethylamine, and the word pKb → the right decreasing order of pKb (2026 56/4/3 Q7)
 - condition-changed: alkyl amines with aniline, once with ammonia and benzylamine too, four or five in all → the right increasing order of basic strength (2026 56/5/1 Q10; 2024 56/3/1 Q8)
 
@@ -195,7 +195,7 @@
 
 **Product of coupling of benzenediazonium chloride (MCQ)** [CH-09-068]
 - straight: benzenediazonium chloride and phenol in weakly basic medium → the product (2026 56/1/2 Q12, 56/4/3 Q12)
-- reversed: that benzenediazonium chloride and phenol form a dye → the name of the reaction (2023 56/2/2 Q3)
+- other: that benzenediazonium chloride and phenol form a dye → the name of the reaction (2023 56/2/2 Q3)
 
 **Reagent or product of a diazonium replacement reaction (MCQ)** [CH-09-069]
 - reversed: the diazonium salt and the product, benzene or benzonitrile → the reagent (2026 56/4/2 Q11; 2025 56/6/2 Q6, 56/6/3 Q6)

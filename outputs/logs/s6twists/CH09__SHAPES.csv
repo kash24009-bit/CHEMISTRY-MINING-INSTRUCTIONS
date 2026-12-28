@@ -1,13 +1,13 @@
 code,shape,given,asked,twist,instance_ids
-CH-09-001,class of a drawn amine,"a naphthalene ring drawn with NH2, or with N(CH3)2","whether it is primary, secondary or tertiary",straight,2026-5621-Q30A-c-i ; 2026-5621-Q30A-c-ii
-CH-09-001,amine of a named class picked from three,"the class, and the formulas of three amines, at times with a branched chain",the amine of that class,reversed,T2-2022C-5661-Q08-a ; T2-2022C-5662-Q08-a ; T2-2022C-5663-Q08-a
+CH-09-001,class of a drawn amine,"a naphthalene ring drawn with NH2, or with N(CH3)2","whether it is primary, secondary or tertiary",reversed,2026-5621-Q30A-c-i ; 2026-5621-Q30A-c-ii
+CH-09-001,amine of a named class picked from three,"the class, and the formulas of three amines, at times with a branched chain",the amine of that class,straight,T2-2022C-5661-Q08-a ; T2-2022C-5662-Q08-a ; T2-2022C-5663-Q08-a
 CH-09-002,reagent found for nitro compound or nitrile to amine,"the start and the amine wanted: nitrobenzene to aniline, or a nitrile to the amine of the same length","how it is done, with the reducing reagent",straight,2025-5671-Q30-a-ii ; 2025-56B-Q20A-i ; 2024-5651-Q19A-i ; 2023-5631-Q27B-iii ; T2-2022-5641-Q04B-i ; T2-2022-5641-Q04B-iii
 CH-09-002,amine found when the reagent is given,"ethanamide with LiAlH4 and water, or 4-nitrotoluene, drawn, with Fe and HCl",the amine formed,reversed,2026-5621-Q30-a-i ; 2026-5621-Q30-a-ii
 CH-09-003,reaction written from its name alone,"only the name, Hoffmann bromamide degradation","the equation or an explanation, own example",straight,2026-56B-Q27-b ; 2025C-56BS-Q29B-b-ii ; 2024-56B-Q27-b ; 2023C-56B-Q25-a ; T2-2022-5611-Q07A-iii ; T2-2022-5641-Q09B-ii-II ; T2-2022-56B5-Q07A-i
 CH-09-003,amine from a given amide and its reagents,"ethanamide or benzamide with Br2 and alkali, or with NaOBr; the reaction is not named","the product, or the equation",straight,2026C-5671-Q33B-i-III ; 2026C-56B7-Q28-b ; 2025-56B-Q20B-ii ; 2023-56B-Q31A-iii-1
 CH-09-003,reagent found for amide to the shorter amine,ethanamide to methanamine; the reaction is not named,"how it is done, with the reagents",reversed,T2-2022-5641-Q04B-ii
 CH-09-004,methyl amines by basic strength in water,"the three methyl amines, once with ammonia, where the primary amine beats the tertiary",the increasing order in water,straight,2025-5621-Q30A-c-i ; 2025-5671-Q30A-c-i ; T2-2022-5651-Q09B-i
-CH-09-004,ethyl amines by basic strength in water,"the three ethyl amines, where the tertiary amine beats the primary",the order in water,straight,T2-2022-5611-Q02-i ; T2-2022C-5661-Q11-c
+CH-09-004,ethyl amines by basic strength in water,"the three ethyl amines, where the tertiary amine beats the primary",the order in water,condition-changed,T2-2022-5611-Q02-i ; T2-2022C-5661-Q11-c
 CH-09-004,"order asked by pKb, so the whole order turns round","alkyl amines, mostly beside aniline, N-methylaniline or ammonia, and the word pKb",the increasing or decreasing order of pKb,data-form,2025-5641-Q26-a ; 2025-5642-Q23-a ; 2025-5651-Q32A-ii ; 2023-5641-Q32-i ; T2-2022-5611-Q02-iii ; T2-2022-5621-Q12-ii
 CH-09-004,every amine carries a benzene ring,"aniline, N-methylaniline and benzylamine; no simple alkyl amine","the increasing order of basic strength, with the effect of the ring weighed in",condition-changed,T2-2022C-56B6-Q01-ii
 CH-09-005,why aniline is the weaker base,"that aniline has the higher pKb, or is the weaker base, beside methylamine or alkyl amines",the reason,straight,2026C-5671-Q33A-i-I ; 2025-5621-Q30-b ; 2025-5671-Q30-b ; 2025C-56BS-Q29A-b-i ; 2024-5641-Q33B-ii-1 ; 2024C-56BS-Q28-a ; T2-2022-5651-Q09A-i ; T2-2022C-5661-Q11-b
@@ -42,11 +42,11 @@ CH-09-019,product of a given reduction,"ethanenitrile, nitrobenzene or a nitro c
 CH-09-019,reagent or reaction found for a stated amine,"the amine wanted: propanamine from propanamide, or aniline with four reactions to pick from",the reagent or the reaction that gives it,reversed,2026C-5671-Q01 ; 2025-5611-Q10
 CH-09-019,reagent that does not suit nitrobenzene to aniline,"nitrobenzene, aniline and four reducing reagents, three of which work",the one that is not a good choice,reversed,2023-5651-Q08
 CH-09-020,compound or reagents of the named reaction,"the name Hoffmann bromamide degradation, with four compounds, once with a list of reagents","the compound that gives it, once the set of substances it needs",straight,2026-5651-Q02 ; 2025-5641-Q03 ; 2025-5642-Q11 ; 2025-5643-Q03 ; 2023C-56C1-Q11
-CH-09-020,amine from ethanamide and its reagents,ethanamide with Br2 and KOH or NaOH; the reaction is not named,"the product, an amine with one carbon fewer",straight,2026-56B-Q11 ; 2023-5611-Q11
+CH-09-020,amine from ethanamide and its reagents,ethanamide with Br2 and KOH or NaOH; the reaction is not named,"the product, an amine with one carbon fewer",reversed,2026-56B-Q11 ; 2023-5611-Q11
 CH-09-020,name of the reaction from amide to amine,"that amides are turned into amines, and four names of reactions",the name of the reaction,reversed,2024C-56BS-Q07 ; 2023-5652-Q09
 CH-09-020,what becomes of the carbon that is lost,"an amide with NaOBr, and four forms of the lost carbon: hydrogencarbonate, carbonate, CO2, CO",the form in which the carbonyl carbon leaves,other,2026-5641-Q12
-CH-09-022,halide to an amine with one carbon more,"the start and the product: iodomethane to ethanamine, or bromoethane to propanamine","the steps: the nitrile first, then its reduction",straight,2026C-5671-Q33A-ii-II ; 2023-5651-Q24B-ii
-CH-09-022,A and B found when the reagents are given,"chloroethane or bromomethane with cyanide giving A, then A reduced to B","A and B, the nitrile and the amine",reversed,2025-5611-Q20-a ; T2-2022C-5661-Q08-b
+CH-09-022,halide to an amine with one carbon more,"the start and the product: iodomethane to ethanamine, or bromoethane to propanamine","the steps: the nitrile first, then its reduction",reversed,2026C-5671-Q33A-ii-II ; 2023-5651-Q24B-ii
+CH-09-022,A and B found when the reagents are given,"chloroethane or bromomethane with cyanide giving A, then A reduced to B","A and B, the nitrile and the amine",straight,2025-5611-Q20-a ; T2-2022C-5661-Q08-b
 CH-09-023,acid to an amine with one carbon fewer,"the start and the product: ethanoic acid to methanamine, or benzoic acid to aniline","the steps: the amide first, then Hoffmann degradation",straight,2025-5671-Q30-a-i ; 2023-5631-Q27B-ii ; T2-2022-5621-Q12B-iv-I
 CH-09-023,"starts from the ammonium salt, not the acid",ammonium benzoate to aniline,"the steps: the salt heated to the amide, then Hoffmann degradation",condition-changed,2025-5663-Q22-a
 CH-09-023,A and B found when the reagents are given,"benzoic or ethanoic acid with NH3 and heat giving A, then A with Br2 and NaOH giving B","A and B, the amide and the amine",reversed,2024-5611-Q32-g ; T2-2022C-5663-Q08-b
@@ -77,7 +77,7 @@ CH-09-048,strongest or weakest of alkyl amines and aniline,"three simple alkyl a
 CH-09-048,strongest of four amines with a benzene ring,"aniline, its para methyl and para nitro derivatives, and benzylamine, all drawn",the strongest base,straight,2026-5631-Q06 ; 2023-5621-Q03 ; 2023-5631-Q04
 CH-09-048,"lowest pKb asked, basic strength not mentioned","four amines, by formula or drawn, and the word pKb","the one with the lowest pKb, so the strongest base",data-form,2026-5611-Q11 ; 2026-5632-Q08 ; 2024-56B-Q11
 CH-09-049,ethyl amines in water,"the three ethyl amines, where the tertiary amine beats the primary",the right decreasing order of basic strength,straight,2026-5633-Q06 ; 2026-5641-Q06 ; 2023C-56C2-Q07
-CH-09-049,methyl amines in water,"the three methyl amines, where the primary amine beats the tertiary",the right decreasing order of basic strength,straight,2026-5642-Q06
+CH-09-049,methyl amines in water,"the three methyl amines, where the primary amine beats the tertiary",the right decreasing order of basic strength,condition-changed,2026-5642-Q06
 CH-09-049,"aniline, ammonia or benzylamine in the list","alkyl amines with aniline, once with ammonia and benzylamine too, four or five in all",the right increasing order of basic strength,condition-changed,2026-5651-Q10 ; 2024-5631-Q08
 CH-09-049,order asked by pKb,"aniline, N-methylaniline and ethylamine, and the word pKb",the right decreasing order of pKb,data-form,2026-5643-Q07
 CH-09-052,formula of the reagent from its name,"the name of Hinsberg's reagent, or of his method to separate the amines, and four formulas",the reagent,straight,2026-5651-Q06 ; 2025-5661-Q06
@@ -99,7 +99,7 @@ CH-09-064,why aromatic diazonium salts are stable,"that diazonium salts of aroma
 CH-09-065,nitrobenzene to benzenediazonium chloride,the start and the product by name; no reagent,"the two steps, with their reagents",straight,2026C-5671-Q33A-ii-I ; 2025-5663-Q22-b
 CH-09-065,A and B found when the reagents are given,"C6H5NO2 with Fe and HCl giving A, then A with HNO2 at 273 K giving B",the structures of A and B,reversed,2025-5671-Q30B-c-ii
 CH-09-068,azo product of coupling with phenol,benzenediazonium chloride and phenol in weakly basic medium,the product,straight,2026-5612-Q12 ; 2026-5643-Q12
-CH-09-068,name of the reaction asked,that benzenediazonium chloride and phenol form a dye,the name of the reaction,reversed,2023-5622-Q03
+CH-09-068,name of the reaction asked,that benzenediazonium chloride and phenol form a dye,the name of the reaction,other,2023-5622-Q03
 CH-09-069,product of hydrolysing the diazonium salt,benzenediazonium chloride and hydrolysis,the product,straight,2025-56B-Q10 ; 2023-5632-Q04
 CH-09-069,reagent found for a stated product,"the diazonium salt and the product, benzene or benzonitrile",the reagent,reversed,2026-5642-Q11 ; 2025-5662-Q06 ; 2025-5663-Q06
 CH-09-069,"starts from aniline, the diazonium salt made first","aniline, drawn, with NaNO2 and HCl giving X, then X with ethanol giving Y; options drawn",the structure of Y,extra-step,2025-5641-Q08

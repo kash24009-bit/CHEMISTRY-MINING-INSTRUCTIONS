@@ -209,10 +209,10 @@ Return holds the lowest-chance groups, which together held 3% of the backtest ye
 
 | year | CON | MCQ | RXN | (case part) | DEF | STR | NUM | AR | CNV |
 |---|---|---|---|---|---|---|---|---|---|
-| 2022 | 37% | 0% | 9% | 10% | 11% | 9% | 7% | 0% | 4% |
+| 2022 | 36% | 0% | 9% | 10% | 11% | 9% | 7% | 0% | 4% |
 | 2023 | 23% | 26% | 11% | 11% | 5% | 7% | 6% | 7% | 4% |
 | 2024 | 22% | 23% | 10% | 10% | 11% | 8% | 7% | 8% | 3% |
 | 2025 | 26% | 18% | 11% | 9% | 8% | 9% | 6% | 6% | 4% |
-| 2026 | 26% | 19% | 10% | 9% | 8% | 10% | 6% | 7% | 6% |
+| 2026 | 26% | 19% | 10% | 9% | 8% | 9% | 6% | 7% | 6% |
 
 (Each cell: share of that year's distinct board question-parts; a case part is also counted under its type.)

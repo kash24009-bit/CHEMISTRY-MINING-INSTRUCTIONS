@@ -17,7 +17,7 @@
 - disguised: two C4H9Br isomers X and Y, known only by what their rates depend on; SN1 is not named → the one that racemises, with the reason (2026 56/1/1 Q28)
 - straight: that an SN1 reaction of an optically active halide racemises → the reason (2026 56/2/2 Q26; 2025 56/5/1 Q25; 2023 56/5/1 Q31)
 - straight: the names of the two mechanisms → the one that racemises, with the reason (2025 56/B Q28)
-- reversed: 2-bromobutane hydrolysed to (+/-)-butan-2-ol → whether it is SN1 or SN2, with the reason (2024 56/3/1 Q25)
+- disguised: 2-bromobutane hydrolysed to (+/-)-butan-2-ol → whether it is SN1 or SN2, with the reason (2024 56/3/1 Q25)
 
 **Pick or arrange halides by SN1 or SN2 reactivity** [CH-06-006]
 - extra-step: only the molecular formula C4H9Br and the mechanism SN1 → the most reactive isomer, once the isomers are worked out (2026 56/3/1 Q17, 56/4/1 Q28, 56/5/1 Q33)
@@ -67,7 +67,7 @@
 - straight: an unsymmetrical alkene, mostly 1-methylcyclohexene, with HBr or HI → the structure of the major product (2026 56/4/1 Q21; 2025 56/1/1 Q26, 56/6/1 Q20; 2024 56/1/1 Q20; 2024C 56/S/1 Q18, 56/S/3 Q21)
 
 **Halogen exchange by the Finkelstein and Swarts reactions (MCQ)** [CH-06-024]
-- data-form: the equation CH3Cl + NaI in dry acetone giving A + B → A and B (2026 56/5/1 Q5)
+- reversed: the equation CH3Cl + NaI in dry acetone giving A + B → A and B (2026 56/5/1 Q5)
 - straight: the product wanted, alkyl fluoride or alkyl iodide, and four named reactions → the best reaction for it (2025 56/7/2 Q7, 56/B Q9; 2025C 56/B/S Q9; 2023 56/1/1 Q9)
 - reversed: the kind of reaction, halogen exchange, and four equations → the equation of that kind (2023C 56/C/1 Q2)
 
@@ -77,9 +77,9 @@
 - reversed: chlorobenzene to biphenyl → how it is done (2025 56/1/1 Q26)
 
 **Coupling of halides with sodium in dry ether (MCQ)** [CH-06-026]
-- straight: that an alkyl halide and sodium form an alkane → the name of the reaction (2026C 56/B/7 Q11)
-- reversed: chlorobenzene as the start, toluene or diphenyl as the product → the reagents (2025 56/6/2 Q2, 56/6/3 Q2)
-- straight: chlorobenzene and methyl chloride with Na in dry ether → the major product (2025C 56/B/S Q10)
+- other: that an alkyl halide and sodium form an alkane → the name of the reaction (2026C 56/B/7 Q11)
+- straight: chlorobenzene as the start, toluene or diphenyl as the product → the reagents (2025 56/6/2 Q2, 56/6/3 Q2)
+- reversed: chlorobenzene and methyl chloride with Na in dry ether → the major product (2025C 56/B/S Q10)
 
 **Arrange haloalkanes in order of boiling point** [CH-06-027]
 - straight: butane and its 1-halo compounds, or halomethanes with one to three halogens → the increasing order of boiling points (2026C 56/7/1 Q21; 2024 56/4/1 Q19, 56/4/3 Q19)

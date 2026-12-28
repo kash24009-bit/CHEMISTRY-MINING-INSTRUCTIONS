@@ -1,0 +1,12 @@
+code,shape,label_now,label_under_rule,step,reason
+CH-06-005,mechanism told from a racemic product,reversed,disguised,1,"the reason is the usual answer and this shape asks for it too, so not reversed; racemisation is shown only by the sign (+/-)"
+CH-06-024,"equation given, both products to be found",data-form,reversed,2,"the reaction is the usual answer, 4 against 1; here it is given and the product, usually given, is asked"
+CH-06-026,product from the halides and sodium,straight,reversed,2,usual answer by the count is the reagents: 2 against 1 product and 1 name; here they are given and the product asked
+CH-06-026,name of the reaction,straight,other,2,reagents are the usual answer; the name of the reaction is a fact outside it
+CH-06-026,reagents for a one step conversion,reversed,straight,2,"asks the usual answer by the count, 2 against 1 and 1"
+CH-07-050,strongest base among the ions,reversed,disguised,1,"the opposite end of the acid order is not a reversal; no acid is mentioned, the student must see that the acid order is meant"
+CH-08-042,compound that does have an alpha hydrogen,reversed,other,2,"asks for a compound as the straight shape does, from the opposite behaviour; an opposite end is not a reversal"
+CH-08-056,"two isomers written first, the test applied after",reversed,extra-step,1,"asks for the structures, the usual answer, so not reversed; picking the one that passes the test, with the reason, is added"
+CH-10-009,disease caused by the lack of a named vitamin,straight,reversed,2,"scoring line paid either way: the vitamin is asked in 11 questions, the disease in 6; here the vitamin is given"
+CH-10-009,vitamin found from a disease or a symptom,reversed,straight,2,"asks the usual answer by the count, the vitamin, 11 against 6"
+CH-10-009,vitamin found from its work in the body,reversed,straight,2,"asks the usual answer by the count, the vitamin, 11 against 6"

@@ -128,7 +128,7 @@
 
 **Order of acid strength of phenol, water and alcohols (MCQ)** [CH-07-050]
 - straight: phenol, water and an alcohol, in four orders → the correct order of acid strength (2025 56/1/1 Q8)
-- reversed: OH-, C6H5O-, RO- and a nitrophenoxide ion; no acid is mentioned → the strongest base, the ion of the weakest acid (2024 56/5/1 Q10)
+- disguised: OH-, C6H5O-, RO- and a nitrophenoxide ion; no acid is mentioned → the strongest base, the ion of the weakest acid (2024 56/5/1 Q10)
 
 **Named reaction that turns phenol into salicylic acid (MCQ)** [CH-07-051]
 - straight: phenol as the start, salicylic acid as the product and four named reactions → the named reaction (2025 56/2/1 Q9)

@@ -6,7 +6,7 @@ CH-06-004,"which of two named halides inverts, and why","the names of a primary 
 CH-06-004,inverting isomer known only by its rate law,"two C4H9Br isomers X and Y, known only by what their rates depend on; SN2 is not named","the one that inverts, with the reason",disguised,2026-5611-Q28-c
 CH-06-005,why SN1 racemises,that an SN1 reaction of an optically active halide racemises,the reason,straight,2026-5622-Q26-c ; 2025-5651-Q25-c ; 2023-5651-Q31-a
 CH-06-005,"SN1 or SN2 to be picked, then the reason",the names of the two mechanisms,"the one that racemises, with the reason",straight,2025-56B-Q28-d2
-CH-06-005,mechanism told from a racemic product,2-bromobutane hydrolysed to (+/-)-butan-2-ol,"whether it is SN1 or SN2, with the reason",reversed,2024-5631-Q25-a
+CH-06-005,mechanism told from a racemic product,2-bromobutane hydrolysed to (+/-)-butan-2-ol,"whether it is SN1 or SN2, with the reason",disguised,2024-5631-Q25-a
 CH-06-005,racemising isomer known only by its rate law,"two C4H9Br isomers X and Y, known only by what their rates depend on; SN1 is not named","the one that racemises, with the reason",disguised,2026-5611-Q28-b
 CH-06-006,faster of two halides,"a pair of halides, named or drawn, and the mechanism SN1 or SN2","the faster one, no reason",straight,2026-5651-Q33A-i-I ; 2023-5631-Q31-ii-1 ; 2023-5631-Q31-ii-2 ; 2023-5651-Q31A-c-ii
 CH-06-006,three halides in order,three bromides of five carbons and the mechanism SN1 or SN2,the increasing order of reactivity,straight,2025-5621-Q21-b ; 2023-5621-Q27-b ; 2023-5651-Q31B-c-i ; 2023-5651-Q31B-c-ii
@@ -32,14 +32,14 @@ CH-06-018,cyclohexene: Br goes to the allylic carbon,cyclohexene with Br2 and he
 CH-06-018,alkylbenzene: halogen goes to the benzylic carbon,"an ethyl or isopropyl benzene, mostly with NO2 or Cl on the ring, with Br2 or Cl2 and heat or light",the structure of the monohalo product,straight,2026-5622-Q26-a ; 2026-5643-Q21-b ; 2026-5651-Q33B-ii-II ; 2025-5611-Q26A-a ; 2025-5663-Q19-a ; 2024-5621-Q20-b ; 2024C-56S1-Q18-a
 CH-06-019,major product of HX with an unsymmetrical alkene,"an unsymmetrical alkene, mostly 1-methylcyclohexene, with HBr or HI",the structure of the major product,straight,2026-5641-Q21-b ; 2025-5611-Q26A-b ; 2025-5661-Q20-a ; 2024-5611-Q20A-i ; 2024C-56S1-Q18-b ; 2024C-56S3-Q21-a
 CH-06-024,named reaction that makes a fluoride or an iodide,"the product wanted, alkyl fluoride or alkyl iodide, and four named reactions",the best reaction for it,straight,2025-5672-Q07 ; 2025-56B-Q09 ; 2025C-56BS-Q09 ; 2023-5611-Q09
-CH-06-024,"equation given, both products to be found",the equation CH3Cl + NaI in dry acetone giving A + B,A and B,data-form,2026-5651-Q05
+CH-06-024,"equation given, both products to be found",the equation CH3Cl + NaI in dry acetone giving A + B,A and B,reversed,2026-5651-Q05
 CH-06-024,equation that is a halogen exchange,"the kind of reaction, halogen exchange, and four equations",the equation of that kind,reversed,2023C-56C1-Q02
 CH-06-025,product of halides with sodium in dry ether,"an alkyl chloride, chlorobenzene or both, with Na in dry ether",the coupled product,straight,2026-5623-Q21-a ; 2026-5642-Q21-a ; 2026-5651-Q33B-ii-I ; 2026C-5671-Q21-a ; 2024-5631-Q25-b ; 2024-56B-Q26-c ; 2023-56B-Q23-b ; 2023C-56B-Q23-a
 CH-06-025,halide found from its coupled product,"the formula C4H9Br and the product 2,5-dimethylhexane",the isomer that gives this product,reversed,2026-5631-Q17-b
 CH-06-025,reagent found for chlorobenzene to biphenyl,chlorobenzene to biphenyl,how it is done,reversed,2025-5611-Q26B-a
-CH-06-026,product from the halides and sodium,chlorobenzene and methyl chloride with Na in dry ether,the major product,straight,2025C-56BS-Q10
-CH-06-026,name of the reaction,that an alkyl halide and sodium form an alkane,the name of the reaction,straight,2026C-56B7-Q11
-CH-06-026,reagents for a one step conversion,"chlorobenzene as the start, toluene or diphenyl as the product",the reagents,reversed,2025-5662-Q02 ; 2025-5663-Q02
+CH-06-026,product from the halides and sodium,chlorobenzene and methyl chloride with Na in dry ether,the major product,reversed,2025C-56BS-Q10
+CH-06-026,name of the reaction,that an alkyl halide and sodium form an alkane,the name of the reaction,other,2026C-56B7-Q11
+CH-06-026,reagents for a one step conversion,"chlorobenzene as the start, toluene or diphenyl as the product",the reagents,straight,2025-5662-Q02 ; 2025-5663-Q02
 CH-06-027,order set by the kind or number of halogens,"butane and its 1-halo compounds, or halomethanes with one to three halogens",the increasing order of boiling points,straight,2026C-5671-Q21-b ; 2024-5641-Q19-b ; 2024-5643-Q19-b
 CH-06-027,order set by chain length and branching,"halides with the same halogen, the chain longer or branched",the order of boiling points,straight,2026C-5672-Q21-b ; 2024-5642-Q19-b ; 2023C-56C1-Q21B-i
 CH-06-027,isomers to be found first from the formula,only the molecular formula C4H9Cl,"the isomer that boils lowest, once the isomers are worked out",extra-step,2024-5611-Q25-c
