@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T08:28:25Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T08:32:54Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-0828-23832r.json](vault/CHE-VAULT-B07-20261228-0828-23832r.json) · 23832 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-0832-23894r.json](vault/CHE-VAULT-B07-20261228-0832-23894r.json) · 23894 rows in all
 - Checks: 16/16 pass
 
-Status - batch 7 · 7217 question rows saved · years closed: 2023
+Status - batch 7 · 7259 question rows saved · years closed: 2023
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,11 +19,11 @@ Next (my work, in order)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2022 S4 siblings 56/6: T2-2022C-5662 done (B07: 43 rows = 33 shuffle + 10 new; 7 figures, 12 formulae; check-paper PASS 12/12, 35/35; SINGLE READ (her decision 2026-10-03; the year check covers it)), T2-2022C-5663
 - Y2022 S4 visually-impaired papers (compared with every series): T2-2022-56B5, T2-2022C-56B6
 - Y2022 S5 scheme 56/1/1 (XII_043_MS_56_1_1.pdf)
 - Y2022 S5 scheme 56/1/2 (XII_043_MS_56_1_2.pdf)
-- 90 received file(s) waiting to be mined.
+- Y2022 S5 scheme 56/1/3 (XII_043_MS_56_1_3.pdf)
+- 89 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -132,6 +132,7 @@ Optional (yours)
 | T2-2022-5653 | 56/5/3 | T2 | 42 | 9 | 33 | 7 | 8 | 0 |
 | T2-2022C-5661 | 56/6/1 | COMPT | 42 | 42 | 0 | 6 | 10 | 0 |
 | T2-2022C-5662 | 56/6/2 | COMPT | 43 | 10 | 33 | 7 | 12 | 0 |
+| T2-2022C-5663 | 56/6/3 | COMPT | 42 | 10 | 32 | 7 | 10 | 0 |
 
 ## Reports
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
