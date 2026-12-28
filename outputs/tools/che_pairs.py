@@ -3,7 +3,7 @@
 
 Lists every pair of origin rows of one chapter and one format group (MCQ / assertion-reason / written) whose stems
 share 0.45 or more of their words (shared words / all words of the two, words of three letters or more, the same
-word list che_s6.py uses for repeats) but which carry different codes, in any years.
+word list che_s6.py uses for repeats) but which carry different codes, in any years. Parts of one question (same paper, same question number) are left out.
 
   python3 che_pairs.py [--chapter 08]            the pairs, printed (all chapters without --chapter)
   python3 che_pairs.py --chapter 08 --write      the pairs -> outputs/logs/s6pairs/PAIRS-CH08.csv, with empty
