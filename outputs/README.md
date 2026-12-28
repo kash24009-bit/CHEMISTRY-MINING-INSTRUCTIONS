@@ -1,11 +1,11 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T07:14:06Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T07:18:42Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-0714-22852r.json](vault/CHE-VAULT-B07-20261228-0714-22852r.json) · 22852 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-0718-22912r.json](vault/CHE-VAULT-B07-20261228-0718-22912r.json) · 22912 rows in all
 - Checks: 16/16 pass
 
-Status - batch 7 · 6523 question rows saved · years closed: 2023
+Status - batch 7 · 6567 question rows saved · years closed: 2023
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,11 +19,11 @@ Next (my work, in order)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2022 S3 T2-2022-5621 ledger (origin of series 56/2)
 - Y2022 S3 T2-2022-5631 ledger (origin of series 56/3)
 - Y2022 S3 T2-2022-5641 ledger (origin of series 56/4)
 - Y2022 S3 T2-2022-5651 ledger (origin of series 56/5)
-- 106 received file(s) waiting to be mined.
+- Y2022 S3 T2-2022C-5661 ledger (origin of series 56/6, compartment)
+- 105 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -116,6 +116,7 @@ Optional (yours)
 | 2026C-56B7 | 56/B/7 | COMPT | 81 | 81 | 0 | 0 | 12 | 111 |
 | SQP2627-043 |  | SQP | 85 | 85 | 0 | 11 | 20 | 141 |
 | T2-2022-5611 | 56/1/1 | T2 | 45 | 45 | 0 | 3 | 7 | 0 |
+| T2-2022-5621 | 56/2/1 | T2 | 44 | 44 | 0 | 5 | 8 | 0 |
 
 ## Reports
 - [CHE-05-SYLLABUS-VERIFIED-B00.csv](reports/CHE-05-SYLLABUS-VERIFIED-B00.csv)
