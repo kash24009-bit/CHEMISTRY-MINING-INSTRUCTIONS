@@ -1,8 +1,8 @@
 # Chemistry (043) PYQ mining · dashboard
-*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T08:59:24Z · batch B07.*
+*Rewritten by che_gate.py at every save, from the vault itself. Updated 2026-12-28T09:04:31Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [CHE-VAULT-B07-20261228-0859-24178r.json](vault/CHE-VAULT-B07-20261228-0859-24178r.json) · 24178 rows in all
+- Newest vault: [CHE-VAULT-B07-20261228-0904-24195r.json](vault/CHE-VAULT-B07-20261228-0904-24195r.json) · 24195 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 7344 question rows saved · years closed: 2023
@@ -13,18 +13,18 @@ Done
 - 2025: 23 file(s) fully mined
 - 2024: 20 file(s) fully mined
 - 2023: 40 file(s) fully mined
-- 2022: 4 file(s) fully mined
+- 2022: 5 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S5 scheme 56/2/2 (XII_043_MS_56_2_2.pdf)
 - Y2022 S5 scheme 56/2/3 (XII_043_MS_56_2_3.pdf)
 - Y2022 S5 scheme 56/3/1 (XII_043_MS_56_3_1.pdf)
 - Y2022 S5 scheme 56/3/2 (XII_043_MS_56_3_2.pdf)
 - Y2022 S5 scheme 56/3/3 (XII_043_MS_56_3_3.pdf)
-- 83 received file(s) waiting to be mined.
+- Y2022 S5 scheme 56/4/1 (XII_043_MS_56_4_1.pdf)
+- 82 received file(s) waiting to be mined.
 
 Optional (yours)
 - A clear photo of SQP2627-043 page 2 would recover Q5 (subscripts of the weight labels W in Figure 1 (a) and (b): embedded low-resolution image, not legible at 400 dpi; no text layer for it).
@@ -120,7 +120,7 @@ Optional (yours)
 | T2-2022-5612 | 56/1/2 | T2 | 44 | 13 | 31 | 3 | 7 | 19 |
 | T2-2022-5613 | 56/1/3 | T2 | 43 | 12 | 31 | 5 | 6 | 19 |
 | T2-2022-5621 | 56/2/1 | T2 | 44 | 44 | 0 | 5 | 13 | 60 |
-| T2-2022-5622 | 56/2/2 | T2 | 43 | 12 | 31 | 5 | 8 | 0 |
+| T2-2022-5622 | 56/2/2 | T2 | 43 | 12 | 31 | 5 | 9 | 15 |
 | T2-2022-5623 | 56/2/3 | T2 | 43 | 12 | 31 | 7 | 8 | 0 |
 | T2-2022-5631 | 56/3/1 | T2 | 43 | 43 | 0 | 1 | 9 | 0 |
 | T2-2022-5632 | 56/3/2 | T2 | 43 | 11 | 32 | 3 | 10 | 0 |
