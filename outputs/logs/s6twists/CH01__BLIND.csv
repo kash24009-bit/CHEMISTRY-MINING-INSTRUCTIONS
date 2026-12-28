@@ -1,0 +1,10 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-01-002,2025-5613-Q22 ; 2025-5623-Q22,extra-step,"gives p and K_H and asks the moles of CO2 in a stated volume or mass of soda water; after the usual mole fraction, the moles of water and then the moles of gas are still to be found"
+2,CH-01-010,2025C-56S1-Q32B-ii ; 2024-5651-Q32A-i ; 2024-5651-Q32B-i,reversed,gives the molar mass and the wanted boiling or freezing point and asks the mass of solute; the usual form gives the mass and asks the molar mass
+3,CH-01-017,2026C-56B7-Q01 ; 2023-5621-Q07,straight,"asks directly how K_H changes when temperature rises, as the demand says; the comparison items give the fall in solubility and ask its cause"
+4,CH-01-020,2026-56B-Q17-d1 ; 2025-5641-Q29A-b-i ; 2025-5662-Q17-d1 ; 2025-56B-Q33A-b-d1,straight,only shape of the pattern: a bare statement of Raoult's law for volatile components
+5,CH-01-034,2026C-56B7-Q02 ; 2025-5611-Q12,straight,"only shape of the pattern: the raw mango in salt solution shrivels, choose the reason"
+6,CH-01-049,2026-56B-Q01 ; 2025C-56BS-Q11 ; 2023-5611-Q01 ; 2023-5631-Q10,straight,only shape of the pattern: choose the colligative property for the molar mass of proteins or polymers
+7,CH-01-054,2025-5651-Q07,reversed,"equimolar solutions as usual, but the highest freezing point is asked, so the smallest effect (lowest i) is wanted in place of the usual largest"
+8,CH-01-054,2023-5652-Q07,condition-changed,"the solutions are no longer equimolar (1.0 M and 2.0 M mixed), so i times concentration must be compared, not i alone"
+9,CH-01-060,2025-5621-Q29-a-d1 ; 2024-5641-Q32A-i,straight,only shape of the pattern: a bare definition of reverse osmosis

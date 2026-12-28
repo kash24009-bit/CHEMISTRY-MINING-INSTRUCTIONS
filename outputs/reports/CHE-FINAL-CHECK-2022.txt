@@ -1,0 +1,33 @@
+PASS 1 every question reference exists in INSTANCES (2620 references checked)
+PASS 2a every pattern of INSTRUCTOR-TIERS.csv with a live topic is listed once, in his order, with its chapter, years asked and years counted (955 of 981; 26 of deleted topics left out)
+PASS 2b the overview's totals equal the instructor report's sort less the 26 deleted-topic patterns (patterns, every year, two or more, once, sample paper only, hard: (955, 103, 427, 402, 23, 27) vs (955, 103, 427, 402, 23, 27))
+PASS 2c every line counts papers out of the board papers of the years that covered its chapter (83: chapters 01 06 07 10, 103: chapters 02 03 04 05 08 09)
+PASS 3a size caps met: every chapter file under 25600 bytes (largest 25566), the overview under 10240 bytes (9177)
+PASS 3b no percentage anywhere in the teacher edition (counts only)
+PASS 3c question types written in full: no type code in any pattern line
+PASS 3d patterns numbered 1, 2, 3 … in the instructor's learning order, no gaps
+PASS 3e no file of the map or the teacher edition is stamped PREVIEW
+PASS 4 INSTRUCTOR-RUN.json fingerprints unchanged (7 inputs, 16 outputs)
+PASS 4b mining_instructor.py check: CHECK PASS
+PASS 5 every S6 unit has its __PROOF.md (38 of 38)
+PASS 6 every 2024 question row is coded to a VERIFIED pattern (1518 of 1518 rows, 20 papers)
+PASS 8 every 2023 question row is coded to a VERIFIED pattern (1572 of 1572 rows, 20 papers)
+PASS 9 every 2022 question row is coded to a VERIFIED pattern (866 of 866 rows, 20 papers)
+PASS 10 the format group (multiple choice, assertion-reason, written) of every row matches its code (7336 rows)
+PASS 11 every repeated question carries one set of codes or a written ruling (203 repeated questions, 190 with one set, 13 with a ruling)
+PASS 12 no close pair without a ruling (pairs 3116 · unruled 0)
+PASS 13 every audit chapter has its rulings file and passes the audit check (11 files, 11 of 11 PASS, 1436 rulings)
+PASS 14 every twist row's instance_ids exist and carry its code (1085 rows, 530 patterns, 3507 questions); TWISTS VERIFY PASS · 1085 rows · 530 patterns of 530 · 3507 questions
+PASS 14b every chapter of the twist map has a blind sample of at least 8 shapes and every disagreement is ruled (127 labelled, 19 disagreements)
+PASS 15 che_teacher.py --check: TEACHER CHECK PASS
+PASS 16 the four-year test: before 2022: 143 patterns asked in all four years, 55 of them in chapters 01, 06, 07 and 10; still 4 of 4: 54; changed and named with the ruling: 1; unexplained: 0; D2 TEST PASS
+PASS 17 five years closed, year-close 10 of 10 each: 2022, 2023, 2024, 2025, 2026
+PASS 7 check_s6.py table lists every S6 unit (38 of 38)
+TOTALS 2024 units 10 · decided 775 · sample 85 · agreement 81 of 85 = 95.3% · disagreements 4 · fixes 4
+TOTALS 2023 units 10 · decided 769 · sample 86 · agreement 85 of 86 = 98.8% · disagreements 1 · fixes 0
+TOTALS all units 38 · rows on TODO 3764 · decided 3764 · sample 417 · agreement 411 of 417 = 98.6% · disagreements 6 · fixes 5 · S6-FIX-CH08 3 errata · S6-REVIEW-1 55 errata · S6-REVIEW-2 109 errata · S6-FIX-CH01-2024 21 errata · S6-FIX-CH02-2024 2 errata · S6-FIX-CH03-2024 12 errata · S6-REVIEW-3 12 errata · S6-REVIEW-4 16 errata · S6-REVIEW-5 1 errata · S6-REVIEW-6 10 errata · S6-CH04-2022G 6 errata · S6-CH05-2022P 3 errata · S6-CH08-2022P 7 errata
+TOTALS 2022 units 7 · decided 431 · sample 61 · agreement 61 of 61 = 100.0% · disagreements 0 · fixes 0
+COVERAGE 2022 rows 866 · coded 866 · papers 20
+COVERAGE 2024 rows 1518 · coded 1518 · papers 20
+COVERAGE 2023 rows 1572 · coded 1572 · papers 20
+FINAL PASS

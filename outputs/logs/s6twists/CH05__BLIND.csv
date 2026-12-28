@@ -1,0 +1,11 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-05-001,SQP2627-043-Q32B-III ; 2026-5642-Q18-a ; 2026-5642-Q18-b ; 2026C-5671-Q32A-i-II ; 2025-5671-Q19B-i ; 2024-5611-Q24-a ; 2024-56B-Q18A-i ; 2024-56B-Q18A-ii ; 2023-5611-Q32A-iii-1 ; T2-2022-5611-Q05A-iii ; T2-2022-5652-Q05B-i-i ; T2-2022-5652-Q05B-i-ii ; T2-2022-56B5-Q05A-ii ; T2-2022C-5661-Q09-b ; T2-2022C-56B6-Q08-b,reversed,gives the name and asks the formula; the usual form gives the formula and asks the IUPAC name
+2,CH-05-007,2026C-5671-Q32A-ii ; 2025-5611-Q32A-d ; 2024C-56S1-Q22-c ; 2024C-56S2-Q28-c ; 2023-5653-Q27-b,condition-changed,"sets a coloured complex against a colourless one with a strong ligand, so the ligand has paired the electrons and the d-d transition is lost; the usual item asks why one ion is coloured"
+3,CH-05-015,2026C-5671-Q03,find-the-error,asks to identify the incorrect statement about secondary valencies; the usual items ask for the correct one
+4,CH-05-021,2026-5651-Q08 ; 2024-5621-Q03 ; 2023-5632-Q13,straight,"names the chelate and asks which ligand or complex gives it, the plain form"
+5,CH-05-021,2026C-56B7-Q08 ; 2024C-56BS-Q10 ; 2024C-56S1-Q02 ; 2024C-56S2-Q01 ; 2023-5631-Q14 ; 2023-56B-Q08,disguised,asks only for the most stable complex and never mentions chelation; the student must see that the chelating ligand decides
+6,CH-05-027,2026-5621-Q05 ; 2025-5611-Q05 ; 2024C-56S1-Q10 ; 2024C-56S3-Q05,straight,"gives the formula and asks the correct IUPAC name, the usual and commonest form"
+7,CH-05-029,2023-5641-Q28-d,data-form,"no complex formula is given; the case is put in words as ambidentate ligands bound to a metal ion, with an example of such a ligand to add"
+8,CH-05-038,2026-5623-Q25-a ; T2-2022-5641-Q05A-ii,extra-step,"one complex is weakly paramagnetic, so after pairing or no pairing the unpaired electrons must be counted to compare; the usual items stop at paramagnetic against diamagnetic"
+9,CH-05-039,2026C-5671-Q32A-i-I ; 2024-5611-Q30B-c ; 2023-5652-Q27-b,straight,"same metal ion with a strong and a weak ligand: pairing, hybridisation and orbital type as the skeleton lists"
+10,CH-05-045,2026-5611-Q30-b-i ; 2026-5611-Q30-b-ii ; 2024C-56BS-Q24-a-d2,extra-step,"gives a complex formula in place of the d count and the splitting against pairing energy, so oxidation state, d count and ligand strength come first"

@@ -1,0 +1,15 @@
+n,code,instance_ids,blind_twist,reason
+1,CH-04-007,2026-5611-Q32B-ii ; 2026-5621-Q19-b ; 2025-5651-Q33B-ii-I ; 2025-56B-Q31A-a-i ; 2024-5611-Q33B-v ; 2024-5631-Q29-a ; 2024-5641-Q31-d ; 2024-56B-Q32B-i-3 ; 2024C-56S1-Q31-f ; 2023-5611-Q34-ii ; 2023-5641-Q34A-i-3 ; T2-2022-5612-Q11A-i ; T2-2022-5613-Q08B-d1 ; T2-2022-5621-Q11-i ; T2-2022-5653-Q08-a ; T2-2022C-56B6-Q04-i,straight,"asks why transition metals and their compounds act as catalysts, the usual and commonest form"
+2,CH-04-011,T2-2022-5611-Q08B-d2,reversed,"asks which d-block elements are not transition elements; the usual form names zinc, cadmium and mercury and asks the reason"
+3,CH-04-023,2025-5623-Q24-c ; 2024-5611-Q33A-i-1 ; 2024-5651-Q31-e ; 2023-5611-Q34-iv ; 2023-5652-Q35-c-i ; T2-2022-5613-Q08A-iii ; T2-2022-5651-Q08-c ; T2-2022-56B5-Q04-ii,straight,"gives the soft or low-atomisation metal (zinc, cadmium, mercury) and asks why, the commonest form; the reason is the skeleton's own core"
+4,CH-04-023,2023-5651-Q35-c ; T2-2022-5641-Q11B-i,data-form,"the trend is put as a printed graph of melting point or atomisation enthalpy against the elements, to be read before answering"
+5,CH-04-028,2025-5671-Q31A-i-I ; 2023-5631-Q33A-i-2,combined,"two electrode potentials are joined in one part, Mn2+/Mn highly negative and Mn3+/Mn2+ highly positive; the usual items ask about one ion or couple change to d5"
+6,CH-04-032,2025C-56BS-Q31A-i-III ; 2023-5613-Q34-b-i,straight,"asks why the highest oxidation state appears in oxoanions, the usual form; the comparison items set oxygen against fluorine"
+7,CH-04-034,SQP2627-043-Q17B-I,extra-step,"names titanium and scandium against potassium and calcium of the same period, so after the usual reason the student must also say why the s-block metals lack it"
+8,CH-04-035,SQP2627-043-Q22-II-b,straight,"asks which characteristic of iron lets it form an interstitial compound; the answer is the usual one, interstitial sites in the lattice"
+9,CH-04-037,2026C-56B7-Q06 ; 2025-5662-Q05 ; 2025-56B-Q05 ; 2024-5631-Q01 ; 2023-5632-Q12 ; 2023-56B-Q06,straight,"asks for the metal with no variable oxidation state, the commonest form of the pattern (6 of 12)"
+10,CH-04-044,2026-5642-Q01 ; 2024-5632-Q03,straight,only shape of the pattern: choose similar atomic size as the property behind alloy formation
+11,CH-04-054,2026-5621-Q24-a-i ; 2026-5641-Q31B-iv ; 2025-5621-Q24-b ; 2025-5661-Q32A-ii-II ; 2024-5611-Q33A-ii-1 ; 2024-5632-Q18-a ; 2023-5631-Q33B-ii-2 ; 2023-5652-Q35-b,straight,only shape of the pattern: products of heating potassium permanganate
+12,CH-04-057,2026-5651-Q32A-ii-I ; 2023-56B-Q34A-ii-1,data-form,"the first step is put as an equation to complete, with the reactants printed; the usual form asks in words for the preparation from pyrolusite"
+13,CH-04-058,2026-5621-Q24-a-ii ; 2026-5622-Q24-a-i ; 2026-5623-Q24-a-i,data-form,"a single step is put as an equation to complete, with the reactants printed; the usual form asks in words for the preparation of the dichromate"
+14,CH-04-065,2025C-56BS-Q12 ; 2024-56B-Q03 ; 2023-5611-Q07 ; 2023C-56C1-Q03,straight,only shape of the pattern: choose +3 as the common lanthanoid state

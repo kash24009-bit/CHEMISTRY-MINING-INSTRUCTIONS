@@ -1,0 +1,88 @@
+kind,codes,rows
+identical,CH-06-002 / CH-06-019 / CH-06-019 / CH-06-019,2026-5642-Q21-b ; 2025-5611-Q26A-b ; 2024-5611-Q20A-i ; 2024C-56S3-Q21-a
+identical,CH-06-036 / CH-06-032 + CH-06-036,2026C-56B7-Q20 ; 2025-5661-Q26-d1 + 2025-5661-Q26-d2
+close,CH-06-002 | CH-06-018,"14 row pairs, PAIRS-CH06.csv"
+close,CH-06-002 | CH-06-019,"13 row pairs, PAIRS-CH06.csv"
+close,CH-06-002 | CH-06-020,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-002 | CH-06-025,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-002 | CH-06-040,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-002 | CH-06-056,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-005 | CH-06-031,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-006 | CH-06-032,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-006 | CH-06-033,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-006 | CH-06-034,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-006 | CH-06-078,"5 row pairs, PAIRS-CH06.csv"
+close,CH-06-007 | CH-06-012,"6 row pairs, PAIRS-CH06.csv"
+close,CH-06-007 | CH-06-025,"5 row pairs, PAIRS-CH06.csv"
+close,CH-06-007 | CH-06-040,"17 row pairs, PAIRS-CH06.csv"
+close,CH-06-007 | CH-06-056,"3 row pairs, PAIRS-CH06.csv"
+close,CH-06-010 | CH-06-055,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-011 | CH-06-025,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-011 | CH-06-047,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-011 | CH-06-056,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-012 | CH-06-025,"4 row pairs, PAIRS-CH06.csv"
+close,CH-06-012 | CH-06-040,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-018 | CH-06-019,"20 row pairs, PAIRS-CH06.csv"
+close,CH-06-018 | CH-06-020,"5 row pairs, PAIRS-CH06.csv"
+close,CH-06-018 | CH-06-025,"7 row pairs, PAIRS-CH06.csv"
+close,CH-06-018 | CH-06-040,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-018 | CH-06-056,"6 row pairs, PAIRS-CH06.csv"
+close,CH-06-019 | CH-06-020,"5 row pairs, PAIRS-CH06.csv"
+close,CH-06-019 | CH-06-025,"5 row pairs, PAIRS-CH06.csv"
+close,CH-06-019 | CH-06-040,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-019 | CH-06-056,"3 row pairs, PAIRS-CH06.csv"
+close,CH-06-020 | CH-06-025,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-025 | CH-06-040,"4 row pairs, PAIRS-CH06.csv"
+close,CH-06-025 | CH-06-047,"6 row pairs, PAIRS-CH06.csv"
+close,CH-06-025 | CH-06-056,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-031 | CH-06-033,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-032 | CH-06-033,"6 row pairs, PAIRS-CH06.csv"
+close,CH-06-032 | CH-06-034,"5 row pairs, PAIRS-CH06.csv"
+close,CH-06-033 | CH-06-034,"3 row pairs, PAIRS-CH06.csv"
+close,CH-06-034 | CH-06-055,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-035 | CH-06-054,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-035 | CH-06-058,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-040 | CH-06-056,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-043 | CH-06-062,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-043 | CH-06-066,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-043 | CH-06-079,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-054 | CH-06-058,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-054 | CH-06-070,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-054 | CH-06-071,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-062 | CH-06-066,"4 row pairs, PAIRS-CH06.csv"
+close,CH-06-062 | CH-06-079,"2 row pairs, PAIRS-CH06.csv"
+close,CH-06-066 | CH-06-079,"1 row pairs, PAIRS-CH06.csv"
+close,CH-06-070 | CH-06-071,"1 row pairs, PAIRS-CH06.csv"
+once,CH-06-003,2026-5623-Q26-c
+once,CH-06-008,2025-5652-Q25-b
+once,CH-06-020,2025-5662-Q21-b
+once,CH-06-021,2026-5631-Q26-b
+once,CH-06-022,2026C-5671-Q15
+once,CH-06-023,2026C-56B7-Q10
+once,CH-06-028,2025-5611-Q06
+once,CH-06-038,2026-5611-Q28-a
+once,CH-06-044,2025C-56BS-Q16
+once,CH-06-045,2025-5651-Q06
+once,CH-06-063,2026-5622-Q26-b
+once,CH-06-064,2026C-56B7-Q26-b
+once,CH-06-069,2024-5643-Q27-b
+once,CH-06-070,2024-5632-Q04
+once,CH-06-071,2024-5633-Q04
+once,CH-06-076,2024-5623-Q04
+once,CH-06-079,2024C-56BS-Q26-b
+once,CH-06-080,2023C-56C1-Q21A-ii
+once,CH-06-081,2023-5611-Q10
+once,CH-06-082,2023-5613-Q09
+once,CH-06-083,2023-5621-Q27-a
+once,CH-06-084,2023-5651-Q22
+once,CH-06-085,2023-5632-Q01
+once,CH-06-089,2023-5652-Q22-a
+once,CH-06-090,2023C-56B-Q29-c
+look-alike,CH-06-006 | CH-06-078,11 and 2 uses
+loose-group,G0149,2023-5611-Q27-b ; 2023-5613-Q22-b
+loose-group,G0150,2025-5653-Q25-a ; 2024-5651-Q26-c
+loose-group,G0152,2026-5641-Q28-a ; 2026-5651-Q33B-i-I
+loose-group,G0153,2026-5641-Q28-b ; 2026-5651-Q33B-i-II
+loose-group,G0154,2026-5641-Q28-c ; 2026-5651-Q33B-i-III
+loose-group,G0155,2026-5651-Q33A-i-III ; 2024-5631-Q20-b
+loose-group,G0157,2026C-5671-Q21-b ; 2024-5641-Q19-b

@@ -8,6 +8,9 @@ Every count it prints or writes is computed here from the vault's files.
                      -> <unit>__CHECKS.txt, <unit>__BLINDSHEET.md, <unit>__BLIND-TEMPLATE.csv
   compare <unit>     B4 the blind codes (<unit>__BLIND.csv) against the vault's CLASSIFY -> <unit>__DISAGREE.csv
   proof <unit>       B5 <unit>__PROOF.md from CHECKS, BLIND, ADJUDICATE (every disagreement must be ruled)
+  A unit written with -R2 at its end (S6-CH04-2022-R2) is the second round of that unit (her plan of 2026-12-28, C1):
+                     the same committed unit, a new seed, no row of the first sample, the blind codes compared with
+                     the vault's codes as they stand now (after the corrected codebook); both rounds' files are kept
   table              the verification table over every unit that has a PROOF (step G2), as markdown to stdout
 """
 import csv, json, math, os, random, re, shutil, subprocess, sys
@@ -25,7 +28,17 @@ def rd(path):
         return list(csv.DictReader(f))
 
 
+def base(unit):
+    return re.sub(r"-R\d+$", "", unit)
+
+
+def rnd(unit):
+    m = re.search(r"-R(\d+)$", unit)
+    return int(m.group(1)) if m else 1
+
+
 def done_dir(unit):
+    unit = base(unit)
     d = os.path.join(VAULT, "work", "done", unit + "-OTHER")
     if not os.path.isdir(d):
         sys.exit(f"REFUSED: {d} not found (unit not committed)")
@@ -41,7 +54,7 @@ def chapter_of(unit):
 
 def seed_of(unit):
     cc, part = chapter_of(unit)
-    return SEED_BASE * 100 + int(cc) * 10 + part
+    return SEED_BASE * 100 + int(cc) * 10 + part + 1000000 * (rnd(unit) - 1)
 
 
 def run(cmd, env=None):
@@ -52,6 +65,7 @@ def run(cmd, env=None):
 def scratch_checks(unit):
     """B1: re-run che_s6.py check and che_gate.py check on a scratch copy of the vault in which this unit's
     CLASSIFY and ERRATA rows are taken back out and its part files put back, as they stood before the commit."""
+    unit = base(unit)
     d = done_dir(unit)
     root = f"/tmp/s6check/{unit}"
     if os.path.exists(root):
@@ -99,6 +113,7 @@ def scratch_checks(unit):
 
 
 def coverage(unit):
+    unit = base(unit)
     d = done_dir(unit)
     todo = [r["instance_id"] for r in rd(os.path.join(d, f"{unit}__TODO.csv"))]
     dec = rd(os.path.join(d, f"{unit}__DECISIONS.csv"))
@@ -133,6 +148,7 @@ def coverage(unit):
 
 
 def sheet_lines(unit):
+    unit = base(unit)
     p = os.path.join(VAULT, "work", f"{unit}__SHEET.md")
     rows, topic = {}, ""
     for ln in open(p, encoding="utf-8"):
@@ -156,7 +172,12 @@ def prepare(unit):
     b_pass = "CHECK PASS" in b
     seed = seed_of(unit)
     n = max(8, math.ceil(0.10 * len(todo)))
-    sample = sorted(random.Random(seed).sample(sorted(todo), min(n, len(todo))))
+    pool = sorted(todo)
+    for k in range(1, rnd(unit)):                 # a later round never repeats a row of an earlier sample
+        prev = base(unit) + (f"-R{k}" if k > 1 else "")
+        gone = {r["instance_id"] for r in rd(os.path.join(OUT, f"{prev}__BLIND-TEMPLATE.csv"))}
+        pool = [i for i in pool if i not in gone]
+    sample = sorted(random.Random(seed).sample(pool, min(n, len(pool))))
     with open(os.path.join(OUT, f"{unit}__CHECKS.txt"), "w") as f:
         f.write(f"unit {unit}\nscratch: this unit's {removed} CLASSIFY rows taken back out, part files restored\n")
         f.write(f"B1 che_s6.py check: {'PASS' if a_pass else 'FAIL'}\n  {a.splitlines()[-1] if a else ''}\n")
@@ -194,6 +215,12 @@ def prepare(unit):
 
 
 def first_codes(unit):
+    if rnd(unit) > 1:                             # round 2: the codes in the vault now
+        import importlib.util
+        sp = importlib.util.spec_from_file_location("pyqkit", os.environ.get("CHE_KIT", "/home/claude/pyqkit.py"))
+        kit = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(kit)
+        return {r["instance_id"]: r["code"] for r in kit.table(VAULT, "j/CLASSIFY.csv")}   # ERRATA applied
     d = done_dir(unit)
     return {r["instance_id"]: r["code"] for r in rd(os.path.join(d, f"{unit}__DECISIONS.csv"))}
 

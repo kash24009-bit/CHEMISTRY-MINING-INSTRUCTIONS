@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+T2-2022-5611-Q11-b,CH-02-121,H,"Kohlrausch's law used forwards: salt's Lambda0_m as the sum of ionic values, Cl- counted twice, no degree of dissociation asked"
+T2-2022-5613-Q02-i,CH-02-120,H,"reads the printed Lambda_m against sqrt(C) curves and names the straight line strong, the steep curve weak; 0.5 each"
+T2-2022-5613-Q02-ii,CH-02-043,H,"extrapolation on a printed curve: X meets the axis at Lambda0_m, Y runs parallel to the axis and gives none"
+T2-2022-5622-Q02-d1,CH-02-085,H,"definition of molar conductivity alone (conductivity of a 1 M solution); its variation is a separate part, conductivity is not asked"
+T2-2022-5631-Q05B,CH-02-003,H,"full-cell Nernst equation with quotient [Fe2+]/[H+]^2 and given E0_cell, solved for the EMF; no Gibbs energy asked"
+T2-2022-5633-Q03,CH-02-051,H,"Lambda_m from kappa and C, then alpha = Lambda_m/Lambda0_m with Lambda0_m given, so no ionic sum (that would be CH-02-007)"
+T2-2022-5651-Q12-a,CH-02-097,H,names the role of one electrode of a galvanic cell: silver is the cathode
+T2-2022-5651-Q12A-d-i,CH-02-116,H,"ion concentrations when E_cell = 0: no further change, the cell is at equilibrium"

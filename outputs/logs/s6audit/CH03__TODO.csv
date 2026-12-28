@@ -1,0 +1,98 @@
+kind,codes,rows
+close,CH-03-004 | CH-03-023,"4 row pairs, PAIRS-CH03.csv"
+close,CH-03-004 | CH-03-031,"3 row pairs, PAIRS-CH03.csv"
+close,CH-03-004 | CH-03-070,"4 row pairs, PAIRS-CH03.csv"
+close,CH-03-005 | CH-03-040,"5 row pairs, PAIRS-CH03.csv"
+close,CH-03-005 | CH-03-060,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-008 | CH-03-071,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-009 | CH-03-029,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-009 | CH-03-067,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-010 | CH-03-060,"3 row pairs, PAIRS-CH03.csv"
+close,CH-03-011 | CH-03-052,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-011 | CH-03-053,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-013 | CH-03-024,"4 row pairs, PAIRS-CH03.csv"
+close,CH-03-013 | CH-03-069,"6 row pairs, PAIRS-CH03.csv"
+close,CH-03-014 | CH-03-065,"3 row pairs, PAIRS-CH03.csv"
+close,CH-03-015 | CH-03-016,"3 row pairs, PAIRS-CH03.csv"
+close,CH-03-016 | CH-03-050,"3 row pairs, PAIRS-CH03.csv"
+close,CH-03-018 | CH-03-019,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-018 | CH-03-033,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-019 | CH-03-033,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-023 | CH-03-070,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-024 | CH-03-028,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-024 | CH-03-048,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-024 | CH-03-049,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-024 | CH-03-069,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-024 | CH-03-073,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-024 | CH-03-080,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-025 | CH-03-026,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-026 | CH-03-043,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-028 | CH-03-049,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-028 | CH-03-069,"2 row pairs, PAIRS-CH03.csv"
+close,CH-03-028 | CH-03-080,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-029 | CH-03-032,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-029 | CH-03-039,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-029 | CH-03-067,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-039 | CH-03-067,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-044 | CH-03-049,"4 row pairs, PAIRS-CH03.csv"
+close,CH-03-047 | CH-03-070,"1 row pairs, PAIRS-CH03.csv"
+close,CH-03-069 | CH-03-083,"1 row pairs, PAIRS-CH03.csv"
+once,CH-03-006,2026C-56B7-Q24-a
+once,CH-03-017,2026-5631-Q18
+once,CH-03-021,2026-5611-Q21
+once,CH-03-024,2026-5621-Q03
+once,CH-03-025,2026-5641-Q10
+once,CH-03-035,2025-5641-Q33A-ii-I
+once,CH-03-036,2025-5671-Q18-d2
+once,CH-03-042,SQP2627-043-Q11
+once,CH-03-046,2025-5621-Q17A
+once,CH-03-049,2025-5662-Q11
+once,CH-03-052,2025-5651-Q19-b
+once,CH-03-058,2025-5663-Q11
+once,CH-03-059,SQP2627-043-Q23
+once,CH-03-061,2025C-56BS-Q15
+once,CH-03-062,2025C-56BS-Q30B-b-ii
+once,CH-03-068,2024-5612-Q06
+once,CH-03-069,2024-5652-Q12
+once,CH-03-071,2024-5613-Q19-a
+once,CH-03-072,2024-5613-Q05
+once,CH-03-075,2024-5641-Q07
+once,CH-03-076,2024-5642-Q07
+once,CH-03-079,2023C-56C1-Q12
+once,CH-03-080,2023-5643-Q02
+once,CH-03-081,2023C-56C3-Q24-a
+once,CH-03-083,2023-5611-Q06
+once,CH-03-084,2023-5651-Q20
+once,CH-03-085,2023-5641-Q22
+once,CH-03-086,T2-2022C-5661-Q02-a
+once,CH-03-087,T2-2022-5651-Q01-c
+look-alike,CH-03-005 | CH-03-046,20 and 1 uses
+look-alike,CH-03-017 | CH-03-038,1 and 2 uses
+look-alike,CH-03-020 | CH-03-021,22 and 1 uses
+look-alike,CH-03-026 | CH-03-078,7 and 4 uses
+look-alike,CH-03-029 | CH-03-039,2 and 3 uses
+look-alike,CH-03-029 | CH-03-065,2 and 5 uses
+look-alike,CH-03-029 | CH-03-067,2 and 2 uses
+look-alike,CH-03-033 | CH-03-065,2 and 5 uses
+look-alike,CH-03-039 | CH-03-065,3 and 5 uses
+look-alike,CH-03-039 | CH-03-067,3 and 2 uses
+look-alike,CH-03-057 | CH-03-074,4 and 2 uses
+look-alike,CH-03-058 | CH-03-075,1 and 1 uses
+look-alike,CH-03-059 | CH-03-085,1 and 1 uses
+look-alike,CH-03-063 | CH-03-064,2 and 2 uses
+look-alike,CH-03-065 | CH-03-067,5 and 2 uses
+look-alike,CH-03-072 | CH-03-073,1 and 3 uses
+look-alike,CH-03-072 | CH-03-080,1 and 1 uses
+look-alike,CH-03-072 | CH-03-083,1 and 1 uses
+look-alike,CH-03-073 | CH-03-083,3 and 1 uses
+look-alike,CH-03-080 | CH-03-083,1 and 1 uses
+loose-group,G0058,2025-5621-Q18-b ; 2024-5643-Q17-a
+loose-group,G0059,2025-5622-Q18-i ; 2023C-56B-Q21-i
+loose-group,G0060,2025-5622-Q18-ii ; 2023C-56B-Q21-ii
+loose-group,G0061,2025-5641-Q17B ; 2025-5643-Q21A
+loose-group,G0062,2025-5641-Q33B-ii-1 ; 2024C-56BS-Q31A-ii-I
+loose-group,G0063,2025-5673-Q18 ; 2025C-56BS-Q18B
+loose-group,G0064,2025-56B-Q08 ; 2023-5632-Q07
+loose-group,G0067,2025C-56S1-Q21-b ; 2025C-56S2-Q20-b
+loose-group,G0071,2026-56B-Q14 ; 2024-5632-Q14 ; 2024-5633-Q14
+loose-group,G0072,2026C-56B7-Q18 ; 2024-5651-Q20 ; 2024-56B-Q29A-c

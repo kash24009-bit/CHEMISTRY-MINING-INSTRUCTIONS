@@ -1,0 +1,107 @@
+instance_id,field,part_value,check_value,detail,resolved
+T2-2022-5611-Q02-i,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",vault right
+T2-2022-5611-Q02-ii,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+T2-2022-5611-Q03-ii,marks_part,,1,marks differ,vault right
+T2-2022-5611-Q05B-ii,numbers,2,2 6,only in the checker's reading: ['6']; only in the vault: -,vault right
+T2-2022-5611-Q05B-iii,numbers,2,2 6,only in the checker's reading: ['6']; only in the vault: -,vault right
+T2-2022-5611-Q12A-d-ii,numbers,-2022 1 2 5611,2,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5611']",vault right
+T2-2022-5611-Q12B-d-i,numbers,-2022 2 5611,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5611']",vault right
+T2-2022-5611-Q12B-d-ii,numbers,-2022 3 5611,,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5611']",vault right
+T2-2022-5612-Q12A-d-ii,numbers,-2022 1 2 5612,2,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5612']",vault right
+T2-2022-5612-Q12B-d-i,numbers,-2022 2 5612,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5612']",vault right
+T2-2022-5612-Q12B-d-ii,numbers,-2022 3 5612,,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5612']",vault right
+T2-2022-5613-Q02-i,numbers,-2022 1 5613,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5613']",vault right
+T2-2022-5613-Q12A-d-ii,numbers,-2022 2 3 5613,2,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5613']",vault right
+T2-2022-5613-Q12B-d-i,numbers,-2022 4 5613,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5613']",vault right
+T2-2022-5613-Q12B-d-ii,numbers,-2022 5 5613,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5613']",vault right
+T2-2022-5621-Q04A-ii,numbers,26 27 28 6,26 27 28,only in the checker's reading: -; only in the vault: ['6'],vault right
+T2-2022-5621-Q06A-i,numbers,-2022 1 273 283 5621,273 283,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5621']",vault right
+T2-2022-5621-Q06A-ii,numbers,-2022 2 5621,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5621']",vault right
+T2-2022-5621-Q06A-iii,numbers,-2022 3 5621,,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5621']",vault right
+T2-2022-5621-Q10B-i-II,numbers,-2022 4 5621,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5621']",vault right
+T2-2022-5621-Q12-iii,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+T2-2022-5621-Q12A-iv-I,numbers,-2022 5 5621,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5621']",vault right
+T2-2022-5622-Q07B-i-II,numbers,-2022 1 4 5622,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5622']",vault right
+T2-2022-5622-Q09A-i,numbers,-2022 2 273 283 5622,273 283,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5622']",vault right
+T2-2022-5622-Q09A-ii,numbers,-2022 3 5622,,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5622']",vault right
+T2-2022-5622-Q09A-iii,numbers,-2022 4 5622,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5622']",vault right
+T2-2022-5622-Q12A-iv-I,numbers,-2022 5 5622,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5622']",vault right
+T2-2022-5623-Q04A-iii,numbers,-2022 1 5623,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5623']",vault right
+T2-2022-5623-Q04B-i,numbers,-2022 2 5623,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5623']",vault right
+T2-2022-5623-Q04B-iii,numbers,-2022 3 4 5623,,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5623']",vault right
+T2-2022-5623-Q05A-i,numbers,-2022 273 283 4 5623,273 283,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5623']",vault right
+T2-2022-5623-Q05A-ii,numbers,-2022 5 5623,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5623']",vault right
+T2-2022-5623-Q05A-iii,numbers,-2022 5623 6,,"only in the checker's reading: -; only in the vault: ['-2022', '5623', '6']",vault right
+T2-2022-5623-Q12A-iv-I,numbers,-2022 5623 7,,"only in the checker's reading: -; only in the vault: ['-2022', '5623', '7']",vault right
+T2-2022-5631-Q06-b,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+T2-2022-5631-Q09B-iii,numbers,-2022 1 5631,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5631']",vault right
+T2-2022-5631-Q12B-d,numbers,0.301 0.4771 0.6021 1 10 2 3 4 6930 75,0.301 0.4771 0.6021 1 10 14 2 3 4 6930 75,only in the checker's reading: ['14']; only in the vault: -,vault right
+T2-2022-5632-Q01-ii,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+T2-2022-5632-Q01-iii,numbers,-2022 2 4 5632,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '4', '5632']",vault right
+T2-2022-5632-Q06B-iii,numbers,-2022 3 5632,,"only in the checker's reading: -; only in the vault: ['-2022', '3', '5632']",vault right
+T2-2022-5633-Q07B-iii,numbers,-2022 1 5633,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5633']",vault right
+T2-2022-5633-Q10-a,numbers,28 4,28,only in the checker's reading: -; only in the vault: ['4'],vault right
+T2-2022-5641-Q08-i,numbers,-2022 1 5641,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5641']",vault right
+T2-2022-5641-Q08-ii,numbers,-2022 1 5641,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5641']",vault right
+T2-2022-5641-Q08-iii,numbers,-2022 1 5641,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5641']",vault right
+T2-2022-5641-Q11B-i,numbers,-2022 1 2 3 4 5641,3,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '4', '5641']",vault right
+T2-2022-5641-Q11B-ii,numbers,-2022 1 2 3 4 5641,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '3', '4', '5641']",vault right
+T2-2022-5641-Q11B-iii,numbers,-2022 1 2 3 4 5641,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '3', '4', '5641']",vault right
+T2-2022-5642-Q04B-i,numbers,-2022 1 2 3 5642,3,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '5642']",vault right
+T2-2022-5642-Q04B-ii,numbers,-2022 1 2 3 5642,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '3', '5642']",vault right
+T2-2022-5642-Q04B-iii,numbers,-2022 1 2 3 5642,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '3', '5642']",vault right
+T2-2022-5642-Q05A-iii,numbers,4,,only in the checker's reading: -; only in the vault: ['4'],vault right
+T2-2022-5642-Q11-i,numbers,-2022 4 5642,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5642']",vault right
+T2-2022-5642-Q11-ii,numbers,-2022 4 5642,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5642']",vault right
+T2-2022-5642-Q11-iii,numbers,-2022 4 5642,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5642']",vault right
+T2-2022-5643-Q02-i,numbers,-2022 1 5643,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5643']",vault right
+T2-2022-5643-Q02-ii,numbers,-2022 1 5643,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5643']",vault right
+T2-2022-5643-Q02-iii,numbers,-2022 1 5643,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5643']",vault right
+T2-2022-5643-Q04-i,numbers,-2022 4 5643,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5643']",vault right
+T2-2022-5643-Q04-ii,numbers,-2022 4 5643,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5643']",vault right
+T2-2022-5643-Q04-iii,numbers,-2022 4 5643,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5643']",vault right
+T2-2022-5643-Q05A-i,numbers,,4,only in the checker's reading: ['4']; only in the vault: -,vault right
+T2-2022-5643-Q05B-iii,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+T2-2022-5643-Q11B-i,numbers,-2022 1 2 3 5643 7,3,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '5643', '7']",vault right
+T2-2022-5643-Q11B-ii,numbers,-2022 1 2 3 5643 7,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '3', '5643', '7']",vault right
+T2-2022-5643-Q11B-iii,numbers,-2022 1 2 3 5643 7,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '3', '5643', '7']",vault right
+T2-2022-5651-Q04-a,numbers,-2022 1 5651,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5651']",vault right
+T2-2022-5651-Q04-b,numbers,-2022 1 5651,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5651']",vault right
+T2-2022-5651-Q09B-i,numbers,2 3,,"only in the checker's reading: -; only in the vault: ['2', '3']",vault right
+T2-2022-5651-Q11A-i,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+T2-2022-5651-Q11A-ii,numbers,-2022 4 5651,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5651']",vault right
+T2-2022-5652-Q07-a,numbers,-2022 1 5652,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5652']",vault right
+T2-2022-5652-Q07-b,numbers,-2022 1 5652,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5652']",vault right
+T2-2022-5652-Q07-c,numbers,-2022 1 2 5652,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '5652']",vault right
+T2-2022-5652-Q08-b,numbers,6,,only in the checker's reading: -; only in the vault: ['6'],vault right
+T2-2022-5652-Q09A-ii,numbers,-2022 4 5652,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5652']",vault right
+T2-2022-5653-Q05-a,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+T2-2022-5653-Q07-a,numbers,-2022 1 5653,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5653']",vault right
+T2-2022-5653-Q07-b,numbers,-2022 1 5653,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5653']",vault right
+T2-2022-5653-Q07-c,numbers,-2022 1 2 5653,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '5653']",vault right
+T2-2022-5653-Q11A-ii,numbers,-2022 4 5653,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5653']",vault right
+T2-2022-56B5-Q12A-iv-I,numbers,-1 -2022 56,,"only in the checker's reading: -; only in the vault: ['-1', '-2022', '56']",vault right
+T2-2022-56B5-Q12A-iv-II,numbers,-2 -2022 56,,"only in the checker's reading: -; only in the vault: ['-2', '-2022', '56']",vault right
+T2-2022C-5661-Q04A-i,numbers,-2022 1 5661,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5661']",vault right
+T2-2022C-5661-Q04A-ii,numbers,-2022 1 5661,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5661']",vault right
+T2-2022C-5661-Q04A-iii,numbers,-2022 1 5661,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5661']",vault right
+T2-2022C-5661-Q06A-a,numbers,-2022 4 5661,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5661']",vault right
+T2-2022C-5661-Q06A-b,numbers,-2022 4 5661,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5661']",vault right
+T2-2022C-5661-Q06A-c,numbers,-2022 4 5661,,"only in the checker's reading: -; only in the vault: ['-2022', '4', '5661']",vault right
+T2-2022C-5662-Q05A-a,numbers,-2022 2 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5662']",vault right
+T2-2022C-5662-Q05A-b,numbers,-2022 2 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5662']",vault right
+T2-2022C-5662-Q05A-c,numbers,-2022 2 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5662']",vault right
+T2-2022C-5662-Q07A-i,numbers,-2022 5 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5662']",vault right
+T2-2022C-5662-Q07A-ii,numbers,-2022 5 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5662']",vault right
+T2-2022C-5662-Q07A-iii,numbers,-2022 5 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5662']",vault right
+T2-2022C-5662-Q08-b,numbers,-2022 1 2 5662,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '2', '5662']",vault right
+T2-2022C-5663-Q01-b,numbers,-2022 1 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '1', '5663']",vault right
+T2-2022C-5663-Q04A-a,numbers,-2022 2 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5663']",vault right
+T2-2022C-5663-Q04A-b,numbers,-2022 2 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5663']",vault right
+T2-2022C-5663-Q04A-c,numbers,-2022 2 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '2', '5663']",vault right
+T2-2022C-5663-Q06A-i,numbers,-2022 5 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5663']",vault right
+T2-2022C-5663-Q06A-ii,numbers,-2022 5 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5663']",vault right
+T2-2022C-5663-Q06A-iii,numbers,-2022 5 5663,,"only in the checker's reading: -; only in the vault: ['-2022', '5', '5663']",vault right
+T2-2022C-56B6-Q07-d2,numbers,3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+T2-2022C-56B6-Q08-a-ii,numbers,26 27 3,26 27,only in the checker's reading: -; only in the vault: ['3'],vault right
+T2-2022C-56B6-Q10A-iii,numbers,-1 -2022 2 56,,"only in the checker's reading: -; only in the vault: ['-1', '-2022', '2', '56']",vault right

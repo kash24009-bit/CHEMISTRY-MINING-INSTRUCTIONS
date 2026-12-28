@@ -1,0 +1,21 @@
+kind,codes,rows
+once,CH-12-003,T2-2022-5631-Q07A-i
+once,CH-12-004,T2-2022-5631-Q07A-iii
+once,CH-12-005,T2-2022-5621-Q08B-ii
+once,CH-12-006,T2-2022-5621-Q08B-iii
+once,CH-12-007,T2-2022C-56B6-Q06B-ii-d2
+once,CH-12-008,T2-2022C-56B6-Q06B-ii-d1
+once,CH-12-011,T2-2022C-5661-Q06A-b
+once,CH-12-013,T2-2022C-5661-Q06B-b
+once,CH-12-014,T2-2022C-56B6-Q06A-ii
+once,CH-12-015,T2-2022-56B5-Q06A-ii
+once,CH-12-017,T2-2022-5611-Q10B-ii
+once,CH-12-018,T2-2022-5621-Q08B-i
+once,CH-12-020,T2-2022-5651-Q06A-ii
+once,CH-12-022,T2-2022-5631-Q07B-I-i
+once,CH-12-024,T2-2022-5641-Q08-i
+look-alike,CH-12-009 | CH-12-010,2 and 2 uses
+look-alike,CH-12-012 | CH-12-013,2 and 1 uses
+look-alike,CH-12-012 | CH-12-014,2 and 1 uses
+look-alike,CH-12-013 | CH-12-014,1 and 1 uses
+look-alike,CH-12-016 | CH-12-017,3 and 1 uses
